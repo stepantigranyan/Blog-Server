@@ -9,34 +9,30 @@ import { PostModel } from '@/models/post.model.js';
 import { PostAttributes, PostCreationAttributes } from '@/models/post.model.js';
 
 class PostRepository {
-    async create(postCreationData: PostCreationAttributes) {
-        return await PostModel.create(postCreationData);
+    async create(userId: string, postCreationData: PostCreationAttributes, ) {
+        return await PostModel.create({...postCreationData, userId });
     }
 
-    async getOne(
+    async getOneById(
         id: string,
-        findOneOptions?: NonNullFindOptions<PostAttributes>
+        findOneOptions?: Omit<NonNullFindOptions<PostAttributes>, 'where'>
     ) {
         return await PostModel.findByPk(id, findOneOptions);
     }
 
-    async getAll(findAllOptions?: FindOptions<PostAttributes>) {
-        return await PostModel.findAll(findAllOptions);
+    async getOne(findOneOptions: NonNullFindOptions<PostAttributes>) {
+        return await PostModel.findOne(findOneOptions);
     }
 
     async getAllAndCount(
         findAndCountOptions: FindAndCountOptions<PostAttributes>
     ) {
-        return await PostModel.findAll(findAndCountOptions);
+        return await PostModel.findAndCountAll(findAndCountOptions);
     }
 
-    async edit(id: string, postEditingData: Partial<PostCreationAttributes>) {
-        const [cout, editetPost] =  await PostModel.update(postEditingData, {
-            where: { id },
-            returning: true,
-        });
-
-        return editetPost[0];
+    async edit(post: PostModel, postEditingData: Partial<PostCreationAttributes>) {
+        await post.update(postEditingData);
+        return post;
     }
 
     async delete(deleteOptions: DestroyOptions<PostAttributes>) {

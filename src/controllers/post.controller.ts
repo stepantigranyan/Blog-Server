@@ -1,7 +1,7 @@
 import postService from "@services/post.service.js";
 import { Request, Response, NextFunction } from "express";
 
-import type {PostAttributes, PostCreationAttributes} from "@models/post.model.js";
+import type { PostAttributes, PostCreationAttributes } from "@models/post.model.js";
 
 import ApiSuccess from "@shared/success/ApiSuccess.js";
 
@@ -9,11 +9,63 @@ class PostController {
     async create(req: Request, res: Response, next: NextFunction) {
         try {
             const postCreationAttributes: PostCreationAttributes = req.body;
-            const newPost = await postService.create(postCreationAttributes);
+            const userId = req.user.id;
+            const newPost = await postService.create(userId, postCreationAttributes);
 
             return res.status(201).json(ApiSuccess.Created<PostAttributes>('Post created successfully.', newPost));
         } catch (error) {
             return next(error);
+        }
+    }
+
+    async getOne(req: Request, res: Response, next: NextFunction) {
+        try {
+            const id = req.params.id! as string;
+            const post = await postService.getOne(id);
+
+            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Found. ID: ${id}`, post))
+        } catch (error) {
+            next(error);
+        }
+    }
+
+    async getAll(req: Request, res: Response, next: NextFunction) {
+        try {
+            const limit = req.query.limit  ?? 8;
+            const offset = req.query.offset ?? 0;
+            const sort = req.query.sort ?? 'DESC';
+
+            const author = req.query.author ?? '65f46f97-c89d-413c-bcae-ebc98710f609';
+
+            const posts = await postService.getAllAndCount(Number(limit), Number(offset), String(author));
+
+            return res.status(200).json(ApiSuccess.OK<{}>(`Posts`, posts))
+        } catch (error) {
+            next(error);
+        }
+    }
+
+    async edit(req: Request, res: Response, next: NextFunction) {
+        try {
+           const id = req.params.id! as string;
+           const editingData = req.body;
+
+           const editedPost = await postService.edit(id, editingData);
+
+           return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Edited successfully.`, editedPost));
+        } catch (error) {
+            next(error);
+        }
+    }
+
+    async delete(req: Request, res: Response, next: NextFunction) {
+        try {
+            const id = req.params.id! as string;
+            await postService.delete(id);
+
+            return res.status(204).json(ApiSuccess.NoContent('Post deleted successfully.'));
+        } catch (error) {
+            next(error)
         }
     }
 }

@@ -4,8 +4,8 @@ import sequelize from '@config/db/index.js';
 export interface UserAttributes {
     id: string;
 
-    email: string;
     name: string;
+    email: string;
     password: string;
 
     createdAt?: string;
@@ -23,8 +23,8 @@ export class UserModel
 {
     declare readonly id: string;
 
-    declare email: string;
     declare name: string;
+    declare email: string;
     declare password: string;
 
     declare readonly createdAt: string;
@@ -35,15 +35,15 @@ UserModel.init(
     {
         id: {
             type: DataTypes.UUID,
-            defaultValue: DataTypes.UUID,
+            defaultValue: DataTypes.UUIDV4,
             primaryKey: true,
         },
-        email: {
+        name: {
             type: DataTypes.STRING,
             allowNull: false,
             unique: true,
         },
-        name: {
+        email: {
             type: DataTypes.STRING,
             allowNull: false,
         },

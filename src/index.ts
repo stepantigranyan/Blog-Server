@@ -3,7 +3,7 @@ import { sequelize } from '@models/index.js';
 
 import app from '@/app.js';
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.SERVER_PORT || 5000;
 
 const start = async () => {
     try {

@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "2fec87c1-c687-478f-9920-633b4d91fd14",
+    "slug": "3b91c064_8fca_48a8_94d2_53360dcd9823getting_started_with_structured_data",
+    "title": "Getting Started with Structured Data",
+    "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
+    "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate.",
+    "userId": "d9795c61-7bfd-424f-8a36-2497f370c65d",
+    "updatedAt": "2026-11-30T14:29:48.414Z",
+    "createdAt": "2026-11-30T14:29:48.414Z"
+  }
+}

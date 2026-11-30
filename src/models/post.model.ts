@@ -4,12 +4,13 @@ import sequelize from '@config/db/index.js';
 export interface PostAttributes {
     id: string;
 
-    author: string;
     title: string;
     description: string;
     content: string;
 
     slug: string;
+
+    userId: string;
 
     createdAt?: string;
     updatedAt?: string;
@@ -17,7 +18,7 @@ export interface PostAttributes {
 
 export interface PostCreationAttributes extends Optional<
     PostAttributes,
-    'id'
+    'id' | 'userId'
 > {}
 
 export class PostModel
@@ -26,12 +27,13 @@ export class PostModel
 {
     declare readonly id: string;
 
-    declare author: string;
     declare title: string;
     declare description: string;
     declare content: string;
 
     declare readonly slug: string;
+
+    declare readonly userId: string;
 
     declare readonly createdAt: string;
     declare readonly updatedAt: string;
@@ -43,10 +45,6 @@ PostModel.init(
             type: DataTypes.UUID,
             defaultValue: DataTypes.UUIDV4,
             primaryKey: true,
-        },
-        author: {
-            type: DataTypes.STRING,
-            allowNull: false,
         },
         title: {
             type: DataTypes.STRING,
@@ -62,6 +60,10 @@ PostModel.init(
         },
         slug: {
             type: DataTypes.STRING,
+            allowNull: false,
+        },
+        userId: {
+            type: DataTypes.UUID,
             allowNull: false,
         }
     },

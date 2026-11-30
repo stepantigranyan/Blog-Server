@@ -1,46 +1,51 @@
 import postRepository from '@repositories/post.repository.js';
 
-import { PostAttributes, PostCreationAttributes } from '@models/post.model.js';
+import {PostCreationAttributes} from '@models/post.model.js';
 
 import { v4 } from 'uuid';
 import { createSlug } from '@shared/utils/index.js';
 
 import ApiError from '@shared/errors/ApiError.js';
+import {UserModel} from "@/models/index.js";
 
 class PostService {
-    async create(postCreationData: Omit<PostCreationAttributes, 'slug'>) {
+    async create(userId: string, postCreationData: Omit<PostCreationAttributes, 'slug'>) {
         const slug = createSlug(v4(), postCreationData.title);
-        return await postRepository.create({ slug, ...postCreationData });
+        return await postRepository.create(userId, { slug, ...postCreationData });
     }
 
     async getOne(id: string) {
-        const post = await postRepository.getOne(id);
+        return await postRepository.getOne({
+            where: {id},
+            include: [{model: UserModel, as: 'author', attributes: ['name']}],
+            rejectOnEmpty: ApiError.NotFound(`Post with id '${id}' not found`)
+        });
+    }
 
-        if (post === null) {
-            throw ApiError.NotFound(`Post with id '${id}' not found`);
+    async getAllAndCount(limit: number, offset: number, author: string | undefined) {
+        if (author) {
+            return await postRepository.getAllAndCount({
+                limit,
+                offset,
+                include: [{model: UserModel, as: 'author', attributes: ['id', 'name'], where: { id: author}}],
+            });
         }
 
-        return post;
+        return await postRepository.getAllAndCount({
+            limit,
+            offset,
+            include: [{model: UserModel, as: 'author', attributes: ['id', 'name']}],
+        });
     }
 
-    async getAll() {
-        return await postRepository.getAll();
-    }
-
-    async getAllAndCount(limit: number, offset: number) {
-        return await postRepository.getAllAndCount({ limit, offset });
-    }
-
-    async update(id: string, postEditingData: Partial<PostCreationAttributes>) {
-        const existingPost = await postRepository.getOne(id);
-
-        if (existingPost === null) {
-            throw ApiError.NotFound(
+    async edit(id: string, postEditingData: Partial<PostCreationAttributes>) {
+        const existingPost = await postRepository.getOneById(id, {
+            rejectOnly: ApiError.NotFound(
                 `Cannot edit post: no post found with id '${id}'`
-            );
-        }
+            )
+        });
 
-        return await postRepository.edit(id, postEditingData);
+        return await postRepository.edit(existingPost, postEditingData);
     }
 
     async delete(id: string) {
