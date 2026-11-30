@@ -1,0 +1,60 @@
+import { DataTypes, Model, Optional } from 'sequelize';
+import sequelize from '@config/db/index.js';
+
+export interface UserAttributes {
+    id: string;
+
+    email: string;
+    name: string;
+    password: string;
+
+    createdAt?: string;
+    updatedAt?: string;
+}
+
+export interface UserCreationAttributes extends Optional<
+    UserAttributes,
+    'id'
+> {}
+
+export class UserModel
+    extends Model<UserAttributes, UserCreationAttributes>
+    implements UserAttributes
+{
+    declare readonly id: string;
+
+    declare email: string;
+    declare name: string;
+    declare password: string;
+
+    declare readonly createdAt: string;
+    declare readonly updatedAt: string;
+}
+
+UserModel.init(
+    {
+        id: {
+            type: DataTypes.UUID,
+            defaultValue: DataTypes.UUID,
+            primaryKey: true,
+        },
+        email: {
+            type: DataTypes.STRING,
+            allowNull: false,
+            unique: true,
+        },
+        name: {
+            type: DataTypes.STRING,
+            allowNull: false,
+        },
+        password: {
+            type: DataTypes.STRING,
+            allowNull: false,
+        },
+    },
+    {
+        sequelize,
+        tableName: 'users',
+        timestamps: true,
+    }
+);
