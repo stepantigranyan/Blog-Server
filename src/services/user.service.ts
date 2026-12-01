@@ -14,10 +14,10 @@ export interface LoginAttributes extends Omit<UserCreationAttributes, 'email'> {
 
 class UserService {
     async registration(registrationData: RegistrationAttributes) {
-        const candidate = await userRepository.getOne({ where: { username: registrationData.username }, rejectOnEmpty: false});
+        const candidate = await userRepository.getOne({ where: { email: registrationData.email }, rejectOnEmpty: false});
 
         if (candidate) {
-            throw ApiError.Conflict('A user with the provided username already exists.')
+            throw ApiError.Conflict('A user with the provided email already exists.')
         }
 
         const hashedPassword = await bcrypt.hash(registrationData.password, 5);
