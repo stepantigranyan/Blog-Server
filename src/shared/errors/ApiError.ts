@@ -1,35 +1,35 @@
 class ApiError extends Error {
     readonly status: number;
-    readonly error: string | string[];
+    readonly message: string;
     readonly success: boolean;
 
-    constructor(status: number, error: string | string[]) {
+    constructor(status: number, message: string) {
         super();
         this.status = status;
-        this.error = error;
+        this.message = message;
         this.success = false;
     }
 
-    static BadRequest(error: string | string[]) {
+    static BadRequest(error: string) {
         return new ApiError(400, error);
     }
 
-    static Unauthorized(error: string | string[]) {
+    static Unauthorized(error: string) {
         return new ApiError(401, error);
     }
 
-    static Forbidden(error: string | string[]) {
+    static Forbidden(error: string) {
         return new ApiError(403, error);
     }
 
-    static NotFound(error: string | string[]) {
+    static NotFound(error: string) {
         return new ApiError(404, error);
     }
 
-    static MethodNotAllowed(error: string | string[]) {
+    static MethodNotAllowed(error: string) {
         return new ApiError(405, error);
     }
-    static Conflict(error: string | string[]) {
+    static Conflict(error: string) {
         return new ApiError(409, error);
     }
 }

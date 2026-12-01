@@ -17,7 +17,7 @@ class PostService {
     async getOne(id: string) {
         return await postRepository.getOne({
             where: {id},
-            include: [{model: UserModel, as: 'author', attributes: ['name']}],
+            include: [{model: UserModel, as: 'author', attributes: ['username']}],
             rejectOnEmpty: ApiError.NotFound(`Post with id '${id}' not found`)
         });
     }
@@ -27,25 +27,25 @@ class PostService {
             return await postRepository.getAllAndCount({
                 limit,
                 offset,
-                include: [{model: UserModel, as: 'author', attributes: ['id', 'name'], where: { id: author}}],
+                include: [{model: UserModel, as: 'author', attributes: ['id', 'username'], where: { id: author}}],
             });
         }
 
         return await postRepository.getAllAndCount({
             limit,
             offset,
-            include: [{model: UserModel, as: 'author', attributes: ['id', 'name']}],
+            include: [{model: UserModel, as: 'author', attributes: ['id', 'username']}],
         });
     }
 
     async edit(id: string, postEditingData: Partial<PostCreationAttributes>) {
         const existingPost = await postRepository.getOneById(id, {
-            rejectOnly: ApiError.NotFound(
+            rejectOnEmpty: ApiError.NotFound(
                 `Cannot edit post: no post found with id '${id}'`
             )
         });
 
-        return await postRepository.edit(existingPost, postEditingData);
+        return await postRepository.edit(existingPost!, postEditingData);
     }
 
     async delete(id: string) {

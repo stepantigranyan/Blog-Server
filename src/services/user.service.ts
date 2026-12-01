@@ -14,10 +14,10 @@ export interface LoginAttributes extends Omit<UserCreationAttributes, 'email'> {
 
 class UserService {
     async registration(registrationData: RegistrationAttributes) {
-        const candidate = await userRepository.getOne({ where: { name: registrationData.name }, rejectOnEmpty: false});
+        const candidate = await userRepository.getOne({ where: { username: registrationData.username }, rejectOnEmpty: false});
 
         if (candidate) {
-            throw ApiError.Conflict('A user with the provided name already exists.')
+            throw ApiError.Conflict('A user with the provided username already exists.')
         }
 
         const hashedPassword = await bcrypt.hash(registrationData.password, 5);
@@ -32,7 +32,7 @@ class UserService {
     }
 
     async login(loginData: LoginAttributes) {
-        const owner = await userRepository.getOne({ where: { name: loginData.name }, rejectOnEmpty: ApiError.NotFound('Incorrect username or password.') });
+        const owner = await userRepository.getOne({ where: { username: loginData.username }, rejectOnEmpty: ApiError.NotFound('Incorrect username or password.') });
         const match = await bcrypt.compare(loginData.password, owner.password);
 
         if (!match) {
