@@ -1,0 +1,9 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "User registered successfully.",
+  "data": {
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY2MjIwYzIzLWM2NjAtNDA2Ny1iMGExLTM5MGQyZTU5N2Y1MiIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFubnRpZ3JhbnlhbjlAZ21haWwuY29tIiwiaWF0IjoxNzk2MTkwMTM3LCJleHAiOjE3OTYxOTA3Mzd9.F1wTwWXIrB7y7x-gg5I5B_L2YRJcDvJYjnStbe3V4j4",
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY2MjIwYzIzLWM2NjAtNDA2Ny1iMGExLTM5MGQyZTU5N2Y1MiIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFubnRpZ3JhbnlhbjlAZ21haWwuY29tIiwiaWF0IjoxNzk2MTkwMTM3LCJleHAiOjE3OTYxOTE5Mzd9.TB3m4-I_TrPxQlk4yYriYyi0bLqlPvvzNEJn3gL47IE"
+  }
+}

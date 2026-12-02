@@ -10,7 +10,7 @@ import jwtService from '@shared/jwt/index.js'
 import ApiError from "@shared/errors/ApiError.js";
 
 export interface RegistrationAttributes extends UserCreationAttributes {}
-export interface LoginAttributes extends Omit<UserCreationAttributes, 'email'> {}
+export interface LoginAttributes extends Omit<UserCreationAttributes, 'username'> {}
 
 class UserService {
     async registration(registrationData: RegistrationAttributes) {
@@ -32,7 +32,7 @@ class UserService {
     }
 
     async login(loginData: LoginAttributes) {
-        const owner = await userRepository.getOne({ where: { username: loginData.username }, rejectOnEmpty: ApiError.NotFound('Incorrect username or password.') });
+        const owner = await userRepository.getOne({ where: { email: loginData.email }, rejectOnEmpty: ApiError.NotFound('Incorrect username or password.') });
         const match = await bcrypt.compare(loginData.password, owner.password);
 
         if (!match) {

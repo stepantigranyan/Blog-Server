@@ -1,9 +1,0 @@
-{
-  "status": 200,
-  "success": true,
-  "message": "User refreshed successfully.",
-  "data": {
-    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjhhMzYzYzZkLWE4NzctNDA4My1iYjA2LWI0ZjcwMDAzZjBmOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNDczMTUsImV4cCI6MTc5NjA0NzkxNX0.Iv1vqls-adZUyVDCOTl7i_CuFdtgty0ExF1D9ChfM3g",
-    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjhhMzYzYzZkLWE4NzctNDA4My1iYjA2LWI0ZjcwMDAzZjBmOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNDczMTUsImV4cCI6MTc5NjA0OTExNX0.tm8W_sTvR9Fhr9oXY1cihTwliMaX_-ZfDP7sfETuQGM"
-  }
-}

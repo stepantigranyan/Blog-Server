@@ -1,36 +1,38 @@
-class ApiError extends Error {
+class ApiError<T> extends Error {
     readonly status: number;
     readonly message: string;
+    readonly errors: T | undefined;
     readonly success: boolean;
 
-    constructor(status: number, message: string) {
+    constructor(status: number, message: string, errors?: T) {
         super();
         this.status = status;
         this.message = message;
+        this.errors = errors;
         this.success = false;
     }
 
-    static BadRequest(error: string) {
-        return new ApiError(400, error);
+    static BadRequest<T>(message: string, errors?: T) {
+        return new ApiError<T>(400, message, errors);
     }
 
-    static Unauthorized(error: string) {
-        return new ApiError(401, error);
+    static Unauthorized<T>(message: string, errors?: T) {
+        return new ApiError<T>(401, message, errors);
     }
 
-    static Forbidden(error: string) {
-        return new ApiError(403, error);
+    static Forbidden<T>(message: string, errors?: T) {
+        return new ApiError<T>(403, message, errors);
     }
 
-    static NotFound(error: string) {
-        return new ApiError(404, error);
+    static NotFound<T>(message: string, errors?: T) {
+        return new ApiError<T>(404, message, errors);
     }
 
-    static MethodNotAllowed(error: string) {
-        return new ApiError(405, error);
+    static MethodNotAllowed<T>(message: string, errors?: T) {
+        return new ApiError<T>(405, message, errors);
     }
-    static Conflict(error: string) {
-        return new ApiError(409, error);
+    static Conflict<T>(message: string, errors?: T) {
+        return new ApiError<T>(409, message, errors);
     }
 }
 

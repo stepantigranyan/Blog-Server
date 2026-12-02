@@ -1,3 +1,57 @@
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "ste",
+  "username": "S",
+  "password": "sda"
+}
+
+<> 2026-12-02T094654.400.json
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+<> 2026-12-02T094643.400.json
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "ste",
+  "username": "S",
+  "password": "sda"
+}
+
+<> 2026-12-02T094314.400.json
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepanntigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-02T094217.201.json
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepanntigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "mahacac20000"
+}
+
+<> 2026-12-02T094154.400.json
+
+###
 GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
 Content-Type: application/json
@@ -552,66 +606,5 @@ Content-Type: application/json
 }
 
 <> 2026-11-30T185019.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/user/refresh
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T184917.200.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ5Nzk1YzYxLTdiZmQtNDI0Zi04YTM2LTI0OTdmMzcwYzY1ZCIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNDg3OTIsImV4cCI6MTc5NjA0OTM5Mn0.sJqBafoJkopjYK1TSOHovALzOi6r_FFpNxE6AhWohA0
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T182948.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T182912.401.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "name": "Koryun Melikyan",
-  "email": "koryunmelikyan9@gmail.com",
-  "password": "mySecretPassword123"
-}
-
-<> 2026-11-30T182632.201.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/user/refresh
-Content-Type: application/json
-
-{
-  "name": "Koryun Melikyan",
-  "email": "koryunmelikyan9@gmail.com",
-  "password": "mySecretPassword123"
-}
-
-<> 2026-11-30T180155.200.json
 
 ###

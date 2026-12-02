@@ -16,7 +16,9 @@
             "@controllers/*": ["src/controllers/*"],
             "@services/*": ["src/services/*"],
             "@repositories/*": ["src/repositories/*"],
-            "@shared/*": ["src/shared/*"]
+            "@shared/*": ["src/shared/*"],
+            "@middlwares/*": ["src/middlewares/*"],
+            "@shemas/*": ["src/shemas/*"],
         },
 
         "esModuleInterop": true,
