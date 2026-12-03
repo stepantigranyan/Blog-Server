@@ -6,11 +6,15 @@ import tokenRepository from "@repositories/token.repository.js";
 import {UserCreationAttributes} from "@models/user.model.js";
 import UserDto from "@/dtos/user.dto.js";
 
-import jwtService from '@shared/jwt/index.js'
+import jwtService, {Tokens} from '@shared/jwt/index.js'
 import ApiError from "@shared/errors/ApiError.js";
 
 export interface RegistrationAttributes extends UserCreationAttributes {}
 export interface LoginAttributes extends Omit<UserCreationAttributes, 'username'> {}
+export interface AuthResponse {
+    tokens: Tokens;
+    user: UserDto;
+}
 
 class UserService {
     async registration(registrationData: RegistrationAttributes) {
@@ -28,7 +32,10 @@ class UserService {
         const tokens = jwtService.generateTokens({...userDto});
         await tokenRepository.create(userDto.id, tokens.refreshToken);
 
-        return tokens;
+        return {
+            tokens: tokens,
+            user: userDto,
+        } as AuthResponse;
     }
 
     async login(loginData: LoginAttributes) {
@@ -44,37 +51,39 @@ class UserService {
         const tokens = jwtService.generateTokens({...userDto});
         await tokenRepository.create(userDto.id, tokens.refreshToken);
 
-        return tokens;
+        return {
+            tokens: tokens,
+            user: userDto,
+        } as AuthResponse;
     }
 
     async logout(refreshToken: string) {
         if (!refreshToken) {
-            throw ApiError.Unauthorized('Unauthorized.');
+            throw ApiError.Unauthorized('Unauthorized');
         }
 
         await tokenRepository.delete({ where: { refreshToken } });
-
     }
 
     async refresh(refreshToken: string) {
         if (!refreshToken) {
-            throw ApiError.Unauthorized('Unauthorized.');
+            throw ApiError.Unauthorized('Unauthorized. 2');
         }
 
         const oldRefreshToken = await tokenRepository.getOneByToken(refreshToken);
 
         if (!oldRefreshToken) {
-            throw ApiError.Unauthorized('Unauthorized.');
+            throw ApiError.Unauthorized('Unauthorized. 3');
         }
 
         const userData = jwtService.validateToken(refreshToken);
 
         if (!userData) {
-            throw ApiError.Unauthorized('Unauthorized.');
+            throw ApiError.Unauthorized('Unauthorized. 4');
         }
 
         if (userData.id !== oldRefreshToken.userId) {
-            throw ApiError.Unauthorized('Unauthorized.');
+            throw ApiError.Unauthorized('Unauthorized. 5');
         }
 
         const existingUser = (await userRepository.getOneById(userData.id))!;
@@ -83,11 +92,10 @@ class UserService {
         const tokens = jwtService.generateTokens({...userDto});
         await tokenRepository.update(oldRefreshToken, tokens.refreshToken);
 
-        return tokens;
-    }
-
-    async check() {
-
+        return {
+            tokens: tokens,
+            user: userDto,
+        } as AuthResponse;
     }
 }
 

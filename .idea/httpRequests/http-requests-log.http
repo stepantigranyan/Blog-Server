@@ -1,3 +1,353 @@
+GET http://localhost:5000/api/post/7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T201859.200.json
+
+###
+GET http://localhost:5000/api/post/:7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T201828.500.json
+
+###
+GET http://localhost:5000/api/post/:7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T201745.500.json
+
+###
+GET http://localhost:5000/api/post/7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T201730.500.json
+
+###
+GET http://localhost:5000/api/post/7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T201658.500.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190352.201.json
+
+###
+POST http://localhost:5000/api/user/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190318.200.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190301.401.json
+
+###
+POST http://localhost:5000/api/user/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190248.200.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190234.401.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190158.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-03T190142.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184853.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184709.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184659.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184600.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184447.200.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184403.200.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMDg3MjAsImV4cCI6MTc5NjMwOTMyMH0.ubyu8JuVw3kTRH32432bF8Pl0tL7Qp45dx3J1PKMVgo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with REST APIs",
+  "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+  "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data..."
+}
+
+<> 2026-12-03T184211.201.json
+
+###
+POST http://localhost:5000/api/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-03T183840.201.json
+
+###
+POST http://localhost:5000/api/user/registration
+Content-Type: application/json
+
+{
+  "title": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-03T183821.400.json
+
+###
+POST http://localhost:5000/api/user/registration
+Content-Type: application/json
+
+{
+  "title": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-03T183810.400.json
+
+###
+POST http://localhost:5000/api/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-03T163510.201.json
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-03T163459.404.html
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-03T151450.201.json
+
+###
+POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "username": "Stepan Tigranyan",
+  "password": "mahacac20000"
+}
+
+<> 2026-12-03T151436.400.json
+
+###
 POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
 Content-Type: application/json
 
@@ -269,342 +619,5 @@ Content-Type: application/json
 }
 
 <> 2026-11-30T191928.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?author=as
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T191905.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T191814.200.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T191757.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Understanding JWT Authentication and Refresh Tokens",
-  "description": "How to keep users logged in securely using short-lived access tokens and httpOnly refresh cookies.",
-  "content": "Relying on a single long-lived token creates security risks if it gets intercepted. By pairing a 15-minute access token with a 7-day httpOnly refresh cookie, your app stays both secure and seamless for end users."
-}
-
-<> 2026-11-30T191749.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with TypeScript in Express",
-  "description": "A quick guide to setting up a strongly-typed Node.js backend using Express and TypeScript.",
-  "content": "Adding TypeScript to your Express server catches bugs early and improves code maintainability. Start by initializing your tsconfig.json, installing @types/express, and organizing your app into clear controller, service, and repository layers."
-}
-
-<> 2026-11-30T191740.201.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/user/refresh
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191655.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191528.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191521.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191409.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191408.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191335.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T191301.404.html
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T190010.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185939.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185924.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185922.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185816.500.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTA2MTksImV4cCI6MTc5NjA1MTIxOX0.iyuHyylioOnQSXchNzv2M8VxqgTEalVzADP2T0XlhDg
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185753.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "name": "Koryun Melikyan",
-  "email": "koryunmelikyan9@gmail.com",
-  "password": "mypassword"
-}
-
-<> 2026-11-30T185659.201.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185335.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185311.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185110.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185105.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185027-1.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/:2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185027.500.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post/2fec87c1-c687-478f-9920-633b4d91fd14
-
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data",
-  "description": "A brief introduction to organizing information using standard JSON key-value pairs.",
-  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write, and easy for machines to parse and generate."
-}
-
-<> 2026-11-30T185019.500.json
 
 ###

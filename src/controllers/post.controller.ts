@@ -20,10 +20,12 @@ class PostController {
 
     async getOne(req: Request, res: Response, next: NextFunction) {
         try {
-            const id = req.params.id! as string;
-            const post = await postService.getOne(id);
 
-            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Found. ID: ${id}`, post))
+            console.log(req.params.slug, 'asasasasa');
+            const slug = req.params.slug! as string;
+            const post = await postService.getOne(slug);
+
+            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Found. Slug: ${slug}`, post))
         } catch (error) {
             next(error);
         }
@@ -39,7 +41,7 @@ class PostController {
 
             const posts = await postService.getAllAndCount(Number(limit), Number(offset), String(author));
 
-            return res.status(200).json(ApiSuccess.OK<{}>(`Posts`, posts))
+            return res.status(200).json(ApiSuccess.OK<{count: number, rows: PostAttributes[]}>(`All Posts`, posts))
         } catch (error) {
             next(error);
         }

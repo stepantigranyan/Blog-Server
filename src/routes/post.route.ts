@@ -6,7 +6,7 @@ const postRouter = Router();
 
 postRouter.post('/', checkAuth, postController.create);
 postRouter.get('/', postController.getAll);
-postRouter.get('/:id', postController.getOne);
+postRouter.get('/:slug', postController.getOne);
 postRouter.put('/:id', postController.edit);
 postRouter.delete('/:id', postController.delete);
 

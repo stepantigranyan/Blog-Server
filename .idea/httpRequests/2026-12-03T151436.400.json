@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "message": "Registration failed. Please fix the highlighted fields.",
+  "errors": {
+    "password": "Password must contain at least one uppercase letter"
+  },
+  "success": false
+}

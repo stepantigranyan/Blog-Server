@@ -1,0 +1,24 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "All Posts",
+  "data": {
+    "count": 1,
+    "rows": [
+      {
+        "id": "f80ab7b9-a03b-4999-9785-bb46b26160d1",
+        "title": "Getting Started with REST APIs",
+        "description": "A beginner-friendly guide to understanding how RESTful APIs work and how to send JSON payloads.",
+        "content": "REST APIs use standard HTTP methods like GET, POST, PUT, and DELETE to manage resources. When creating a new post, you typically send a POST request with a JSON body containing your data...",
+        "slug": "7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis",
+        "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+        "createdAt": "2026-12-03T14:42:10.975Z",
+        "updatedAt": "2026-12-03T14:42:10.975Z",
+        "author": {
+          "id": "86f87668-f179-453a-9901-2d16e68a59a5",
+          "username": "Stepan Tigranyan"
+        }
+      }
+    ]
+  }
+}

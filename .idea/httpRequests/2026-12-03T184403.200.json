@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "All Posts",
+  "data": {
+    "count": 0,
+    "rows": []
+  }
+}

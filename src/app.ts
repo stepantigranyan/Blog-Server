@@ -19,7 +19,7 @@ app.use(
     })
 );
 
-app.use(`/${process.env.API_KEY!}`, mainRouter);
+app.use(`/api`, mainRouter);
 app.use(errorMiddleware);
 
 export default app;

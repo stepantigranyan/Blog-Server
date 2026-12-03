@@ -14,22 +14,22 @@ class PostService {
         return await postRepository.create(userId, { slug, ...postCreationData });
     }
 
-    async getOne(id: string) {
+    async getOne(slug: string) {
         return await postRepository.getOne({
-            where: {id},
+            where: {slug},
             include: [{model: UserModel, as: 'author', attributes: ['username']}],
-            rejectOnEmpty: ApiError.NotFound(`Post with id '${id}' not found`)
+            rejectOnEmpty: ApiError.NotFound(`Post with id '${slug}' not found`)
         });
     }
 
     async getAllAndCount(limit: number, offset: number, author: string | undefined) {
-        if (author) {
-            return await postRepository.getAllAndCount({
-                limit,
-                offset,
-                include: [{model: UserModel, as: 'author', attributes: ['id', 'username'], where: { id: author}}],
-            });
-        }
+        // if (author) {
+        //     return await postRepository.getAllAndCount({
+        //         limit,
+        //         offset,
+        //         include: [{model: UserModel, as: 'author', attributes: ['id', 'username'], where: { id: author}}],
+        //     });
+        // }
 
         return await postRepository.getAllAndCount({
             limit,
