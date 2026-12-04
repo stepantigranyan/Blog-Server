@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "a70f205c-3c6e-430f-a344-7cc21d571d50",
+    "slug": "b3ed0cd1_99bd_4033_ac63_265981403759post_4_introduction_to_version_control_with_git",
+    "title": "Post 4: Introduction to Version Control with Git",
+    "description": "Essential Git commands and branching workflows every developer should know.",
+    "content": "Git tracks changes across your codebase and enables seamless collaboration across teams. Understanding commits, branches, merges, and pull requests prevents code conflicts and preserves project history.",
+    "userId": "ccfeb5fe-c4b5-405e-80e3-35028a67f2b0",
+    "updatedAt": "2026-12-04T14:31:09.471Z",
+    "createdAt": "2026-12-04T14:31:09.471Z"
+  }
+}

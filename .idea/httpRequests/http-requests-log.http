@@ -1,3 +1,402 @@
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Post 4: Introduction to Version Control with Git",
+  "description": "Essential Git commands and branching workflows every developer should know.",
+  "content": "Git tracks changes across your codebase and enables seamless collaboration across teams. Understanding commits, branches, merges, and pull requests prevents code conflicts and preserves project history."
+}
+
+<> 2026-12-04T183109.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
+Accept: application/json
+Content-Type: application/json
+
+{
+    "title": "Post 3: Mastering CSS Grid Layouts",
+    "description": "How to build complex two-dimensional page structures cleanly using CSS Grid.",
+    "content": "CSS Grid allows developers to define rows and columns simultaneously without relying on fragile floats or positioning hacks. Using properties like grid-template-areas makes layouts intuitive and responsive."
+  }
+
+<> 2026-12-04T183101.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Post 2: Understanding RESTful APIs",
+  "description": "Learn the core principles of REST architecture and how client-server communication works.",
+  "content": "RESTful APIs rely on stateless HTTP methods such as GET, POST, PUT, and DELETE to manage resources. Designing clean, predictable endpoints improves maintainability and developer experience."
+
+<> 2026-12-04T183048.500.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Post 1: Getting Started with Modern Web Development",
+  "description": "A foundational overview of HTML, CSS, and JavaScript for building responsive websites.",
+  "content": "Modern web development begins with semantic HTML, flexible CSS layouts like Flexbox and Grid, and interactive JavaScript. Mastering these core technologies sets a strong base before moving on to frameworks."
+}
+
+<> 2026-12-04T183036.201.json
+
+###
+POST http://localhost:5000/api/user/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-04T182916.200.json
+
+###
+POST http://localhost:5000/user/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-04T182902.404.html
+
+###
+POST http://localhost:5000/user/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-04T182900.404.html
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "GraphQL Basics for Frontend Developers",
+  "description": "Fetching exact data requirements with strongly typed schemas and queries.",
+  "content": "GraphQL allows clients to request precisely the fields they need in a single network call, avoiding over-fetching and under-fetching. Its introspective schema serves as living documentation between backend and frontend teams."
+}
+
+<> 2026-12-04T151357.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Automating Testing Pipelines",
+  "description": "Balancing unit, integration, and end-to-end tests for reliable releases.",
+  "content": "A strong testing pyramid relies on fast unit tests for isolated logic, integration tests for module interactions, and targeted end-to-end tests for critical user journeys. Running tests automatically on every pull request catches regressions early."
+}
+
+<> 2026-12-04T151350.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Automating Testing Pipelines",
+  "description": "Balancing unit, integration, and end-to-end tests for reliable releases.",
+  "content": "A strong testing pyramid relies on fast unit tests for isolated logic, integration tests for module interactions, and targeted end-to-end tests for critical user journeys. Running tests automatically on every pull request catches regressions early."
+}
+
+<> 2026-12-04T151348.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "CSS Grid vs. Flexbox",
+  "description": "When to use two-dimensional grids versus one-dimensional flexible layouts.",
+  "content": "Flexbox excels at aligning items along a single row or column, making it ideal for navigation bars and card internals. CSS Grid handles two-dimensional layouts simultaneously, giving precise control over overall page structure."
+}
+
+<> 2026-12-04T151333.201.json
+
+###
+POST http://localhost:5000/api/user/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-04T151253.200.json
+
+###
+POST http://localhost:5000/api/user/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Building Resilient Microservices",
+  "description": "Patterns for handling network failures and service dependencies gracefully.",
+  "content": "Distributed systems inevitably experience latency spikes and partial outages. Implementing timeouts, retries with exponential backoff, and circuit breakers prevents cascading failures across interconnected services."
+}
+
+<> 2026-12-04T151155.401.json
+
+###
+GET http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Building Resilient Microservices",
+  "description": "Patterns for handling network failures and service dependencies gracefully.",
+  "content": "Distributed systems inevitably experience latency spikes and partial outages. Implementing timeouts, retries with exponential backoff, and circuit breakers prevents cascading failures across interconnected services."
+}
+
+<> 2026-12-04T134618.200.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Building Resilient Microservices",
+  "description": "Patterns for handling network failures and service dependencies gracefully.",
+  "content": "Distributed systems inevitably experience latency spikes and partial outages. Implementing timeouts, retries with exponential backoff, and circuit breakers prevents cascading failures across interconnected services."
+}
+
+<> 2026-12-04T134445.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Version Control Workflows with Git",
+  "description": "Comparing feature branching and trunk-based development for teams.",
+  "content": "Git enables collaborative software engineering through branching and merging strategies. Trunk-based development encourages small, frequent integrations backed by automated tests, reducing merge conflicts and accelerating release cycles."
+}
+
+<> 2026-12-04T134437.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Optimizing Core Web Vitals",
+  "description": "Techniques to improve loading speed, interactivity, and visual stability.",
+  "content": "Core Web Vitals measure real-world user experience through metrics like Largest Contentful Paint and Cumulative Layout Shift. Optimizing images, deferring non-critical JavaScript, and reserving layout space for media directly improve scores."
+}
+
+<> 2026-12-04T134428.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Securing Web Applications Against Common Threats",
+  "description": "Essential defenses against XSS, CSRF, and injection vulnerabilities.",
+  "content": "Application security starts with validating and sanitizing all user inputs, using parameterized database queries, and enforcing strict Content Security Policies. Regularly auditing dependencies also reduces exposure to known vulnerabilities."
+}
+
+<> 2026-12-04T134420.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Effective State Management in React",
+  "description": "Choosing between local state, context, and external state libraries.",
+  "content": "Managing state effectively requires separating server cache state from client UI state. Keep state as close as possible to the components that need it, and introduce global stores only when multiple distant components share complex updates."
+}
+
+<> 2026-12-04T134404.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Database Indexing Fundamentals",
+  "description": "How indexes accelerate read queries and when to use them wisely.",
+  "content": "Database indexes act like a table of contents, allowing query engines to locate rows without scanning entire tables. While B-tree and hash indexes dramatically speed up lookups, excessive indexing can slow down write operations and consume extra storage."
+}
+
+<> 2026-12-04T134355.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Introduction to Containerization with Docker",
+  "description": "How containers solve environment consistency issues across development and production.",
+  "content": "Docker packages an application along with its dependencies into a lightweight, portable container. This eliminates discrepancies between local machines and staging or production servers, simplifying deployment pipelines."
+}
+
+<> 2026-12-04T134346.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Understanding RESTful API Design",
+  "description": "Best practices for structuring predictable and maintainable HTTP endpoints.",
+  "content": "A well-designed REST API uses clear resource-based URLs, standard HTTP methods, and meaningful status codes. Consistent pagination, filtering, and error response formats make integration straightforward for frontend and third-party consumers."
+}
+
+<> 2026-12-04T134338.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Designing Accessible User Interfaces",
+  "description": "Practical principles for building inclusive digital products for all users.",
+  "content": "Web accessibility ensures that people with visual, auditory, motor, or cognitive disabilities can navigate applications effectively. Semantic HTML, sufficient color contrast, keyboard navigation, and descriptive ARIA attributes form the foundation of inclusive design."
+}
+
+<> 2026-12-04T134330.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with TypeScript",
+  "description": "Why static typing improves code quality and scalability in JavaScript projects.",
+  "content": "TypeScript adds static type definitions to JavaScript, helping teams catch errors during compilation rather than at runtime. Features like interfaces, generics, and type inference make large codebases easier to refactor and document."
+}
+
+<> 2026-12-04T134320.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Modern Web Development Trends",
+  "description": "An overview of key shifts shaping frontend and backend web architectures.",
+  "content": "Modern web development continues to prioritize speed, accessibility, and developer experience. Edge computing and serverless functions reduce latency by running logic closer to users, while component-driven frameworks streamline UI maintenance."
+}
+
+<> 2026-12-04T134309.201.json
+
+###
+POST http://localhost:5000/api/user/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-04T134046.200.json
+
+###
+POST http://localhost:5000/api/user/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000",
+}
+
+<> 2026-12-04T134039.500.json
+
+###
+POST http://localhost:5000/api/user/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-04T133943.401.json
+
+###
+POST http://localhost:5000/api/user/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "5 Simple Tips for Better Sleep",
+  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
+  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+}
+
+<> 2026-12-04T133942.401.json
+
+###
 GET http://localhost:5000/api/post/7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
 Accept: application/json
@@ -286,338 +685,5 @@ Content-Type: application/json
 }
 
 <> 2026-12-03T183821.400.json
-
-###
-POST http://localhost:5000/api/user/registration
-Content-Type: application/json
-
-{
-  "title": "stepantigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-03T183810.400.json
-
-###
-POST http://localhost:5000/api/user/registration
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-03T163510.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-03T163459.404.html
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-03T151450.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "mahacac20000"
-}
-
-<> 2026-12-03T151436.400.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "ste",
-  "username": "S",
-  "password": "sda"
-}
-
-<> 2026-12-02T094654.400.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-<> 2026-12-02T094643.400.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "ste",
-  "username": "S",
-  "password": "sda"
-}
-
-<> 2026-12-02T094314.400.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "stepanntigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-02T094217.201.json
-
-###
-POST http://localhost:5000/gtty3420897sdfb123fds9032048/user/registration
-Content-Type: application/json
-
-{
-  "email": "stepanntigranyan9@gmail.com",
-  "username": "Stepan Tigranyan",
-  "password": "mahacac20000"
-}
-
-<> 2026-12-02T094154.400.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data"
-}
-
-<> 2026-11-30T203936.200.json
-
-###
-DELETE http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data"
-}
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data"
-}
-
-<> 2026-11-30T193041.200.json
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured Data"
-}
-
-<> 2026-11-30T193031.200.json
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T193008.200.json
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192938.500.json
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192937.500.json
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192935.500.json
-
-###
-PUT http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192932.404.html
-
-###
-PATCH http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192913.500.json
-
-###
-PATCH http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192912.500.json
-
-###
-PATCH http://localhost:5000/gtty3420897sdfb123fds9032048/post/:aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192905.500.json
-
-###
-PATCH http://localhost:5000/gtty3420897sdfb123fds9032048/post/aadf5be6-3d2a-43e4-b09f-f1a92f03a200
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Structured"
-}
-
-<> 2026-11-30T192858.404.html
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?author=65f46f97-c89d-413c-bcae-ebc98710f609
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T192222.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?author=dsa
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T192209.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?limit=1
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T192059.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?author=koryun
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T192050.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?author=as
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T192028.200.json
-
-###
-GET http://localhost:5000/gtty3420897sdfb123fds9032048/post?author=as
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZjQ2Zjk3LWM4OWQtNDEzYy1iY2FlLWViYzk4NzEwZjYwOSIsIm5hbWUiOiJLb3J5dW4gTWVsaWt5YW4iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYwNTE4MTUsImV4cCI6MTc5NjA1MjQxNX0.nbSIabR8zwkZLpWJM-HVkNdYNS_eY_dh6gq3J0A8XlU
-Content-Type: application/json
-
-{
-  "title": "Writing Clean Association Queries in Sequelize",
-  "description": "Tips for filtering and selecting specific columns across related PostgreSQL tables.",
-  "content": "When querying related models in Sequelize, placing attributes and where clauses directly inside the include array keeps your SQL queries fast and prevents unnecessary data from being sent over the network."
-}
-
-<> 2026-11-30T191928.500.json
 
 ###

@@ -22,7 +22,7 @@ class PostService {
         });
     }
 
-    async getAllAndCount(limit: number, offset: number, author: string | undefined) {
+    async getAllAndCount(limit: number, offset: number) {
         // if (author) {
         //     return await postRepository.getAllAndCount({
         //         limit,

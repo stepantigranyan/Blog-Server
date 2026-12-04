@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "d539de78-b004-4dd8-adf0-b078186088b5",
+    "slug": "08e4fc44_f026_441d_bfbe_2a9c32703a8dintroduction_to_containerization_with_docker",
+    "title": "Introduction to Containerization with Docker",
+    "description": "How containers solve environment consistency issues across development and production.",
+    "content": "Docker packages an application along with its dependencies into a lightweight, portable container. This eliminates discrepancies between local machines and staging or production servers, simplifying deployment pipelines.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T09:43:46.734Z",
+    "createdAt": "2026-12-04T09:43:46.734Z"
+  }
+}

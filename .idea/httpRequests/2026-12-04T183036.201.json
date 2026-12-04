@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "d02d16fe-0c03-4eb6-9a07-4e750ec530a0",
+    "slug": "146c9239_4239_46eb_937e_eda275a8507epost_1_getting_started_with_modern_web_development",
+    "title": "Post 1: Getting Started with Modern Web Development",
+    "description": "A foundational overview of HTML, CSS, and JavaScript for building responsive websites.",
+    "content": "Modern web development begins with semantic HTML, flexible CSS layouts like Flexbox and Grid, and interactive JavaScript. Mastering these core technologies sets a strong base before moving on to frameworks.",
+    "userId": "ccfeb5fe-c4b5-405e-80e3-35028a67f2b0",
+    "updatedAt": "2026-12-04T14:30:36.622Z",
+    "createdAt": "2026-12-04T14:30:36.622Z"
+  }
+}

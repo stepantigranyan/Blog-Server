@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "f043a3ee-68f2-442a-b394-8351cebcd48d",
+    "slug": "2fa56773_ddff_441a_a5ce_a1fe1c8d9534post_3_mastering_css_grid_layouts",
+    "title": "Post 3: Mastering CSS Grid Layouts",
+    "description": "How to build complex two-dimensional page structures cleanly using CSS Grid.",
+    "content": "CSS Grid allows developers to define rows and columns simultaneously without relying on fragile floats or positioning hacks. Using properties like grid-template-areas makes layouts intuitive and responsive.",
+    "userId": "ccfeb5fe-c4b5-405e-80e3-35028a67f2b0",
+    "updatedAt": "2026-12-04T14:31:01.056Z",
+    "createdAt": "2026-12-04T14:31:01.056Z"
+  }
+}

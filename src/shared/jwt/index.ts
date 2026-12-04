@@ -1,6 +1,6 @@
 import jwt from 'jsonwebtoken';
 
-import UserDto from "@/dtos/user.dto.js";
+import UserTokenDto from "@/dtos/user.dto.js";
 
 export interface Tokens {
     accessToken: string;
@@ -8,7 +8,7 @@ export interface Tokens {
 }
 
 class JWTService {
-    generateTokens(payload: UserDto) {
+    generateTokens(payload: UserTokenDto) {
         const accessToken = jwt.sign(payload, process.env.JWT_SECRET!, {
             expiresIn: '10m',
         });
@@ -22,7 +22,7 @@ class JWTService {
 
     validateToken(token: string) {
         try {
-            return jwt.verify(token, process.env.JWT_SECRET!) as UserDto;
+            return jwt.verify(token, process.env.JWT_SECRET!) as UserTokenDto;
         } catch (error) {
             return null;
         }

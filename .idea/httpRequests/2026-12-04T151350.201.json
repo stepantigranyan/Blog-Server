@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "f55181fe-04d5-46d3-967e-32059dcd05fe",
+    "slug": "401d4d73_e892_4828_91ae_ade729b61713automating_testing_pipelines",
+    "title": "Automating Testing Pipelines",
+    "description": "Balancing unit, integration, and end-to-end tests for reliable releases.",
+    "content": "A strong testing pyramid relies on fast unit tests for isolated logic, integration tests for module interactions, and targeted end-to-end tests for critical user journeys. Running tests automatically on every pull request catches regressions early.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T11:13:50.467Z",
+    "createdAt": "2026-12-04T11:13:50.467Z"
+  }
+}

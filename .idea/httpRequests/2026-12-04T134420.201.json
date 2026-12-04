@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "30aa9fb2-96d9-4497-b24a-fb4d2bd3421f",
+    "slug": "a267baf4_dbf4_4b19_9afa_b84043862515securing_web_applications_against_common_threats",
+    "title": "Securing Web Applications Against Common Threats",
+    "description": "Essential defenses against XSS, CSRF, and injection vulnerabilities.",
+    "content": "Application security starts with validating and sanitizing all user inputs, using parameterized database queries, and enforcing strict Content Security Policies. Regularly auditing dependencies also reduces exposure to known vulnerabilities.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T09:44:20.044Z",
+    "createdAt": "2026-12-04T09:44:20.044Z"
+  }
+}

@@ -20,8 +20,6 @@ class PostController {
 
     async getOne(req: Request, res: Response, next: NextFunction) {
         try {
-
-            console.log(req.params.slug, 'asasasasa');
             const slug = req.params.slug! as string;
             const post = await postService.getOne(slug);
 
@@ -33,13 +31,8 @@ class PostController {
 
     async getAll(req: Request, res: Response, next: NextFunction) {
         try {
-            const limit = req.query.limit  ?? 8;
-            const offset = req.query.offset ?? 0;
-            const sort = req.query.sort ?? 'DESC';
-
-            const author = req.query.author ?? '65f46f97-c89d-413c-bcae-ebc98710f609';
-
-            const posts = await postService.getAllAndCount(Number(limit), Number(offset), String(author));
+            const { offset, limit } = req.query;
+            const posts = await postService.getAllAndCount(Number(limit), Number(offset));
 
             return res.status(200).json(ApiSuccess.OK<{count: number, rows: PostAttributes[]}>(`All Posts`, posts))
         } catch (error) {

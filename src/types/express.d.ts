@@ -1,9 +1,9 @@
-import UserDto from "@/dtos/user.dto.js";
+import UserTokenDto from "@/dtos/user.dto.js";
 
 declare global {
     namespace Express {
         interface Request {
-            user: UserDto;
+            user: UserTokenDto;
         }
     }
 }

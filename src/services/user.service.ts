@@ -4,7 +4,7 @@ import userRepository from "@repositories/user.repository.js";
 import tokenRepository from "@repositories/token.repository.js";
 
 import {UserCreationAttributes} from "@models/user.model.js";
-import UserDto from "@/dtos/user.dto.js";
+import { UserTokenDto, UserInfoDto } from "@/dtos/user.dto.js";
 
 import jwtService, {Tokens} from '@shared/jwt/index.js'
 import ApiError from "@shared/errors/ApiError.js";
@@ -13,7 +13,7 @@ export interface RegistrationAttributes extends UserCreationAttributes {}
 export interface LoginAttributes extends Omit<UserCreationAttributes, 'username'> {}
 export interface AuthResponse {
     tokens: Tokens;
-    user: UserDto;
+    user: UserInfoDto;
 }
 
 class UserService {
@@ -27,14 +27,15 @@ class UserService {
         const hashedPassword = await bcrypt.hash(registrationData.password, 5);
 
         const newUser = await userRepository.create({...registrationData, password: hashedPassword});
-        const userDto = new UserDto(newUser);
+        const userDto = new UserTokenDto(newUser);
+        const info = new UserInfoDto(newUser)
 
         const tokens = jwtService.generateTokens({...userDto});
         await tokenRepository.create(userDto.id, tokens.refreshToken);
 
         return {
             tokens: tokens,
-            user: userDto,
+            user: info,
         } as AuthResponse;
     }
 
@@ -46,14 +47,15 @@ class UserService {
             throw ApiError.NotFound('Invalid username or password.');
         }
 
-        const userDto = new UserDto(owner);
+        const userDto = new UserTokenDto(owner);
+        const info = new UserInfoDto(owner);
 
         const tokens = jwtService.generateTokens({...userDto});
         await tokenRepository.create(userDto.id, tokens.refreshToken);
 
         return {
             tokens: tokens,
-            user: userDto,
+            user: info,
         } as AuthResponse;
     }
 
@@ -87,14 +89,15 @@ class UserService {
         }
 
         const existingUser = (await userRepository.getOneById(userData.id))!;
-        const userDto = new UserDto(existingUser);
+        const userDto = new UserTokenDto(existingUser);
+        const info = new UserInfoDto(existingUser);
 
         const tokens = jwtService.generateTokens({...userDto});
         await tokenRepository.update(oldRefreshToken, tokens.refreshToken);
 
         return {
             tokens: tokens,
-            user: userDto,
+            user: info,
         } as AuthResponse;
     }
 }

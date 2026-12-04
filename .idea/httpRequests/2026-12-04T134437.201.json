@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "2f581f04-caab-492b-8d3d-7e75dfb08948",
+    "slug": "dfc8522e_7545_42ee_86a0_d3acda8cacb9version_control_workflows_with_git",
+    "title": "Version Control Workflows with Git",
+    "description": "Comparing feature branching and trunk-based development for teams.",
+    "content": "Git enables collaborative software engineering through branching and merging strategies. Trunk-based development encourages small, frequent integrations backed by automated tests, reducing merge conflicts and accelerating release cycles.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T09:44:37.950Z",
+    "createdAt": "2026-12-04T09:44:37.950Z"
+  }
+}

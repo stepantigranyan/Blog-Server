@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "42ac92f6-e9ab-4ff4-a9b3-016e563e2df1",
+    "slug": "52154e2a_712f_4907_8746_0d6923d3fb29modern_web_development_trends",
+    "title": "Modern Web Development Trends",
+    "description": "An overview of key shifts shaping frontend and backend web architectures.",
+    "content": "Modern web development continues to prioritize speed, accessibility, and developer experience. Edge computing and serverless functions reduce latency by running logic closer to users, while component-driven frameworks streamline UI maintenance.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T09:43:09.561Z",
+    "createdAt": "2026-12-04T09:43:09.561Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "3c1f1922-16ff-4087-acb9-971eddd2ede3",
+    "slug": "31acea3b_ae29_43cb_9b15_10a076e391b1effective_state_management_in_react",
+    "title": "Effective State Management in React",
+    "description": "Choosing between local state, context, and external state libraries.",
+    "content": "Managing state effectively requires separating server cache state from client UI state. Keep state as close as possible to the components that need it, and introduce global stores only when multiple distant components share complex updates.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T09:44:04.774Z",
+    "createdAt": "2026-12-04T09:44:04.774Z"
+  }
+}

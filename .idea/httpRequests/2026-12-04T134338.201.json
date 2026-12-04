@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "cf9abbca-cb8d-40ed-a6d1-aae77f0fd2d4",
+    "slug": "f24a7c1c_c727_4cf8_82f4_6cb623f697f0understanding_restful_api_design",
+    "title": "Understanding RESTful API Design",
+    "description": "Best practices for structuring predictable and maintainable HTTP endpoints.",
+    "content": "A well-designed REST API uses clear resource-based URLs, standard HTTP methods, and meaningful status codes. Consistent pagination, filtering, and error response formats make integration straightforward for frontend and third-party consumers.",
+    "userId": "86f87668-f179-453a-9901-2d16e68a59a5",
+    "updatedAt": "2026-12-04T09:43:38.334Z",
+    "createdAt": "2026-12-04T09:43:38.334Z"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "You're signed in.",
+  "data": {
+    "tokens": {
+      "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E",
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NjM1Nn0.aurFueT4o7j4QpcgC54kUHYq5z3WOhYXg2kQ0gCL8WQ"
+    },
+    "user": {
+      "id": "ccfeb5fe-c4b5-405e-80e3-35028a67f2b0",
+      "username": "Stepan Tigranyan",
+      "email": "stepantigranyan9@gmail.com",
+      "createdAt": "2026-12-04T14:22:28.908Z"
+    }
+  }
+}

@@ -1,10 +1,10 @@
-GET http://localhost:5000/api/post/7dd497f6_4883_4eee_8591_e6d4026631b7getting_started_with_rest_apis
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzMTAxOTgsImV4cCI6MTc5NjMxMDc5OH0.g2J1HmLP2V8n81Od5XWlZbC5K1v_RBVm1ei7DIKiQ8U
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
 Accept: application/json
 Content-Type: application/json
 
 {
-  "title": "5 Simple Tips for Better Sleep",
-  "description": "Practical adjustments to your evening routine that can help you fall asleep faster and wake up refreshed.",
-  "content": "Quality sleep is essential for daily focus and energy. Start by setting a consistent bedtime, even on weekends.\n\nNext, keep your bedroom cool and dark, and try to avoid screens at least 30 minutes before lying down to reduce blue light exposure."
+  "title": "Post 4: Introduction to Version Control with Git",
+  "description": "Essential Git commands and branching workflows every developer should know.",
+  "content": "Git tracks changes across your codebase and enables seamless collaboration across teams. Understanding commits, branches, merges, and pull requests prevents code conflicts and preserves project history."
 }
