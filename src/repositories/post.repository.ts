@@ -24,6 +24,10 @@ class PostRepository {
         return await PostModel.findOne(findOneOptions);
     }
 
+    async getAll(findAllOptions?: FindOptions<PostAttributes>) {
+        return await PostModel.findAll(findAllOptions);
+    }
+
     async getAllAndCount(
         findAndCountOptions: FindAndCountOptions<PostAttributes>
     ) {

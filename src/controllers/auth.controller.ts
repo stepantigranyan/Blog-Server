@@ -4,7 +4,7 @@ import ApiSuccess from "@shared/success/ApiSuccess.js";
 
 const REFRESH_TOKEN = 'refreshToken';
 
-class UserController {
+class AuthController {
     async registration(req: Request, res: Response, next: NextFunction) {
         try {
             const userCreationAttributes: RegistrationAttributes = req.body;
@@ -13,7 +13,7 @@ class UserController {
             res.cookie('refreshToken', newUser.tokens.refreshToken, {
                 httpOnly: true,
                 maxAge: 1000 * 60 * 30,
-            })
+            });
 
             return res.status(201).json(ApiSuccess.Created<AuthResponse>('User registered successfully.', newUser));
         } catch (error) {
@@ -65,4 +65,4 @@ class UserController {
     }
 }
 
-export default new UserController();
+export default new AuthController();

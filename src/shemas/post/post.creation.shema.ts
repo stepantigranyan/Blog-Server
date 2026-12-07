@@ -6,17 +6,15 @@ export interface PostValidationAttributes extends Omit<PostAttributes, 'id' | 'c
 export const PostCreationShema = z.object({
     title: z
         .string()
-        .min(2, 'Title must be at least 3 characters long')
-        .max(100, 'Title must be 100 characters or less.'),
+        .min(2, 'Title must be at least 3 characters long'),
 
     description: z
         .string()
-        .min(3, "Description must be at least 3 characters long")
-        .max(100, "Description must be at least 50 characters long"),
+        .min(3, "Description must be at least 3 characters long"),
 
     content: z
         .string()
-        .min(50, "Content must be at least 8 characters long")
+        .min(50, "Content must be at least 50 characters long")
 }) satisfies z.ZodType<PostValidationAttributes>;
 
 export type PostValidationInput = z.infer<typeof PostCreationShema>;

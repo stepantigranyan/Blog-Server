@@ -5,34 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="016c57c6-0010-43f9-8d42-39ca5418cdfe" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.http" beforeDir="false" afterPath="$PROJECT_DIR$/.http" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T191928.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192028.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192050.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192059.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192209.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192222.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192858.404.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192905.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192912.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192913.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192932.404.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192935.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192937.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T192938.500.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T193008.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T193031.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T193041.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-11-30T203936.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-02T094154.400.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-02T094217.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-02T094314.400.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/http-client.cookies" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/http-client.cookies" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/http-requests-log.http" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/http-requests-log.http" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/controllers/post.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/post.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/user.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/auth.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/post/post.creation.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/post/post.validation.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/user.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/auth.validation.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/repositories/post.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/post.repository.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/index.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/routes/post.route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/post.route.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/user.router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/auth.router.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/services/post.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/post.service.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shemas/auth.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/auth.shema.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shemas/post/post.creation.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/post/post.creation.shema.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -175,7 +159,10 @@
       <workItem from="1796186236448" duration="17508000" />
       <workItem from="1796296128493" duration="5687000" />
       <workItem from="1796305663229" duration="7140000" />
-      <workItem from="1796377018183" duration="5516000" />
+      <workItem from="1796377018183" duration="10080000" />
+      <workItem from="1796640702773" duration="907000" />
+      <workItem from="1796641773847" duration="13000" />
+      <workItem from="1796641806942" duration="6323000" />
     </task>
     <servers />
   </component>

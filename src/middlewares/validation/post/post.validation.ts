@@ -3,7 +3,7 @@ import {formatFieldErrors} from "@lib/utils.js";
 import ApiError from "@shared/errors/ApiError.js";
 import {PostCreationShema, PostValidationAttributes, PostValidationErrors} from "@shemas/post/post.creation.shema.js";
 
-export const postCreationValidator = (req: Request, res: Response, next: NextFunction ) => {
+export const postValidator = (req: Request, res: Response, next: NextFunction ) => {
     try {
         const rawData: PostValidationAttributes = req.body;
 

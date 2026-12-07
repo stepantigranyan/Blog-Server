@@ -29,6 +29,17 @@ class PostController {
         }
     }
 
+    async getMy(req: Request, res: Response, next: NextFunction) {
+        try {
+            const id = req.user.id;
+            const posts = await postService.getMy(id);
+
+            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Yout posts.`, posts))
+        } catch (error) {
+            next(error);
+        }
+    }
+
     async getAll(req: Request, res: Response, next: NextFunction) {
         try {
             const { offset, limit } = req.query;

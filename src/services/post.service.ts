@@ -22,6 +22,10 @@ class PostService {
         });
     }
 
+    async getMy(id: string) {
+        return await postRepository.getAll({ where: { userId: id } });
+    }
+
     async getAllAndCount(limit: number, offset: number) {
         // if (author) {
         //     return await postRepository.getAllAndCount({
