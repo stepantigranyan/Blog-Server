@@ -11,7 +11,6 @@ export const errorMiddleware = (
         return res.status(error.status).json({ ...error });
     }
 
-    console.log(error);
     return res
         .status(500)
         .json({

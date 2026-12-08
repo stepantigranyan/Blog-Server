@@ -42,8 +42,8 @@ class PostController {
 
     async getAll(req: Request, res: Response, next: NextFunction) {
         try {
-            const { offset, limit } = req.query;
-            const posts = await postService.getAllAndCount(Number(limit), Number(offset));
+            const { offset, limit, content } = req.query;
+            const posts = await postService.getAllAndCount(Number(limit), Number(offset), String(content));
 
             return res.status(200).json(ApiSuccess.OK<{count: number, rows: PostAttributes[]}>(`All Posts`, posts))
         } catch (error) {

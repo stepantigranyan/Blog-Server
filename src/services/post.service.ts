@@ -1,3 +1,5 @@
+import { Op } from "sequelize";
+
 import postRepository from '@repositories/post.repository.js';
 
 import {PostCreationAttributes} from '@models/post.model.js';
@@ -26,14 +28,20 @@ class PostService {
         return await postRepository.getAll({ where: { userId: id } });
     }
 
-    async getAllAndCount(limit: number, offset: number) {
-        // if (author) {
-        //     return await postRepository.getAllAndCount({
-        //         limit,
-        //         offset,
-        //         include: [{model: UserModel, as: 'author', attributes: ['id', 'username'], where: { id: author}}],
-        //     });
-        // }
+    async getAllAndCount(limit: number, offset: number, content?: string) {
+        if (content && content.trim().length > 0) {
+            return await postRepository.getAllAndCount({
+                limit,
+                offset,
+                where: {
+                    [Op.or]: {
+                        title: { [Op.iLike]: `%${content}%` },
+                        description: { [Op.iLike]: `%${content}%` },
+                    }
+                },
+                include: [{model: UserModel, as: 'author', attributes: ['id', 'username']}],
+            });
+        }
 
         return await postRepository.getAllAndCount({
             limit,

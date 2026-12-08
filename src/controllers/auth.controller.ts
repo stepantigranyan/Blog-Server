@@ -12,7 +12,7 @@ class AuthController {
 
             res.cookie('refreshToken', newUser.tokens.refreshToken, {
                 httpOnly: true,
-                maxAge: 1000 * 60 * 30,
+                maxAge: 1000 * 60 * 60 * 24 * 30,
             });
 
             return res.status(201).json(ApiSuccess.Created<AuthResponse>('User registered successfully.', newUser));
@@ -28,7 +28,7 @@ class AuthController {
 
             res.cookie('refreshToken', user.tokens.refreshToken, {
                 httpOnly: true,
-                maxAge: 1000 * 60 * 30,
+                maxAge: 1000 * 60 * 60 * 24 * 30,
             });
 
             return res.status(200).json(ApiSuccess.OK<AuthResponse>('You\'re signed in.', user));
@@ -55,7 +55,7 @@ class AuthController {
 
             res.cookie(REFRESH_TOKEN, user.tokens.refreshToken, {
                 httpOnly: true,
-                maxAge: 1000 * 60 * 30,
+                maxAge: 1000 * 60 * 60 * 24 * 30,
             });
 
             return res.status(200).json(ApiSuccess.OK<AuthResponse>('User refreshed successfully.', user));

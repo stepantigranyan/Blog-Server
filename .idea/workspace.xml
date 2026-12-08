@@ -6,17 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="016c57c6-0010-43f9-8d42-39ca5418cdfe" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/post.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/post.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/user.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/auth.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/post/post.creation.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/post/post.validation.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/user.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/auth.validation.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/repositories/post.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/post.repository.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/post.route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/post.route.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/user.router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/auth.router.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/services/post.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/post.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shemas/auth.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/auth.shema.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shemas/post/post.creation.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/post/post.creation.shema.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -162,7 +151,7 @@
       <workItem from="1796377018183" duration="10080000" />
       <workItem from="1796640702773" duration="907000" />
       <workItem from="1796641773847" duration="13000" />
-      <workItem from="1796641806942" duration="6323000" />
+      <workItem from="1796641806942" duration="8051000" />
     </task>
     <servers />
   </component>
