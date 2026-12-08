@@ -18,7 +18,7 @@ class PostService {
 
     async getOne(slug: string) {
         return await postRepository.getOne({
-            where: {slug},
+            where: { slug },
             include: [{model: UserModel, as: 'author', attributes: ['username']}],
             rejectOnEmpty: ApiError.NotFound(`Post with id '${slug}' not found`)
         });
@@ -39,7 +39,7 @@ class PostService {
                         description: { [Op.iLike]: `%${content}%` },
                     }
                 },
-                include: [{model: UserModel, as: 'author', attributes: ['id', 'username']}],
+                include: [{ model: UserModel, as: 'author', attributes: ['id', 'username'] }],
             });
         }
 
@@ -50,10 +50,15 @@ class PostService {
         });
     }
 
-    async edit(id: string, postEditingData: Partial<PostCreationAttributes>) {
+    async edit(id: string, userId: string, postEditingData: Partial<PostCreationAttributes>) {
         const existingPost = await postRepository.getOneById(id, {
+            include: {
+                model: UserModel,
+                as: 'author',
+                where: { id: userId }
+            },
             rejectOnEmpty: ApiError.NotFound(
-                `Cannot edit post: no post found with id '${id}'`
+                `Cannot edit post '${id}'`
             )
         });
 

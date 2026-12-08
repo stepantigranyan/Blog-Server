@@ -55,8 +55,9 @@ class PostController {
         try {
            const id = req.params.id! as string;
            const editingData = req.body;
+           const userId = req.user.id as string;
 
-           const editedPost = await postService.edit(id, editingData);
+           const editedPost = await postService.edit(id, userId, editingData);
 
            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Edited successfully.`, editedPost));
         } catch (error) {
