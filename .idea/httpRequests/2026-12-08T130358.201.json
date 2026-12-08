@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "0b6bcd6f-af41-48d0-9244-3d71374e3f8d",
+    "slug": "93df4138_764f_44de_b822_acabebd0da2bcontainerizing_applications_with_docker",
+    "title": "Containerizing Applications with Docker",
+    "description": "A beginner's overview of packaging applications and their dependencies into portable containers.",
+    "content": "Docker eliminates the classic 'it works on my machine' problem by bundling code, runtimes, and system libraries into isolated containers. Using a simple Dockerfile, teams can guarantee consistent environments from local development all the way to production servers.",
+    "userId": "df60e31c-259b-4803-bdd5-d43ef755db8c",
+    "updatedAt": "2026-12-08T09:03:58.155Z",
+    "createdAt": "2026-12-08T09:03:58.155Z"
+  }
+}

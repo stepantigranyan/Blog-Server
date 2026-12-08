@@ -1,10 +1,10 @@
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
+POST http://localhost:5000/api/auth/registration
 Accept: application/json
 Content-Type: application/json
 
 {
-  "title": "Post 4: Introduction to Version Control with Git",
-  "description": "Essential Git commands and branching workflows every developer should know.",
-  "content": "Git tracks changes across your codebase and enables seamless collaboration across teams. Understanding commits, branches, merges, and pull requests prevents code conflicts and preserves project history."
+  "username": "Stepan Tigranyan",
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000",
+  "confirmPassword": "Mahacac20000"
 }

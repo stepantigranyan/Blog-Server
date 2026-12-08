@@ -6,6 +6,8 @@ export interface TokenAttributes {
     refreshToken: string;
     userId: string;
 
+    expiresIn: Date;
+
     createdAt?: string;
     updatedAt?: string;
 }
@@ -16,6 +18,8 @@ export class TokenModel extends Model<TokenAttributes, TokenCreationAttributes> 
     declare readonly id: string;
     declare refreshToken: string;
     declare readonly userId: string;
+
+    declare expiresIn: Date;
 
     declare readonly createdAt: string;
     declare readonly updatedAt: string;
@@ -35,11 +39,15 @@ TokenModel.init(
         userId: {
             type: DataTypes.UUID,
             allowNull: false,
+        },
+        expiresIn: {
+            type: DataTypes.DATE,
+            allowNull: false,
         }
     },
     {
         sequelize,
         tableName: "tokens",
-        timestamps: false,
+        timestamps: true,
     }
 )

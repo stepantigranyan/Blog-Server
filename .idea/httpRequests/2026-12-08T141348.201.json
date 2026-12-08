@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "290a0abf-5568-4f92-aac4-c57b096d4da0",
+    "slug": "28cc7738_1e19_4618_8a8f_93d3c9b1e48bwhy_taking_a_walk_is_the_ultimate_cure_for_creative_block",
+    "title": "Why Taking a Walk Is the Ultimate Cure for Creative Block",
+    "description": "Stuck on a problem? Stepping away from your screen for a short walk can unlock fresh ideas and boost creative thinking.",
+    "content": "When you hit a mental wall, staring harder at your screen rarely produces a breakthrough. Your brain needs a change of scenery to make new connections.\n\nResearch shows that walking—especially outdoors—significantly boosts divergent thinking, the mental process used to generate creative ideas. Even a 10-minute stroll around the block shifts your brain out of rigid focus mode and into a relaxed, exploratory state.\n\nNext time you feel stuck:\n- Leave your phone in your pocket or at your desk.\n- Walk at a comfortable, unhurried pace.\n- Let your mind wander without forcing a solution.\n\nThe best ideas often show up the moment you stop chasing them.",
+    "userId": "f430ed08-561e-4d50-9402-b0641e8ab3b8",
+    "updatedAt": "2026-12-08T10:13:48.335Z",
+    "createdAt": "2026-12-08T10:13:48.335Z"
+  }
+}

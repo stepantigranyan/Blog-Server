@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "aa052d01-01c2-4271-926f-7fbfa05ff00b",
+    "slug": "5020fa3f_e72f_48ba_a882_411257e0ab5bthe_box_breathing_technique_navy_seals_use_to_stay_calm",
+    "title": "The Box Breathing Technique Navy SEALs Use to Stay Calm",
+    "description": "Feeling overwhelmed or anxious? Learn how four seconds of controlled breathing can reset your nervous system in under two minutes.",
+    "content": "When stress hits, your breathing becomes shallow and your heart rate spikes. Box breathing is a simple, proven method used by first responders and athletes to regain calm and focus quickly.\n\nFollow this four-step cycle:\n1. Inhale slowly through your nose for 4 seconds.\n2. Hold your breath gently for 4 seconds.\n3. Exhale completely through your mouth for 4 seconds.\n4. Hold with empty lungs for 4 seconds.\n\nRepeat this cycle four times. In less than two minutes, your heart rate slows down and your mind clears.",
+    "userId": "f430ed08-561e-4d50-9402-b0641e8ab3b8",
+    "updatedAt": "2026-12-08T10:14:20.566Z",
+    "createdAt": "2026-12-08T10:14:20.566Z"
+  }
+}

@@ -1,5 +1,7 @@
 import bcrypt from "bcryptjs";
 
+import {Op} from "sequelize";
+
 import userRepository from "@repositories/user.repository.js";
 import tokenRepository from "@repositories/token.repository.js";
 
@@ -16,7 +18,7 @@ export interface AuthResponse {
     user: UserInfoDto;
 }
 
-class UserService {
+class AuthService {
     async registration(registrationData: RegistrationAttributes) {
         const candidate = await userRepository.getOne({ where: { email: registrationData.email }, rejectOnEmpty: false});
 
@@ -51,6 +53,15 @@ class UserService {
         const info = new UserInfoDto(owner);
 
         const tokens = jwtService.generateTokens({...userDto});
+
+        await tokenRepository.delete({ where: {
+            id: userDto.id,
+                expiresIn: {
+                    [Op.lt]: new Date(),
+                }
+            }
+        });
+
         await tokenRepository.create(userDto.id, tokens.refreshToken);
 
         return {
@@ -102,4 +113,4 @@ class UserService {
     }
 }
 
-export default new UserService();
+export default new AuthService();

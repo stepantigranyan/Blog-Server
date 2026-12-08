@@ -1,4 +1,4 @@
-import userService, {AuthResponse, LoginAttributes, RegistrationAttributes} from "@services/user.service.js";
+import userService, {AuthResponse, LoginAttributes, RegistrationAttributes} from "@services/auth.service.js";
 import {Request, Response, NextFunction} from "express";
 import ApiSuccess from "@shared/success/ApiSuccess.js";
 
@@ -24,6 +24,7 @@ class AuthController {
     async login(req: Request, res: Response, next: NextFunction) {
         try {
             const loginAttributes: LoginAttributes = req.body;
+
             const user = await userService.login(loginAttributes);
 
             res.cookie('refreshToken', user.tokens.refreshToken, {

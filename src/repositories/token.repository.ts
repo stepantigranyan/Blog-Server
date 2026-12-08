@@ -1,10 +1,13 @@
 import { TokenModel } from "@/models/index.js";
 import {DestroyOptions} from "sequelize";
-import {PostAttributes} from "@models/post.model.js";
+
+const EXPIRATION_TIME = 30 * 24 * 60 * 60 * 1000;
 
 class TokenRepository {
     async create(userId: string, refreshToken: string) {
-        return await TokenModel.create({ userId, refreshToken });
+        const expiresIn = new Date(Date.now() + EXPIRATION_TIME);
+
+        return await TokenModel.create({ userId, refreshToken, expiresIn });
     }
 
     async getOneByToken(refreshToken: string) {

@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "91a1e7f1-df8b-4c29-8785-2ebd9f5c012b",
+    "slug": "3e1da3c0_e41a_46b5_853e_cc7a0bcebf28introduction_to_web_accessibility_a11y",
+    "title": "Introduction to Web Accessibility (a11y)",
+    "description": "Practical steps to make your websites usable for people with visual, auditory, and motor impairments.",
+    "content": "Building accessible web applications starts with semantic HTML, proper color contrast, and keyboard navigation support. Adding descriptive alt text to images and using ARIA attributes only when necessary ensures screen readers can accurately interpret your interface for every user.",
+    "userId": "df60e31c-259b-4803-bdd5-d43ef755db8c",
+    "updatedAt": "2026-12-08T09:04:06.352Z",
+    "createdAt": "2026-12-08T09:04:06.352Z"
+  }
+}

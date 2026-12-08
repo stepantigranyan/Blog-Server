@@ -2,7 +2,7 @@
   "status": 400,
   "message": "Registration failed. Please fix the highlighted fields.",
   "errors": {
-    "email": "Please enter a valid email address"
+    "confirmPassword": "Passwords do not match"
   },
   "success": false
 }

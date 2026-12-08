@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "3ac4c7cd-6655-437e-aa6d-6f92bcd394fc",
+    "slug": "94b33f7e_8468_4d02_970b_1e0ef03344e0why_you_should_plan_tomorrow_tonight_in_just_5_minutes",
+    "title": "Why You Should Plan Tomorrow Tonight (In Just 5 Minutes)",
+    "description": "Starting your morning without a clear plan wastes your sharpest mental energy. Use this quick evening wrap-up routine to hit the ground running.",
+    "content": "Decision fatigue starts the moment you wake up and ask yourself, \"What should I work on first?\" Spending five minutes planning at the end of your workday removes that morning friction completely.\n\nBefore you shut down your computer tonight, do three quick things:\n- Review what you finished today and celebrate small wins.\n- Pick the top three priorities for tomorrow—no more than three.\n- Set out whatever you need for task number one so it is ready to go.\n\nYou will sleep better knowing your next day is organized, and you will start your morning with immediate clarity.",
+    "userId": "f430ed08-561e-4d50-9402-b0641e8ab3b8",
+    "updatedAt": "2026-12-08T10:14:03.804Z",
+    "createdAt": "2026-12-08T10:14:03.804Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": 201,
+  "success": true,
+  "message": "Post created successfully.",
+  "data": {
+    "id": "b4db37ee-d47b-4761-a1f7-b7b5590d2c26",
+    "slug": "b0bb489a_2f5d_4db9_8c7d_8b167c46261fthe_24_hour_rule_that_stops_impulse_buying_in_its_tracks",
+    "title": "The 24-Hour Rule That Stops Impulse Buying in Its Tracks",
+    "description": "One-click shopping makes it easy to overspend. Learn how adding a simple 24-hour pause before buying can save you hundreds every month.",
+    "content": "Online shopping is designed to remove friction between seeing an item and buying it. That instant gratification often leads to buyer's remorse and a cluttered closet.\n\nTry the 24-Hour Rule for any non-essential purchase:\n1. Add the item to your cart, then close the browser tab.\n2. Wait a full 24 hours before coming back to it.\n3. Ask yourself if you still genuinely want it and where it fits into your budget.\n\nMost of the time, the urge to buy fades overnight. You keep your money for things that truly matter, without feeling deprived.",
+    "userId": "f430ed08-561e-4d50-9402-b0641e8ab3b8",
+    "updatedAt": "2026-12-08T10:13:40.894Z",
+    "createdAt": "2026-12-08T10:13:40.894Z"
+  }
+}
