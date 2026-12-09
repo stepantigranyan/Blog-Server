@@ -1,69 +1,86 @@
-import userService, {AuthResponse, LoginAttributes, RegistrationAttributes} from "@services/auth.service.js";
-import {Request, Response, NextFunction} from "express";
+import userService, {
+  AuthResponse,
+  LoginAttributes,
+  RegistrationAttributes,
+} from "@services/auth.service.js";
+import { Request, Response, NextFunction } from "express";
 import ApiSuccess from "@shared/success/ApiSuccess.js";
 
-const REFRESH_TOKEN = 'refreshToken';
+const REFRESH_TOKEN = "refreshToken";
 
 class AuthController {
-    async registration(req: Request, res: Response, next: NextFunction) {
-        try {
-            const userCreationAttributes: RegistrationAttributes = req.body;
-            const newUser = await userService.registration(userCreationAttributes);
+  async registration(req: Request, res: Response, next: NextFunction) {
+    try {
+      const userCreationAttributes: RegistrationAttributes = req.body;
+      const newUser = await userService.registration(userCreationAttributes);
 
-            res.cookie('refreshToken', newUser.tokens.refreshToken, {
-                httpOnly: true,
-                maxAge: 1000 * 60 * 60 * 24 * 30,
-            });
+      res.cookie("refreshToken", newUser.tokens.refreshToken, {
+        httpOnly: true,
+        maxAge: 1000 * 60 * 60 * 24 * 30,
+      });
 
-            return res.status(201).json(ApiSuccess.Created<AuthResponse>('User registered successfully.', newUser));
-        } catch (error) {
-            return next(error)
-        }
+      return res
+        .status(201)
+        .json(
+          ApiSuccess.Created<AuthResponse>(
+            "User registered successfully.",
+            newUser,
+          ),
+        );
+    } catch (error) {
+      return next(error);
     }
+  }
 
-    async login(req: Request, res: Response, next: NextFunction) {
-        try {
-            const loginAttributes: LoginAttributes = req.body;
+  async login(req: Request, res: Response, next: NextFunction) {
+    try {
+      const loginAttributes: LoginAttributes = req.body;
 
-            const user = await userService.login(loginAttributes);
+      const user = await userService.login(loginAttributes);
 
-            res.cookie('refreshToken', user.tokens.refreshToken, {
-                httpOnly: true,
-                maxAge: 1000 * 60 * 60 * 24 * 30,
-            });
+      res.cookie("refreshToken", user.tokens.refreshToken, {
+        httpOnly: true,
+        maxAge: 1000 * 60 * 60 * 24 * 30,
+      });
 
-            return res.status(200).json(ApiSuccess.OK<AuthResponse>('You\'re signed in.', user));
-        } catch (error) {
-            return next(error)
-        }
+      return res
+        .status(200)
+        .json(ApiSuccess.OK<AuthResponse>("You're signed in.", user));
+    } catch (error) {
+      return next(error);
     }
+  }
 
-    async logout(req: Request, res: Response, next: NextFunction) {
-        try {
-            const refreshToken = req.cookies.refreshToken;
-            await userService.logout(refreshToken);
-            res.clearCookie('refreshToken');
-            return res.status(204).json(ApiSuccess.NoContent('You\'re signed out.'));
-        } catch (error) {
-            return next(error);
-        }
+  async logout(req: Request, res: Response, next: NextFunction) {
+    try {
+      const refreshToken = req.cookies.refreshToken;
+      await userService.logout(refreshToken);
+      res.clearCookie("refreshToken");
+      return res.status(204).json(ApiSuccess.NoContent("You're signed out."));
+    } catch (error) {
+      return next(error);
     }
+  }
 
-    async refresh(req: Request, res: Response, next: NextFunction) {
-        try {
-            const refreshToken = req.cookies.refreshToken;
-            const user = await userService.refresh(refreshToken);
+  async refresh(req: Request, res: Response, next: NextFunction) {
+    try {
+      const refreshToken = req.cookies.refreshToken;
+      const user = await userService.refresh(refreshToken);
 
-            res.cookie(REFRESH_TOKEN, user.tokens.refreshToken, {
-                httpOnly: true,
-                maxAge: 1000 * 60 * 60 * 24 * 30,
-            });
+      res.cookie(REFRESH_TOKEN, user.tokens.refreshToken, {
+        httpOnly: true,
+        maxAge: 1000 * 60 * 60 * 24 * 30,
+      });
 
-            return res.status(200).json(ApiSuccess.OK<AuthResponse>('User refreshed successfully.', user));
-        } catch (error) {
-            return next(error)
-        }
+      return res
+        .status(200)
+        .json(
+          ApiSuccess.OK<AuthResponse>("User refreshed successfully.", user),
+        );
+    } catch (error) {
+      return next(error);
     }
+  }
 }
 
 export default new AuthController();

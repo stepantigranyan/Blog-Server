@@ -1,3 +1,202 @@
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Version Control with Git",
+  "description": "Why tracking code changes is essential for modern development.",
+  "content": "Git allows multiple developers to work on the same codebase simultaneously without overwriting each other's changes, using branches, commits, and pull requests."
+}
+
+<> 2026-12-09T114633.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Database Indexing Explained",
+  "description": "How indexes speed up data retrieval in relational databases.",
+  "content": "An index is a data structure that improves the speed of data retrieval operations on a database table at the cost of additional writes and storage space to maintain the index."
+}
+
+<> 2026-12-09T114626.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Securing Web Applications",
+  "description": "Essential practices to protect your app from common vulnerabilities.",
+  "content": "Always validate user input, use HTTPS for encrypted communication, implement proper authentication tokens, and sanitize database queries to prevent SQL injection attacks."
+}
+
+<> 2026-12-09T114619.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Understanding HTTP Status Codes",
+  "description": "A quick guide to the most common server response codes.",
+  "content": "HTTP status codes indicate whether a specific request has been successfully completed. Responses are grouped into five classes: informational (100s), successful (200s), redirection (300s), client errors (400s), and server errors (500s)."
+}
+
+<> 2026-12-09T114607.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Sample Title",
+  "description": "Short summary of the item.",
+  "content": "Full body text goes here."
+}
+
+<> 2026-12-09T114551.400.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Getting Started with JSON",
+  "description": "A brief overview of how JSON works and why it is widely used.",
+  "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format that is easy for humans to read and write, and easy for machines to parse and generate."
+}
+
+<> 2026-12-09T114542.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Structuring Data Arrays",
+  "description": "Learn how to group multiple items into a single JSON collection.",
+  "content": "Wrapping objects inside square brackets allows you to store multiple records cleanly, making it ideal for API responses, blog posts, or product catalogs."
+}
+
+<> 2026-12-09T114534.201.json
+
+###
+POST http://localhost:5000/api/post
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Best Practices for Keys",
+  "description": "Tips for naming your JSON properties consistently.",
+  "content": "Always use double quotes around keys and string values, avoid trailing commas, and stick to a consistent naming convention like camelCase or snake_case."
+}
+
+<> 2026-12-09T114519.201.json
+
+###
+POST http://localhost:5000/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-09T114432.200.json
+
+###
+POST http://localhost:5000/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-09T114131.200.json
+
+###
+POST http://localhost:5000/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-09T114130.200.json
+
+###
+POST http://localhost:5000/api/auth/logout
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Isn't About Owning Nothing—It's About Making Room",
+  "description": "Minimalism often gets misunderstood as living in an empty white room. Here is a healthier, more realistic approach to decluttering your space and schedule.",
+  "content": "When people hear the word minimalism, they often picture someone counting their socks or living without furniture. That extreme version misses the real point.   Practical minimalism isn't about deprivation—it is about removing the noise so you have more time, money, and energy for what genuinely matters to you."
+}
+
+###
+PUT http://localhost:5000/api/post/016739e1_fb91_44cb_bec4_a66cbe15c4f1minimalism_isn_t_about_owning_nothing_it_s_about_making_room
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3OTgzMDMsImV4cCI6MTc5Njc5ODkwM30.wAkp2a0A5-4CRZ5EXbQ2JE2ZEr0vMRyJFGzmHpLhupo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Isn't About Owning Nothing—It's About Making Room",
+  "description": "Minimalism often gets misunderstood as living in an empty white room. Here is a healthier, more realistic approach to decluttering your space and schedule.",
+  "content": "When people hear the word minimalism, they often picture someone counting their socks or living without furniture. That extreme version misses the real point.   Practical minimalism isn't about deprivation—it is about removing the noise so you have more time, money, and energy for what genuinely matters to you."
+}
+
+<> 2026-12-09T104254.200.json
+
+###
+PUT http://localhost:5000/api/post/016739e1_fb91_44cb_bec4_a66cbe15c4f1minimalism_isn_t_about_owning_nothing_it_s_about_making_room
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3OTgzMDMsImV4cCI6MTc5Njc5ODkwM30.wAkp2a0A5-4CRZ5EXbQ2JE2ZEr0vMRyJFGzmHpLhupo
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Isn't About Owning Nothing—It's About Making Room",
+  "description": "Minimalism often gets misunderstood as living in an empty white room. Here is a healthier, more realistic approach to decluttering your space and schedule.",
+  "content": "When people hear the word minimalism, they often picture someone counting their socks or living without furniture. That extreme version misses the real point.   Practical minimalism isn't about deprivation—it is about removing the noise so you have more time, money, and energy for what genuinely matters to you."
+}
+
+<> 2026-12-09T104059.404.json
+
+###
+POST http://localhost:5000/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-09T103823.200.json
+
+###
 POST http://localhost:5000/api/auth/registration
 Accept: application/json
 Content-Type: application/json
@@ -491,212 +690,5 @@ Content-Type: application/json
 }
 
 <> 2026-12-04T182916.200.json
-
-###
-POST http://localhost:5000/user/login
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-04T182902.404.html
-
-###
-POST http://localhost:5000/user/login
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-04T182900.404.html
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "GraphQL Basics for Frontend Developers",
-  "description": "Fetching exact data requirements with strongly typed schemas and queries.",
-  "content": "GraphQL allows clients to request precisely the fields they need in a single network call, avoiding over-fetching and under-fetching. Its introspective schema serves as living documentation between backend and frontend teams."
-}
-
-<> 2026-12-04T151357.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Automating Testing Pipelines",
-  "description": "Balancing unit, integration, and end-to-end tests for reliable releases.",
-  "content": "A strong testing pyramid relies on fast unit tests for isolated logic, integration tests for module interactions, and targeted end-to-end tests for critical user journeys. Running tests automatically on every pull request catches regressions early."
-}
-
-<> 2026-12-04T151350.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Automating Testing Pipelines",
-  "description": "Balancing unit, integration, and end-to-end tests for reliable releases.",
-  "content": "A strong testing pyramid relies on fast unit tests for isolated logic, integration tests for module interactions, and targeted end-to-end tests for critical user journeys. Running tests automatically on every pull request catches regressions early."
-}
-
-<> 2026-12-04T151348.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "CSS Grid vs. Flexbox",
-  "description": "When to use two-dimensional grids versus one-dimensional flexible layouts.",
-  "content": "Flexbox excels at aligning items along a single row or column, making it ideal for navigation bars and card internals. CSS Grid handles two-dimensional layouts simultaneously, giving precise control over overall page structure."
-}
-
-<> 2026-12-04T151333.201.json
-
-###
-POST http://localhost:5000/api/user/login
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-04T151253.200.json
-
-###
-POST http://localhost:5000/api/user/refresh
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Building Resilient Microservices",
-  "description": "Patterns for handling network failures and service dependencies gracefully.",
-  "content": "Distributed systems inevitably experience latency spikes and partial outages. Implementing timeouts, retries with exponential backoff, and circuit breakers prevents cascading failures across interconnected services."
-}
-
-<> 2026-12-04T151155.401.json
-
-###
-GET http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Building Resilient Microservices",
-  "description": "Patterns for handling network failures and service dependencies gracefully.",
-  "content": "Distributed systems inevitably experience latency spikes and partial outages. Implementing timeouts, retries with exponential backoff, and circuit breakers prevents cascading failures across interconnected services."
-}
-
-<> 2026-12-04T134618.200.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Building Resilient Microservices",
-  "description": "Patterns for handling network failures and service dependencies gracefully.",
-  "content": "Distributed systems inevitably experience latency spikes and partial outages. Implementing timeouts, retries with exponential backoff, and circuit breakers prevents cascading failures across interconnected services."
-}
-
-<> 2026-12-04T134445.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Version Control Workflows with Git",
-  "description": "Comparing feature branching and trunk-based development for teams.",
-  "content": "Git enables collaborative software engineering through branching and merging strategies. Trunk-based development encourages small, frequent integrations backed by automated tests, reducing merge conflicts and accelerating release cycles."
-}
-
-<> 2026-12-04T134437.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Optimizing Core Web Vitals",
-  "description": "Techniques to improve loading speed, interactivity, and visual stability.",
-  "content": "Core Web Vitals measure real-world user experience through metrics like Largest Contentful Paint and Cumulative Layout Shift. Optimizing images, deferring non-critical JavaScript, and reserving layout space for media directly improve scores."
-}
-
-<> 2026-12-04T134428.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Securing Web Applications Against Common Threats",
-  "description": "Essential defenses against XSS, CSRF, and injection vulnerabilities.",
-  "content": "Application security starts with validating and sanitizing all user inputs, using parameterized database queries, and enforcing strict Content Security Policies. Regularly auditing dependencies also reduces exposure to known vulnerabilities."
-}
-
-<> 2026-12-04T134420.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Effective State Management in React",
-  "description": "Choosing between local state, context, and external state libraries.",
-  "content": "Managing state effectively requires separating server cache state from client UI state. Keep state as close as possible to the components that need it, and introduce global stores only when multiple distant components share complex updates."
-}
-
-<> 2026-12-04T134404.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzNzcyNDYsImV4cCI6MTc5NjM3Nzg0Nn0.35VkOs27FCMUnfCY_oHw44r8eJu4m6A6FgLbLxFEFPc
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Database Indexing Fundamentals",
-  "description": "How indexes accelerate read queries and when to use them wisely.",
-  "content": "Database indexes act like a table of contents, allowing query engines to locate rows without scanning entire tables. While B-tree and hash indexes dramatically speed up lookups, excessive indexing can slow down write operations and consume extra storage."
-}
-
-<> 2026-12-04T134355.201.json
 
 ###

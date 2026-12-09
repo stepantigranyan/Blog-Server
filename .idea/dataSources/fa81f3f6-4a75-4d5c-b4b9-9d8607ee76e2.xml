@@ -3,17 +3,9 @@
   <database-model serializer="dbm" dbms="POSTGRES" family-id="POSTGRES" format-version="4.55">
     <root id="1">
       <DateStyle>mdy</DateStyle>
-      <Grants>1||-9223372036854775808|c|G
-1||10|c|G
-1||10|C|G
-1||10|T|G
-4||-9223372036854775808|c|G
-4||10|c|G
-4||10|C|G
-4||10|T|G</Grants>
-      <IntrospectionStateNumber>871</IntrospectionStateNumber>
+      <IntrospectionStateNumber>2629</IntrospectionStateNumber>
       <ServerVersion>17.12</ServerVersion>
-      <StartupTime>1796037745</StartupTime>
+      <StartupTime>1796641728</StartupTime>
       <TimeZones>true ACDT
 true ACSST
 false ACST
@@ -809,7 +801,7 @@ false Zulu
 14650||10|C|G
 14650||-9223372036854775808|U|G
 14650||10|U|G</Grants>
-      <IntrospectionStateNumber>871</IntrospectionStateNumber>
+      <IntrospectionStateNumber>2629</IntrospectionStateNumber>
       <ObjectId>16389</ObjectId>
       <OwnerName>postgres</OwnerName>
     </database>
@@ -4237,240 +4229,294 @@ false Zulu
       <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <Comment>standard public schema</Comment>
       <Current>1</Current>
-      <LastIntrospectionL1Xid>871</LastIntrospectionL1Xid>
-      <LastIntrospectionL2Xid>871</LastIntrospectionL2Xid>
-      <LastIntrospectionL3Xid>871</LastIntrospectionL3Xid>
+      <LastIntrospectionL1Xid>2629</LastIntrospectionL1Xid>
+      <LastIntrospectionL2Xid>2629</LastIntrospectionL2Xid>
+      <LastIntrospectionL3Xid>2629</LastIntrospectionL3Xid>
       <LastIntrospectionLevel>3</LastIntrospectionLevel>
-      <LastIntrospectionLocalTimestamp>2026-11-30.14:35:53</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2026-12-09.14:54:28</LastIntrospectionLocalTimestamp>
       <LastIntrospectionVersion>260210</LastIntrospectionVersion>
       <ObjectId>2200</ObjectId>
       <StateNumber>532</StateNumber>
       <OwnerName>pg_database_owner</OwnerName>
     </schema>
-    <table id="266" parent="265" name="posts">
+    <table id="266" parent="265" name="SequelizeMeta">
       <DetailsLevel>2</DetailsLevel>
-      <ObjectId>16725</ObjectId>
-      <StateNumber>855</StateNumber>
+      <ObjectId>18027</ObjectId>
+      <StateNumber>2622</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="267" parent="265" name="tokens">
+    <table id="267" parent="265" name="posts">
       <DetailsLevel>2</DetailsLevel>
-      <ObjectId>16737</ObjectId>
-      <StateNumber>856</StateNumber>
+      <ObjectId>18041</ObjectId>
+      <StateNumber>2624</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="268" parent="265" name="users">
+    <table id="268" parent="265" name="tokens">
       <DetailsLevel>2</DetailsLevel>
-      <ObjectId>16716</ObjectId>
-      <StateNumber>855</StateNumber>
+      <ObjectId>18053</ObjectId>
+      <StateNumber>2625</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <column id="269" parent="266" name="id">
+    <table id="269" parent="265" name="users">
+      <DetailsLevel>2</DetailsLevel>
+      <ObjectId>18032</ObjectId>
+      <StateNumber>2624</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <column id="270" parent="266" name="name">
       <NotNull>1</NotNull>
       <Position>1</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>uuid|0s</StoredType>
-      <TypeId>2950</TypeId>
-    </column>
-    <column id="270" parent="266" name="title">
-      <NotNull>1</NotNull>
-      <Position>2</Position>
-      <StateNumber>855</StateNumber>
+      <StateNumber>2622</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="271" parent="266" name="description">
-      <NotNull>1</NotNull>
-      <Position>3</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>varchar(255)|0s</StoredType>
-      <TypeId>1043</TypeId>
-    </column>
-    <column id="272" parent="266" name="content">
-      <NotNull>1</NotNull>
-      <Position>4</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>text|0s</StoredType>
-      <TypeId>25</TypeId>
-    </column>
-    <column id="273" parent="266" name="slug">
-      <NotNull>1</NotNull>
-      <Position>5</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>varchar(255)|0s</StoredType>
-      <TypeId>1043</TypeId>
-    </column>
-    <column id="274" parent="266" name="userId">
-      <NotNull>1</NotNull>
-      <Position>6</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>uuid|0s</StoredType>
-      <TypeId>2950</TypeId>
-    </column>
-    <column id="275" parent="266" name="createdAt">
-      <NotNull>1</NotNull>
-      <Position>7</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>timestamp with time zone|0s</StoredType>
-      <TypeId>1184</TypeId>
-    </column>
-    <column id="276" parent="266" name="updatedAt">
-      <NotNull>1</NotNull>
-      <Position>8</Position>
-      <StateNumber>855</StateNumber>
-      <StoredType>timestamp with time zone|0s</StoredType>
-      <TypeId>1184</TypeId>
-    </column>
-    <foreign-key id="277" parent="266" name="posts_userId_fkey">
-      <ColNames>userId</ColNames>
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16732</ObjectId>
-      <OnDelete>cascade</OnDelete>
-      <OnUpdate>cascade</OnUpdate>
-      <StateNumber>855</StateNumber>
-      <RefKeyColPositions>1</RefKeyColPositions>
-      <RefTableId>16716</RefTableId>
-    </foreign-key>
-    <index id="278" parent="266" name="posts_pkey">
-      <ColNames>id</ColNames>
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16730</ObjectId>
-      <Primary>1</Primary>
-      <StateNumber>855</StateNumber>
-      <Unique>1</Unique>
-      <AccessMethodId>403</AccessMethodId>
-    </index>
-    <key id="279" parent="266" name="posts_pkey">
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16731</ObjectId>
-      <Primary>1</Primary>
-      <StateNumber>855</StateNumber>
-      <UnderlyingIndexId>16730</UnderlyingIndexId>
-    </key>
-    <column id="280" parent="267" name="id">
-      <NotNull>1</NotNull>
-      <Position>1</Position>
-      <StateNumber>856</StateNumber>
-      <StoredType>uuid|0s</StoredType>
-      <TypeId>2950</TypeId>
-    </column>
-    <column id="281" parent="267" name="refreshToken">
-      <NotNull>1</NotNull>
-      <Position>2</Position>
-      <StateNumber>856</StateNumber>
-      <StoredType>text|0s</StoredType>
-      <TypeId>25</TypeId>
-    </column>
-    <column id="282" parent="267" name="userId">
-      <NotNull>1</NotNull>
-      <Position>3</Position>
-      <StateNumber>856</StateNumber>
-      <StoredType>uuid|0s</StoredType>
-      <TypeId>2950</TypeId>
-    </column>
-    <foreign-key id="283" parent="267" name="tokens_userId_fkey">
-      <ColNames>userId</ColNames>
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16744</ObjectId>
-      <OnDelete>cascade</OnDelete>
-      <OnUpdate>cascade</OnUpdate>
-      <StateNumber>856</StateNumber>
-      <RefKeyColPositions>1</RefKeyColPositions>
-      <RefTableId>16716</RefTableId>
-    </foreign-key>
-    <index id="284" parent="267" name="tokens_pkey">
-      <ColNames>id</ColNames>
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16742</ObjectId>
-      <Primary>1</Primary>
-      <StateNumber>856</StateNumber>
-      <Unique>1</Unique>
-      <AccessMethodId>403</AccessMethodId>
-    </index>
-    <key id="285" parent="267" name="tokens_pkey">
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16743</ObjectId>
-      <Primary>1</Primary>
-      <StateNumber>856</StateNumber>
-      <UnderlyingIndexId>16742</UnderlyingIndexId>
-    </key>
-    <column id="286" parent="268" name="id">
-      <NotNull>1</NotNull>
-      <Position>1</Position>
-      <StateNumber>854</StateNumber>
-      <StoredType>uuid|0s</StoredType>
-      <TypeId>2950</TypeId>
-    </column>
-    <column id="287" parent="268" name="name">
-      <NotNull>1</NotNull>
-      <Position>2</Position>
-      <StateNumber>854</StateNumber>
-      <StoredType>varchar(255)|0s</StoredType>
-      <TypeId>1043</TypeId>
-    </column>
-    <column id="288" parent="268" name="email">
-      <NotNull>1</NotNull>
-      <Position>3</Position>
-      <StateNumber>854</StateNumber>
-      <StoredType>varchar(255)|0s</StoredType>
-      <TypeId>1043</TypeId>
-    </column>
-    <column id="289" parent="268" name="password">
-      <NotNull>1</NotNull>
-      <Position>4</Position>
-      <StateNumber>854</StateNumber>
-      <StoredType>varchar(255)|0s</StoredType>
-      <TypeId>1043</TypeId>
-    </column>
-    <column id="290" parent="268" name="createdAt">
-      <NotNull>1</NotNull>
-      <Position>5</Position>
-      <StateNumber>854</StateNumber>
-      <StoredType>timestamp with time zone|0s</StoredType>
-      <TypeId>1184</TypeId>
-    </column>
-    <column id="291" parent="268" name="updatedAt">
-      <NotNull>1</NotNull>
-      <Position>6</Position>
-      <StateNumber>854</StateNumber>
-      <StoredType>timestamp with time zone|0s</StoredType>
-      <TypeId>1184</TypeId>
-    </column>
-    <index id="292" parent="268" name="users_pkey">
-      <ColNames>id</ColNames>
-      <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16721</ObjectId>
-      <Primary>1</Primary>
-      <StateNumber>854</StateNumber>
-      <Unique>1</Unique>
-      <AccessMethodId>403</AccessMethodId>
-    </index>
-    <index id="293" parent="268" name="users_name_key">
+    <index id="271" parent="266" name="SequelizeMeta_pkey">
       <ColNames>name</ColNames>
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16723</ObjectId>
-      <StateNumber>854</StateNumber>
+      <ObjectId>18030</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2622</StateNumber>
       <Unique>1</Unique>
       <AccessMethodId>403</AccessMethodId>
       <CollationNames>default</CollationNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="294" parent="268" name="users_pkey">
+    <key id="272" parent="266" name="SequelizeMeta_pkey">
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16722</ObjectId>
+      <ObjectId>18031</ObjectId>
       <Primary>1</Primary>
-      <StateNumber>854</StateNumber>
-      <UnderlyingIndexId>16721</UnderlyingIndexId>
+      <StateNumber>2622</StateNumber>
+      <UnderlyingIndexId>18030</UnderlyingIndexId>
     </key>
-    <key id="295" parent="268" name="users_name_key">
+    <column id="273" parent="267" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="274" parent="267" name="title">
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="275" parent="267" name="description">
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="276" parent="267" name="content">
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>text|0s</StoredType>
+      <TypeId>25</TypeId>
+    </column>
+    <column id="277" parent="267" name="slug">
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="278" parent="267" name="userId">
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="279" parent="267" name="createdAt">
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <column id="280" parent="267" name="updatedAt">
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StateNumber>2624</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <foreign-key id="281" parent="267" name="posts_userId_fkey">
+      <ColNames>userId</ColNames>
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>16724</ObjectId>
-      <StateNumber>854</StateNumber>
-      <UnderlyingIndexId>16723</UnderlyingIndexId>
+      <ObjectId>18048</ObjectId>
+      <OnDelete>cascade</OnDelete>
+      <OnUpdate>cascade</OnUpdate>
+      <StateNumber>2624</StateNumber>
+      <RefKeyColPositions>1</RefKeyColPositions>
+      <RefTableId>18032</RefTableId>
+    </foreign-key>
+    <index id="282" parent="267" name="posts_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18046</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2624</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="283" parent="267" name="posts_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18047</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2624</StateNumber>
+      <UnderlyingIndexId>18046</UnderlyingIndexId>
+    </key>
+    <column id="284" parent="268" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>2625</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="285" parent="268" name="refreshToken">
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StateNumber>2625</StateNumber>
+      <StoredType>text|0s</StoredType>
+      <TypeId>25</TypeId>
+    </column>
+    <column id="286" parent="268" name="userId">
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StateNumber>2625</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="287" parent="268" name="expiresIn">
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StateNumber>2625</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <column id="288" parent="268" name="createdAt">
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StateNumber>2625</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <column id="289" parent="268" name="updatedAt">
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StateNumber>2625</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <foreign-key id="290" parent="268" name="tokens_userId_fkey">
+      <ColNames>userId</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18060</ObjectId>
+      <OnDelete>cascade</OnDelete>
+      <OnUpdate>cascade</OnUpdate>
+      <StateNumber>2625</StateNumber>
+      <RefKeyColPositions>1</RefKeyColPositions>
+      <RefTableId>18032</RefTableId>
+    </foreign-key>
+    <index id="291" parent="268" name="tokens_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18058</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2625</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="292" parent="268" name="tokens_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18059</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2625</StateNumber>
+      <UnderlyingIndexId>18058</UnderlyingIndexId>
+    </key>
+    <column id="293" parent="269" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>2623</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="294" parent="269" name="email">
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StateNumber>2623</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="295" parent="269" name="username">
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StateNumber>2623</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="296" parent="269" name="password">
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StateNumber>2623</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="297" parent="269" name="createdAt">
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StateNumber>2623</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <column id="298" parent="269" name="updatedAt">
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StateNumber>2623</StateNumber>
+      <StoredType>timestamp with time zone|0s</StoredType>
+      <TypeId>1184</TypeId>
+    </column>
+    <index id="299" parent="269" name="users_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18037</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2623</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <index id="300" parent="269" name="users_email_key">
+      <ColNames>email</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18039</ObjectId>
+      <StateNumber>2623</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+      <CollationNames>default</CollationNames>
+      <CollationIds>100</CollationIds>
+      <CollationParentNames>pg_catalog</CollationParentNames>
+    </index>
+    <key id="301" parent="269" name="users_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18038</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>2623</StateNumber>
+      <UnderlyingIndexId>18037</UnderlyingIndexId>
+    </key>
+    <key id="302" parent="269" name="users_email_key">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>18040</ObjectId>
+      <StateNumber>2623</StateNumber>
+      <UnderlyingIndexId>18039</UnderlyingIndexId>
     </key>
   </database-model>
 </dataSource>

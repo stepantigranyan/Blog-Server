@@ -1,60 +1,60 @@
-import { DataTypes, Model, Optional } from 'sequelize';
-import sequelize from '@config/db/index.js';
+import { DataTypes, Model, Optional } from "sequelize";
+import sequelize from "@config/db/index.js";
 
 export interface UserAttributes {
-    id: string;
+  id: string;
 
-    email: string;
-    username: string;
-    password: string;
+  email: string;
+  username: string;
+  password: string;
 
-    createdAt?: string;
-    updatedAt?: string;
+  createdAt?: string;
+  updatedAt?: string;
 }
 
 export interface UserCreationAttributes extends Optional<
-    UserAttributes,
-    'id' | 'createdAt' | 'updatedAt'
+  UserAttributes,
+  "id" | "createdAt" | "updatedAt"
 > {}
 
 export class UserModel
-    extends Model<UserAttributes, UserCreationAttributes>
-    implements UserAttributes
+  extends Model<UserAttributes, UserCreationAttributes>
+  implements UserAttributes
 {
-    declare readonly id: string;
+  declare readonly id: string;
 
-    declare email: string;
-    declare username: string;
-    declare password: string;
+  declare email: string;
+  declare username: string;
+  declare password: string;
 
-    declare readonly createdAt: string;
-    declare readonly updatedAt: string;
+  declare readonly createdAt: string;
+  declare readonly updatedAt: string;
 }
 
 UserModel.init(
-    {
-        id: {
-            type: DataTypes.UUID,
-            defaultValue: DataTypes.UUIDV4,
-            primaryKey: true,
-        },
-        email: {
-            type: DataTypes.STRING,
-            allowNull: false,
-            unique: true,
-        },
-        username: {
-            type: DataTypes.STRING,
-            allowNull: false,
-        },
-        password: {
-            type: DataTypes.STRING,
-            allowNull: false,
-        },
+  {
+    id: {
+      type: DataTypes.UUID,
+      defaultValue: DataTypes.UUIDV4,
+      primaryKey: true,
     },
-    {
-        sequelize,
-        tableName: 'users',
-        timestamps: true,
-    }
+    email: {
+      type: DataTypes.STRING,
+      allowNull: false,
+      unique: true,
+    },
+    username: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+    password: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+  },
+  {
+    sequelize,
+    tableName: "users",
+    timestamps: true,
+  },
 );

@@ -1,80 +1,114 @@
 import postService from "@services/post.service.js";
 import { Request, Response, NextFunction } from "express";
 
-import type { PostAttributes, PostCreationAttributes } from "@models/post.model.js";
+import type {
+  PostAttributes,
+  PostCreationAttributes,
+} from "@models/post.model.js";
 
 import ApiSuccess from "@shared/success/ApiSuccess.js";
 
 class PostController {
-    async create(req: Request, res: Response, next: NextFunction) {
-        try {
-            const postCreationAttributes: PostCreationAttributes = req.body;
-            const userId = req.user.id;
-            const newPost = await postService.create(userId, postCreationAttributes);
+  async create(req: Request, res: Response, next: NextFunction) {
+    try {
+      const postCreationAttributes: PostCreationAttributes = req.body;
+      const userId = req.user.id;
+      const newPost = await postService.create(userId, postCreationAttributes);
 
-            return res.status(201).json(ApiSuccess.Created<PostAttributes>('Post created successfully.', newPost));
-        } catch (error) {
-            return next(error);
-        }
+      return res
+        .status(201)
+        .json(
+          ApiSuccess.Created<PostAttributes>(
+            "Post created successfully.",
+            newPost,
+          ),
+        );
+    } catch (error) {
+      return next(error);
     }
+  }
 
-    async getOne(req: Request, res: Response, next: NextFunction) {
-        try {
-            const slug = req.params.slug! as string;
-            const post = await postService.getOne(slug);
+  async getOne(req: Request, res: Response, next: NextFunction) {
+    try {
+      const slug = req.params.slug! as string;
+      const post = await postService.getOne(slug);
 
-            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Found. Slug: ${slug}`, post))
-        } catch (error) {
-            next(error);
-        }
+      return res
+        .status(200)
+        .json(ApiSuccess.OK<PostAttributes>(`Post Found. Slug: ${slug}`, post));
+    } catch (error) {
+      next(error);
     }
+  }
 
-    async getMy(req: Request, res: Response, next: NextFunction) {
-        try {
-            const id = req.user.id;
-            const posts = await postService.getMy(id);
+  async getMy(req: Request, res: Response, next: NextFunction) {
+    try {
+      const id = req.user.id;
+      const posts = await postService.getMy(id);
 
-            return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Yout posts.`, posts))
-        } catch (error) {
-            next(error);
-        }
+      return res
+        .status(200)
+        .json(ApiSuccess.OK<PostAttributes>(`Yout posts.`, posts));
+    } catch (error) {
+      next(error);
     }
+  }
 
-    async getAll(req: Request, res: Response, next: NextFunction) {
-        try {
-            const { offset, limit, content } = req.query;
-            const posts = await postService.getAllAndCount(Number(limit), Number(offset), String(content));
+  async getAll(req: Request, res: Response, next: NextFunction) {
+    try {
+      const { offset, limit, content } = req.query;
+      const posts = await postService.getAllAndCount(
+        Number(limit),
+        Number(offset),
+        String(content),
+      );
 
-            return res.status(200).json(ApiSuccess.OK<{count: number, rows: PostAttributes[]}>(`All Posts`, posts))
-        } catch (error) {
-            next(error);
-        }
+      return res
+        .status(200)
+        .json(
+          ApiSuccess.OK<{ count: number; rows: PostAttributes[] }>(
+            `All Posts`,
+            posts,
+          ),
+        );
+    } catch (error) {
+      next(error);
     }
+  }
 
-    async edit(req: Request, res: Response, next: NextFunction) {
-        try {
-           const id = req.params.id! as string;
-           const editingData = req.body;
-           const userId = req.user.id as string;
+  async edit(req: Request, res: Response, next: NextFunction) {
+    try {
+      const slug = req.params.slug! as string;
+      const editingData = req.body;
+      const userId = req.user.id as string;
 
-           const editedPost = await postService.edit(id, userId, editingData);
+      const editedPost = await postService.edit(slug, userId, editingData);
 
-           return res.status(200).json(ApiSuccess.OK<PostAttributes>(`Post Edited successfully.`, editedPost));
-        } catch (error) {
-            next(error);
-        }
+      return res
+        .status(200)
+        .json(
+          ApiSuccess.OK<PostAttributes>(
+            `Post Edited successfully.`,
+            editedPost,
+          ),
+        );
+    } catch (error) {
+      next(error);
     }
+  }
 
-    async delete(req: Request, res: Response, next: NextFunction) {
-        try {
-            const id = req.params.id! as string;
-            await postService.delete(id);
+  async delete(req: Request, res: Response, next: NextFunction) {
+    try {
+      const slug = req.params.slug! as string;
+      await postService.delete(slug);
 
-            return res.status(204).json(ApiSuccess.NoContent('Post deleted successfully.'));
-        } catch (error) {
-            next(error)
-        }
+      return res
+        .status(204)
+        .json(ApiSuccess.NoContent("Post deleted successfully."));
+    } catch (error) {
+      next(error);
     }
+  }
 }
 
 export default new PostController();

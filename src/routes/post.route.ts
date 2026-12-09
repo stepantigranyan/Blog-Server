@@ -5,13 +5,13 @@ import { postValidator } from "@middlwares/validation/post/post.validation.js";
 
 const postRouter = Router();
 
-postRouter.post('/', checkAuth, postValidator, postController.create);
+postRouter.post("/", checkAuth, postValidator, postController.create);
 
-postRouter.get('/', postController.getAll);
-postRouter.get('/my', checkAuth, postController.getMy);
-postRouter.get('/:slug', postController.getOne);
+postRouter.get("/", postController.getAll);
+postRouter.get("/my", checkAuth, postController.getMy);
+postRouter.get("/:slug", postController.getOne);
 
-postRouter.put('/:id', checkAuth, postValidator, postController.edit);
-postRouter.delete('/:id', postController.delete);
+postRouter.put("/:slug", checkAuth, postValidator, postController.edit);
+postRouter.delete("/:slug", checkAuth, postController.delete);
 
 export default postRouter;

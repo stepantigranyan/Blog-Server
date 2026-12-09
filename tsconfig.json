@@ -1,32 +1,32 @@
 {
-    "compilerOptions": {
-        "target": "ES2022",
-        "module": "NodeNext",
-        "moduleResolution": "NodeNext",
-        "rootDir": "./src",
-        "outDir": "./dist",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
 
-        "baseUrl": ".",
-        "paths": {
-            "@/*": ["src/*"],
-            "@config/*": ["src/config/*"],
-            "@lib/*": ["src/lib/*"],
-            "@models/*": ["src/models/*"],
-            "@routes/*": ["src/routes/*"],
-            "@controllers/*": ["src/controllers/*"],
-            "@services/*": ["src/services/*"],
-            "@repositories/*": ["src/repositories/*"],
-            "@shared/*": ["src/shared/*"],
-            "@middlwares/*": ["src/middlewares/*"],
-            "@shemas/*": ["src/shemas/*"],
-        },
-
-        "esModuleInterop": true,
-        "forceConsistentCasingInFileNames": true,
-        "strict": true,
-        "skipLibCheck": true
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@config/*": ["src/config/*"],
+      "@lib/*": ["src/lib/*"],
+      "@models/*": ["src/models/*"],
+      "@routes/*": ["src/routes/*"],
+      "@controllers/*": ["src/controllers/*"],
+      "@services/*": ["src/services/*"],
+      "@repositories/*": ["src/repositories/*"],
+      "@shared/*": ["src/shared/*"],
+      "@middlwares/*": ["src/middlewares/*"],
+      "@shemas/*": ["src/shemas/*"]
     },
 
-    "include": ["src/**/*"],
-    "exclude": ["node_modules"]
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true
+  },
+
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
 }
