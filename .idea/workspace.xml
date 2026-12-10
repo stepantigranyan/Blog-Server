@@ -5,96 +5,49 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="016c57c6-0010-43f9-8d42-39ca5418cdfe" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.http" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2/storage_v2/_src_/database/blog_server.gII_jw/schema/public.abK9xQ.meta" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2/storage_v2/_src_/database/blog_server.gII_jw/schema/public.abK9xQ.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134355.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134404.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134420.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134428.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134437.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134445.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T134618.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T151155.401.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T151253.200.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T151333.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T151348.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T151350.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T151357.201.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T182900.404.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T182902.404.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T182916.200.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T182916.200.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183036.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183036.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183048.500.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183048.500.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183101.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183101.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183109.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183109.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130223.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130223.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130309.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130309.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130321.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130321.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130330.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130330.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130348.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130348.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130358.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130358.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130406.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130406.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130420.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130420.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130427.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130427.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130433.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130433.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130441.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130441.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T135857.400.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T135857.400.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T135923.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T135923.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T140755.500.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T140755.500.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T140801.200.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T140801.200.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141130.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141130.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141233.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141233.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141254.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141254.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141302.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141302.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141315.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141315.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141341.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141341.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141348.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141348.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141403.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141403.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141411.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141411.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141420.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141420.201.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144414.500.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144414.500.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144423.500.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144423.500.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144430.500.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144430.500.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144458.500.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144458.500.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144620.201.json" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144620.201.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T182916.200.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183036.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183048.500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183101.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-04T183109.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130223.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130309.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130321.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130330.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130348.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130358.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130406.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130420.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130427.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130433.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T130441.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T135857.400.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T135923.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T140755.500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T140801.200.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141130.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141233.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141254.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141302.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141315.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141341.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141348.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141403.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141411.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T141420.201.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144414.500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144423.500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144430.500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144458.500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/httpRequests/2026-12-08T144620.201.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/httpRequests/http-client.cookies" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/http-client.cookies" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/httpRequests/http-requests-log.http" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/httpRequests/http-requests-log.http" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/config/db/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/db/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/auth.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/auth.controller.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/controllers/post.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/post.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/dtos/user.dto.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/dtos/user.dto.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/utils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/utils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/auth.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/auth.validation.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/post/post.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/post/post.validation.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/post.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/post.model.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/token.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/token.model.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/user.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/user.model.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/repositories/post.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/post.repository.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/repositories/token.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/token.repository.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/repositories/user.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/user.repository.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/auth.router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/auth.router.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/routes/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/post.route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/post.route.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/services/auth.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/auth.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/services/post.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/post.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shared/errors/ApiError.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/errors/ApiError.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shared/jwt/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/jwt/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shared/middlewares/checkAuth.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/middlewares/checkAuth.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shared/success/ApiSuccess.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/success/ApiSuccess.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shared/utils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/utils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shemas/auth.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/auth.shema.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shemas/post/post.creation.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/post/post.creation.shema.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/types/express.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/types/express.d.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -242,6 +195,8 @@
       <workItem from="1796641773847" duration="13000" />
       <workItem from="1796641806942" duration="27972000" />
       <workItem from="1796797274319" duration="18227000" />
+      <workItem from="1796898839246" duration="12366000" />
+      <workItem from="1796914536443" duration="3242000" />
     </task>
     <servers />
   </component>

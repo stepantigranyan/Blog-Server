@@ -1,0 +1,8 @@
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+

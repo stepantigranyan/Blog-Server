@@ -9,6 +9,7 @@ import { createSlug } from "@shared/utils/index.js";
 
 import ApiError from "@shared/errors/ApiError.js";
 import { UserModel } from "@/models/index.js";
+import {SORT_VARIANTS} from "@lib/consts.js";
 
 class PostService {
   async create(
@@ -31,30 +32,31 @@ class PostService {
     return await postRepository.getAll({ where: { userId: id } });
   }
 
-  async getAllAndCount(limit: number, offset: number, content?: string) {
-    if (content && content.trim().length > 0) {
+  async getAll(limit: number, offset: number, content?: string, sort?: string) {
       return await postRepository.getAllAndCount({
         limit,
         offset,
-        where: {
-          [Op.or]: {
-            title: { [Op.iLike]: `%${content}%` },
-            description: { [Op.iLike]: `%${content}%` },
-          },
-        },
+
+        where: (content && content.trim().length > 0) ? {
+            [Op.or]: [
+              { title: { [Op.iLike]: `%${content}%` } },
+              { '$author.username$': { [Op.iLike]: `%${content}%` } },
+            ],
+          } : {},
+
+        order: sort && !SORT_VARIANTS.includes(sort) ? ['createdAt', 'DESC']
+            : sort === 'DATE_DESC' || sort === 'DATE_ASC' ? [['createdAt', sort?.split('_')[1]]]
+                :  [['title', sort]]
+        ,
+
         include: [
-          { model: UserModel, as: "author", attributes: ["id", "username"] },
+          {
+            model: UserModel,
+            as: "author",
+            attributes: ["id", "username"],
+          },
         ],
       });
-    }
-
-    return await postRepository.getAllAndCount({
-      limit,
-      offset,
-      include: [
-        { model: UserModel, as: "author", attributes: ["id", "username"] },
-      ],
-    });
   }
 
   async edit(

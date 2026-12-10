@@ -1,3 +1,384 @@
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T193406.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T193339.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+//POST http://localhost:5000/api/auth/login
+//Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-10T193319.500.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+//POST http://localhost:5000/api/auth/login
+//Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-10T193314.500.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+//POST http://localhost:5000/api/auth/login
+//Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-10T193310.500.json
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-10T193240.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192959.401.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192852.401.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192810.500.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192806.500.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192450-1.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192450.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192438.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Stepan Tigranyan"
+}
+
+<> 2026-12-10T192235.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T192213.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
+Content-Type: application/json
+
+{
+  "username": "Stepan Tigranyan"
+}
+
+<> 2026-12-10T191905.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTg1NywiZXhwIjoxNzk2OTE2NDU3fQ.bgpFZoukoj1MAcO11YKuMYoetyI_CWo6dc0fuRe4N9w
+Content-Type: application/json
+
+{
+  "username": "Stepan"
+}
+
+<> 2026-12-10T191838.200.json
+
+###
+POST http://localhost:5000/api/auth/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTExMiwiZXhwIjoxNzk2OTE1NzEyfQ.c8lV9BWUxwivp_li-fLluuVaLlY2Thkmz9fvz-FsCW8
+Content-Type: application/json
+
+{
+  "email": "stepantigranyan9@gmail.com",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-10T191737.200.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTExMiwiZXhwIjoxNzk2OTE1NzEyfQ.c8lV9BWUxwivp_li-fLluuVaLlY2Thkmz9fvz-FsCW8
+Content-Type: application/json
+
+{
+    "username": "Stepan Tigranyan"
+}
+
+<> 2026-12-10T191620.401.json
+
+###
+PUT http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTExMiwiZXhwIjoxNzk2OTE1NzEyfQ.c8lV9BWUxwivp_li-fLluuVaLlY2Thkmz9fvz-FsCW8
+Content-Type: application/json
+
+{
+    "username": "Stepan Tigranyan"
+}
+
+<> 2026-12-10T191606.401.json
+
+###
+POST http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY5MTUwMzEsImV4cCI6MTc5NjkxNTYzMX0.jW1RVPgzFhJ2sX0SNaV0fWSOVOgtm9Iy6y8zV6dhwWI
+Content-Type: application/json
+
+{
+    "username": "Styop Tigranyan"
+}
+
+<> 2026-12-10T190512.200.json
+
+###
+POST http://localhost:5000/api/auth/login
+Authorization: Bearer
+Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+    "password": "Mahacac20000"
+}
+
+<> 2026-12-10T190351.200.json
+
+###
+POST http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY5MTI4MjEsImV4cCI6MTc5NjkxMzQyMX0.5wX5ZUWjsT1J-m4GH2jE8cv0SjXlsF8PtRLLAAiFows
+Content-Type: application/json
+
+{
+    "username": "Stepan Tigranyan"
+}
+
+<> 2026-12-10T182957.200.json
+
+###
+POST http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY5MTI4MjEsImV4cCI6MTc5NjkxMzQyMX0.5wX5ZUWjsT1J-m4GH2jE8cv0SjXlsF8PtRLLAAiFows
+Content-Type: application/json
+
+{
+    "username": "Stepan Vahagni Tigranyan"
+}
+
+<> 2026-12-10T182919.200.json
+
+###
+POST http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY5MTI4MjEsImV4cCI6MTc5NjkxMzQyMX0.5wX5ZUWjsT1J-m4GH2jE8cv0SjXlsF8PtRLLAAiFows
+Content-Type: application/json
+
+{
+    "username": "Stepan Vahagni Tigranyan"
+}
+
+<> 2026-12-10T182855.404.html
+
+###
+POST http://localhost:5000/api/user/username
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY5MTI4MjEsImV4cCI6MTc5NjkxMzQyMX0.5wX5ZUWjsT1J-m4GH2jE8cv0SjXlsF8PtRLLAAiFows
+Content-Type: application/json
+
+{
+    "username": "Stepan Vahagni Tigranyan"
+}
+
+<> 2026-12-10T182844.404.html
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+    "password": "Mahacac20000"
+}
+
+<> 2026-12-10T182702.200.json
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "stepantigranyan9@gmail.com",
+    "password": "Mahacc20000"
+}
+
+<> 2026-12-10T182650.404.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162538.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162509.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162508.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162507.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162447.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162446.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162402.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162401.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162400.500.json
+
+###
+GET http://localhost:5000/api/post
+
+<> 2026-12-10T162357.500.json
+
+###
 POST http://localhost:5000/api/post
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY4MDIyNzIsImV4cCI6MTc5NjgwMjg3Mn0.wO_YQwiTb0w4AF-HQXMHTactQkyJ_4HiL31OX2_jzIg
 Accept: application/json
@@ -155,540 +536,5 @@ Content-Type: application/json
   "description": "Minimalism often gets misunderstood as living in an empty white room. Here is a healthier, more realistic approach to decluttering your space and schedule.",
   "content": "When people hear the word minimalism, they often picture someone counting their socks or living without furniture. That extreme version misses the real point.   Practical minimalism isn't about deprivation—it is about removing the noise so you have more time, money, and energy for what genuinely matters to you."
 }
-
-###
-PUT http://localhost:5000/api/post/016739e1_fb91_44cb_bec4_a66cbe15c4f1minimalism_isn_t_about_owning_nothing_it_s_about_making_room
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3OTgzMDMsImV4cCI6MTc5Njc5ODkwM30.wAkp2a0A5-4CRZ5EXbQ2JE2ZEr0vMRyJFGzmHpLhupo
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Isn't About Owning Nothing—It's About Making Room",
-  "description": "Minimalism often gets misunderstood as living in an empty white room. Here is a healthier, more realistic approach to decluttering your space and schedule.",
-  "content": "When people hear the word minimalism, they often picture someone counting their socks or living without furniture. That extreme version misses the real point.   Practical minimalism isn't about deprivation—it is about removing the noise so you have more time, money, and energy for what genuinely matters to you."
-}
-
-<> 2026-12-09T104254.200.json
-
-###
-PUT http://localhost:5000/api/post/016739e1_fb91_44cb_bec4_a66cbe15c4f1minimalism_isn_t_about_owning_nothing_it_s_about_making_room
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI0ZmVmMTk5LWEwNjMtNGVlOC1hZWRhLTBmZTNlZWQyYWJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3OTgzMDMsImV4cCI6MTc5Njc5ODkwM30.wAkp2a0A5-4CRZ5EXbQ2JE2ZEr0vMRyJFGzmHpLhupo
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Isn't About Owning Nothing—It's About Making Room",
-  "description": "Minimalism often gets misunderstood as living in an empty white room. Here is a healthier, more realistic approach to decluttering your space and schedule.",
-  "content": "When people hear the word minimalism, they often picture someone counting their socks or living without furniture. That extreme version misses the real point.   Practical minimalism isn't about deprivation—it is about removing the noise so you have more time, money, and energy for what genuinely matters to you."
-}
-
-<> 2026-12-09T104059.404.json
-
-###
-POST http://localhost:5000/api/auth/login
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-09T103823.200.json
-
-###
-POST http://localhost:5000/api/auth/registration
-Accept: application/json
-Content-Type: application/json
-
-{
-  "username": "Stepan Tigranyan",
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000",
-  "confirmPassword": "Mahacac20000"
-}
-
-<> 2026-12-08T144620.201.json
-
-###
-POST http://localhost:5000/api/auth/login
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-08T144458.500.json
-
-###
-POST http://localhost:5000/api/auth/login
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-08T144430.500.json
-
-###
-POST http://localhost:5000/api/auth/login
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-08T144423.500.json
-
-###
-POST http://localhost:5000/api/auth/login
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-08T144414.500.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 12,
-  "category": "Stress & Well-being",
-  "title": "The Box Breathing Technique Navy SEALs Use to Stay Calm",
-  "description": "Feeling overwhelmed or anxious? Learn how four seconds of controlled breathing can reset your nervous system in under two minutes.",
-  "content": "When stress hits, your breathing becomes shallow and your heart rate spikes. Box breathing is a simple, proven method used by first responders and athletes to regain calm and focus quickly.\n\nFollow this four-step cycle:\n1. Inhale slowly through your nose for 4 seconds.\n2. Hold your breath gently for 4 seconds.\n3. Exhale completely through your mouth for 4 seconds.\n4. Hold with empty lungs for 4 seconds.\n\nRepeat this cycle four times. In less than two minutes, your heart rate slows down and your mind clears."
-}
-
-<> 2026-12-08T141420.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 11,
-  "category": "Reading & Growth",
-  "title": "How to Read 20 Books a Year Without Finding Extra Free Time",
-  "description": "You don't need hours of spare time to read more. Discover how replacing tiny pockets of dead time can double your reading list.",
-  "content": "Most people think reading more requires setting aside an entire quiet evening. In reality, small pockets of wasted time throughout the day add up fast.\n\nTry these simple swaps to read effortlessly:\n- Keep a book or e-reader app on your phone's home screen instead of social media.\n- Read for just 10 pages while drinking your morning coffee or waiting in line.\n- Listen to audiobooks during your commute, chores, or daily walks.\n\nReading just 15 pages a day equals roughly 20 books a year—all without rearranging your schedule."
-}
-
-<> 2026-12-08T141411.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 10,
-  "category": "Time Management",
-  "title": "Why You Should Plan Tomorrow Tonight (In Just 5 Minutes)",
-  "description": "Starting your morning without a clear plan wastes your sharpest mental energy. Use this quick evening wrap-up routine to hit the ground running.",
-  "content": "Decision fatigue starts the moment you wake up and ask yourself, \"What should I work on first?\" Spending five minutes planning at the end of your workday removes that morning friction completely.\n\nBefore you shut down your computer tonight, do three quick things:\n- Review what you finished today and celebrate small wins.\n- Pick the top three priorities for tomorrow—no more than three.\n- Set out whatever you need for task number one so it is ready to go.\n\nYou will sleep better knowing your next day is organized, and you will start your morning with immediate clarity."
-}
-
-<> 2026-12-08T141403.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 6,
-  "category": "Creativity & Learning",
-  "title": "Why Taking a Walk Is the Ultimate Cure for Creative Block",
-  "description": "Stuck on a problem? Stepping away from your screen for a short walk can unlock fresh ideas and boost creative thinking.",
-  "content": "When you hit a mental wall, staring harder at your screen rarely produces a breakthrough. Your brain needs a change of scenery to make new connections.\n\nResearch shows that walking—especially outdoors—significantly boosts divergent thinking, the mental process used to generate creative ideas. Even a 10-minute stroll around the block shifts your brain out of rigid focus mode and into a relaxed, exploratory state.\n\nNext time you feel stuck:\n- Leave your phone in your pocket or at your desk.\n- Walk at a comfortable, unhurried pace.\n- Let your mind wander without forcing a solution.\n\nThe best ideas often show up the moment you stop chasing them."
-}
-
-<> 2026-12-08T141348.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 5,
-  "category": "Personal Finance",
-  "title": "The 24-Hour Rule That Stops Impulse Buying in Its Tracks",
-  "description": "One-click shopping makes it easy to overspend. Learn how adding a simple 24-hour pause before buying can save you hundreds every month.",
-  "content": "Online shopping is designed to remove friction between seeing an item and buying it. That instant gratification often leads to buyer's remorse and a cluttered closet.\n\nTry the 24-Hour Rule for any non-essential purchase:\n1. Add the item to your cart, then close the browser tab.\n2. Wait a full 24 hours before coming back to it.\n3. Ask yourself if you still genuinely want it and where it fits into your budget.\n\nMost of the time, the urge to buy fades overnight. You keep your money for things that truly matter, without feeling deprived."
-}
-
-<> 2026-12-08T141341.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 4,
-  "category": "Career & Communication",
-  "title": "How to Write Emails That Actually Get Read and Answered",
-  "description": "Long walls of text get ignored. Use these four simple formatting tricks to make your emails clear, actionable, and impossible to overlook.",
-  "content": "Most professionals spend hours each day sorting through crowded inboxes. If your email requires too much effort to read, it will likely get archived or forgotten.\n\nMake your messages stand out with four quick habits:\n- Lead with the point: Put your main request or question in the very first sentence.\n- Use short paragraphs: Stick to two or three sentences per block so the text is easy to scan on a phone.\n- Bold key details: Highlight deadlines, dates, or specific action items so they jump off the page.\n- End with one clear next step: Tell the reader exactly what you need from them and by when.\n\nRespecting your reader's time is the fastest way to get a prompt reply."
-}
-
-<> 2026-12-08T141315.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 9,
-  "category": "Mindfulness & Focus",
-  "title": "The One-Tab Rule That Will Transform Your Workday",
-  "description": "Constant tab-switching destroys your concentration. Discover how limiting yourself to a single browser tab can double your daily output.",
-  "content": "Keeping twenty browser tabs open feels productive, but it actually forces your brain to constantly switch contexts. Every glance at an unread tab drains a little more of your focus.\n\nTry practicing the One-Tab Rule for just two hours today:\n1. Close or bookmark every tab except the one you actively need right now.\n2. Put your phone in another room or on Do Not Disturb.\n3. Finish your current task before opening a new tab.\n\nWorking on one thing at a time reduces mental fatigue and helps you finish tasks in half the usual time."
-}
-
-<> 2026-12-08T141302.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "id": 8,
-  "category": "Habits & Mindset",
-  "title": "How Habit Stacking Makes New Routines Effortless",
-  "description": "Forget relying on willpower alone. Learn how linking a new habit to something you already do every day guarantees consistency.",
-  "content": "Most new habits fail because we try to fit them into vague parts of our day, like \"I'll read more\" or \"I'll stretch later.\" Habit stacking fixes this by anchoring a new action to an existing daily routine.\n\nThe formula is simple: After I [CURRENT HABIT], I will [NEW HABIT].\n\nHere are a few easy examples:\n- After I pour my morning coffee, I will write down my top three priorities for the day.\n- After I brush my teeth at night, I will read five pages of a book.\n- After I sit down at my desk, I will drink a full glass of water.\n\nBy piggybacking on routines your brain already runs on autopilot, new habits stick without extra mental effort."
-}
-
-<> 2026-12-08T141254.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImY0MzBlZDA4LTU2MWUtNGQ1MC05NDAyLWIwNjQxZThhYjNiOCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjQ2OTAsImV4cCI6MTc5NjcyNTI5MH0.MNV9KXu8UlK2Ui42QwtP4W5bSW0Lz6GAk9q5uQp05JQ
-Accept: application/json
-Content-Type: application/json
-
-{
-      "id": 7,
-      "category": "Sleep & Recovery",
-      "title": "The 10-3-2-1-0 Sleep Formula for Deeper, Better Rest",
-      "description": "Waking up tired even after eight hours in bed? Follow this simple evening countdown to improve your sleep quality tonight.",
-      "content": "Good sleep doesn't start when your head hits the pillow—it starts hours earlier. The 10-3-2-1-0 rule gives you a simple timeline to wind down your body and brain:\n\n- 10 hours before bed: No more caffeine.\n- 3 hours before bed: No more heavy meals or alcohol.\n- 2 hours before bed: Stop working and wrap up stressful tasks.\n- 1 hour before bed: Turn off all screens (phones, TVs, laptops).\n- 0: The number of times you hit the snooze button in the morning.\n\nFollowing even two or three of these steps will help you fall asleep faster and wake up feeling genuinely refreshed."
-    }
-
-<> 2026-12-08T141233.201.json
-
-###
-POST http://localhost:5000/api/auth/registration
-Accept: application/json
-Content-Type: application/json
-
-{
-  "username": "Stepan Tigranyan",
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000",
-  "confirmPassword": "Mahacac20000"
-}
-
-<> 2026-12-08T141130.201.json
-
-###
-POST http://localhost:5000/api/auth/login
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-08T140801.200.json
-
-###
-POST http://localhost:5000/api/auth/login
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000",
-}
-
-<> 2026-12-08T140755.500.json
-
-###
-POST http://localhost:5000/api/auth/registration
-Accept: application/json
-Content-Type: application/json
-
-{
-  "username": "Stepan Tigranyan",
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000",
-  "confirmPassword": "Mahacac20000"
-}
-
-<> 2026-12-08T135923.201.json
-
-###
-POST http://localhost:5000/api/auth/registration
-Accept: application/json
-Content-Type: application/json
-
-{
-  "username": "Stepan Tigranyan",
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000",
-  "confirmPassword": "Mahacac2000"
-}
-
-<> 2026-12-08T135857.400.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Caching Strategies with Redis",
-  "description": "Speed up response times and reduce database load using in-memory caching patterns.",
-  "content": "Redis stores key-value pairs in memory for sub-millisecond read and write performance. Implementing patterns like cache-aside lets applications serve frequently requested data directly from Redis while setting appropriate Time-To-Live (TTL) values to prevent stale records."
-}
-
-<> 2026-12-08T130441.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "CSS Grid vs. Flexbox: When to Use Which",
-  "description": "A practical guide to choosing between one-dimensional and two-dimensional CSS layout systems.",
-  "content": "Flexbox excels at distributing space along a single row or column, making it ideal for navigation bars and card alignments. CSS Grid handles two-dimensional layouts with rows and columns simultaneously, giving developers precise control over full-page structures without extra wrapper elements."
-}
-
-<> 2026-12-08T130433.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Securing Web Apps Against XSS and CSRF",
-  "description": "Core defensive techniques to protect user sessions and sanitize untrusted input in web applications.",
-  "content": "Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF) remain common web vulnerabilities. Escaping dynamic output, enforcing a strict Content Security Policy (CSP), and using SameSite cookies with anti-CSRF tokens significantly reduce the attack surface of modern web apps."
-}
-
-<> 2026-12-08T130427.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Understanding Git Branching Workflows",
-  "description": "Compare Git Flow, trunk-based development, and feature branching for collaborative software teams.",
-  "content": "Effective version control relies on a clear branching strategy. Feature branching isolates new work until it passes code review, while trunk-based development encourages small, frequent merges directly into the main branch to minimize merge conflicts and accelerate continuous delivery."
-}
-
-<> 2026-12-08T130420.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Introduction to Web Accessibility (a11y)",
-  "description": "Practical steps to make your websites usable for people with visual, auditory, and motor impairments.",
-  "content": "Building accessible web applications starts with semantic HTML, proper color contrast, and keyboard navigation support. Adding descriptive alt text to images and using ARIA attributes only when necessary ensures screen readers can accurately interpret your interface for every user."
-}
-
-<> 2026-12-08T130406.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Containerizing Applications with Docker",
-  "description": "A beginner's overview of packaging applications and their dependencies into portable containers.",
-  "content": "Docker eliminates the classic 'it works on my machine' problem by bundling code, runtimes, and system libraries into isolated containers. Using a simple Dockerfile, teams can guarantee consistent environments from local development all the way to production servers."
-}
-
-<> 2026-12-08T130358.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Designing RESTful API Endpoints",
-  "description": "Best practices for naming resources, using HTTP status codes, and versioning your web services.",
-  "content": "A well-designed REST API relies on predictable resource-oriented URLs and standard HTTP verbs like GET, POST, PUT, and DELETE. Returning accurate status codes—such as 201 for created resources or 404 for missing items—helps API consumers build reliable integrations with minimal friction."
-}
-
-<> 2026-12-08T130348.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Essential SQL Indexing Strategies",
-  "description": "Improve your database query performance by understanding how and when to use B-tree and composite indexes.",
-  "content": "Database indexes act like a table of contents, allowing the query engine to locate rows without scanning an entire table. While indexes dramatically speed up SELECT queries, over-indexing can slow down INSERT and UPDATE operations, making it crucial to index columns frequently used in WHERE and JOIN clauses."
-}
-
-<> 2026-12-08T130330.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Mastering Asynchronous JavaScript",
-  "description": "Learn how Promises and async/await simplify handling asynchronous operations in modern web development.",
-  "content": "Asynchronous programming allows JavaScript to perform long network requests without blocking the main thread. By replacing nested callbacks with Promises and the cleaner async/await syntax, developers can write readable, maintainable code that handles errors gracefully using standard try/catch blocks."
-}
-
-<> 2026-12-08T130321.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRmNjBlMzFjLTI1OWItNDgwMy1iZGQ1LWQ0M2VmNzU1ZGI4YyIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTY3MjA1NDMsImV4cCI6MTc5NjcyMTE0M30.MXrlsyC1lKj06XpkEUdF1lfN0C0Pi1bC2k-fP1_ciHQ
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Getting Started with Modern Web APIs",
-  "description": "A concise guide on structuring and sending JSON payloads in RESTful applications.",
-  "content": "JSON (JavaScript Object Notation) is the standard format for exchanging data between clients and servers. When creating a new post via an API, structuring your payload cleanly with distinct title, description, and content fields ensures easy parsing, SEO metadata generation, and database storage."
-}
-
-<> 2026-12-08T130309.201.json
-
-###
-POST http://localhost:5000/api/auth/registration
-Accept: application/json
-Content-Type: application/json
-
-{
-  "username": "Stepan Tigranyan",
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000",
-  "confirmPassword": "Mahacac20000"
-}
-
-<> 2026-12-08T130223.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Post 4: Introduction to Version Control with Git",
-  "description": "Essential Git commands and branching workflows every developer should know.",
-  "content": "Git tracks changes across your codebase and enables seamless collaboration across teams. Understanding commits, branches, merges, and pull requests prevents code conflicts and preserves project history."
-}
-
-<> 2026-12-04T183109.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
-Accept: application/json
-Content-Type: application/json
-
-{
-    "title": "Post 3: Mastering CSS Grid Layouts",
-    "description": "How to build complex two-dimensional page structures cleanly using CSS Grid.",
-    "content": "CSS Grid allows developers to define rows and columns simultaneously without relying on fragile floats or positioning hacks. Using properties like grid-template-areas makes layouts intuitive and responsive."
-  }
-
-<> 2026-12-04T183101.201.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Post 2: Understanding RESTful APIs",
-  "description": "Learn the core principles of REST architecture and how client-server communication works.",
-  "content": "RESTful APIs rely on stateless HTTP methods such as GET, POST, PUT, and DELETE to manage resources. Designing clean, predictable endpoints improves maintainability and developer experience."
-
-<> 2026-12-04T183048.500.json
-
-###
-POST http://localhost:5000/api/post
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNjZmViNWZlLWM0YjUtNDA1ZS04MGUzLTM1MDI4YTY3ZjJiMCIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzOTQ1NTYsImV4cCI6MTc5NjM5NTE1Nn0.nzzz4yZZE18nLlBBLLSfp3DIVmSW_L_zbSejRYYxR7E
-Accept: application/json
-Content-Type: application/json
-
-{
-  "title": "Post 1: Getting Started with Modern Web Development",
-  "description": "A foundational overview of HTML, CSS, and JavaScript for building responsive websites.",
-  "content": "Modern web development begins with semantic HTML, flexible CSS layouts like Flexbox and Grid, and interactive JavaScript. Mastering these core technologies sets a strong base before moving on to frameworks."
-}
-
-<> 2026-12-04T183036.201.json
-
-###
-POST http://localhost:5000/api/user/login
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg2Zjg3NjY4LWYxNzktNDUzYS05OTAxLTJkMTZlNjhhNTlhNSIsInVzZXJuYW1lIjoiU3RlcGFuIFRpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJpYXQiOjE3OTYzODI3NzMsImV4cCI6MTc5NjM4MzM3M30.-JvisPQagveKz5ZzGaE07bJQNbqXFPTdhmIR6H1Ko5I
-Accept: application/json
-Content-Type: application/json
-
-{
-  "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-04T182916.200.json
 
 ###

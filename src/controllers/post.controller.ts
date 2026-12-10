@@ -48,7 +48,7 @@ class PostController {
 
       return res
         .status(200)
-        .json(ApiSuccess.OK<PostAttributes>(`Yout posts.`, posts));
+        .json(ApiSuccess.OK<PostAttributes>(`Your posts.`, posts));
     } catch (error) {
       next(error);
     }
@@ -56,11 +56,12 @@ class PostController {
 
   async getAll(req: Request, res: Response, next: NextFunction) {
     try {
-      const { offset, limit, content } = req.query;
-      const posts = await postService.getAllAndCount(
+      const { offset, limit, content, sort } = req.query;
+      const posts = await postService.getAll(
         Number(limit),
         Number(offset),
         String(content),
+        String(sort)
       );
 
       return res

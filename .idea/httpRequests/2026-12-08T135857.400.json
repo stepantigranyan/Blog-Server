@@ -1,8 +1,0 @@
-{
-  "status": 400,
-  "message": "Registration failed. Please fix the highlighted fields.",
-  "errors": {
-    "confirmPassword": "Passwords do not match"
-  },
-  "success": false
-}
