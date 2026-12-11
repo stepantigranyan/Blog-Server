@@ -9,7 +9,7 @@ import { createSlug } from "@shared/utils/index.js";
 
 import ApiError from "@shared/errors/ApiError.js";
 import { UserModel } from "@/models/index.js";
-import {SORT_VARIANTS} from "@lib/consts.js";
+import { SORT_TYPES, SORT_VARIANTS } from "@lib/consts.js";
 
 class PostService {
   async create(
@@ -32,31 +32,39 @@ class PostService {
     return await postRepository.getAll({ where: { userId: id } });
   }
 
-  async getAll(limit: number, offset: number, content?: string, sort?: string) {
-      return await postRepository.getAllAndCount({
-        limit,
-        offset,
+  async getAll(
+    limit: number,
+    offset: number,
+    content?: string,
+    sort?: SORT_TYPES | string,
+  ) {
+    return await postRepository.getAllAndCount({
+      limit,
+      offset,
 
-        where: (content && content.trim().length > 0) ? {
-            [Op.or]: [
-              { title: { [Op.iLike]: `%${content}%` } },
-              { '$author.username$': { [Op.iLike]: `%${content}%` } },
-            ],
-          } : {},
+      where:
+        content && content.trim().length > 0
+          ? {
+              [Op.or]: [
+                { title: { [Op.iLike]: `%${content}%` } },
+                { "$author.username$": { [Op.iLike]: `%${content}%` } },
+              ],
+            }
+          : {},
 
-        order: sort && !SORT_VARIANTS.includes(sort) ? ['createdAt', 'DESC']
-            : sort === 'DATE_DESC' || sort === 'DATE_ASC' ? [['createdAt', sort?.split('_')[1]]]
-                :  [['title', sort]]
-        ,
+      order:
+        sort && !SORT_VARIANTS.includes(sort as SORT_TYPES)
+          ? ["createdAt", "DESC"]
+          : [["createdAt", sort]],
 
-        include: [
-          {
-            model: UserModel,
-            as: "author",
-            attributes: ["id", "username"],
-          },
-        ],
-      });
+      include: [
+        {
+          model: UserModel,
+          as: "author",
+          attributes: ["id", "username"],
+        },
+      ],
+    });
   }
 
   async edit(

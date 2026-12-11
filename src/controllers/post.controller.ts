@@ -61,7 +61,7 @@ class PostController {
         Number(limit),
         Number(offset),
         String(content),
-        String(sort)
+        String(sort),
       );
 
       return res

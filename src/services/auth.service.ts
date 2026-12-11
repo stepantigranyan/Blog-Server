@@ -93,23 +93,23 @@ class AuthService {
 
   async refresh(refreshToken: string) {
     if (!refreshToken) {
-      throw ApiError.Unauthorized("Unauthorized. 2");
+      throw ApiError.Unauthorized("Unauthorized. 1");
     }
 
     const oldRefreshToken = await tokenRepository.getOneByToken(refreshToken);
 
     if (!oldRefreshToken) {
-      throw ApiError.Unauthorized("Unauthorized. 3");
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     const userData = jwtService.validateToken(refreshToken);
 
     if (!userData) {
-      throw ApiError.Unauthorized("Unauthorized. 4");
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     if (userData.id !== oldRefreshToken.userId) {
-      throw ApiError.Unauthorized("Unauthorized. 5");
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     const existingUser = (await userRepository.getOneById(userData.id))!;

@@ -1,4 +1,9 @@
-import {DestroyOptions, FindAndCountOptions, FindOptions, NonNullFindOptions} from "sequelize";
+import {
+  DestroyOptions,
+  FindAndCountOptions,
+  FindOptions,
+  NonNullFindOptions,
+} from "sequelize";
 
 import { UserModel } from "@/models/user.model.js";
 import { UserAttributes, UserCreationAttributes } from "@models/user.model.js";
@@ -23,7 +28,9 @@ class UserRepository {
     return await UserModel.findAll(findAllOptions);
   }
 
-  async getAllAndCount(findAndCountOptions: FindAndCountOptions<UserAttributes>) {
+  async getAllAndCount(
+    findAndCountOptions: FindAndCountOptions<UserAttributes>,
+  ) {
     return await UserModel.findAndCountAll(findAndCountOptions);
   }
 

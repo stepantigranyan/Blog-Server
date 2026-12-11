@@ -8,6 +8,6 @@ const mainRouter = Router();
 
 mainRouter.use("/auth", authRouter);
 mainRouter.use("/post", postRouter);
-mainRouter.use('/user', userRouter);
+mainRouter.use("/user", userRouter);
 
 export default mainRouter;
