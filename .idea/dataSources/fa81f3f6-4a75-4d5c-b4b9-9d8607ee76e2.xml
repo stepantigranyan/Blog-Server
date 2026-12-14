@@ -4303,6 +4303,7 @@ false Zulu
     <table id="270" parent="266" name="users">
       <DetailsLevel>2</DetailsLevel>
       <ObjectId>18032</ObjectId>
+      <Outdated>1</Outdated>
       <StateNumber>2624</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>

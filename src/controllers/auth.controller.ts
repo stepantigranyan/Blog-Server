@@ -65,6 +65,7 @@ class AuthController {
   async refresh(req: Request, res: Response, next: NextFunction) {
     try {
       const refreshToken = req.cookies.refreshToken;
+
       const user = await userService.refresh(refreshToken);
 
       res.cookie(REFRESH_TOKEN, user.tokens.refreshToken, {

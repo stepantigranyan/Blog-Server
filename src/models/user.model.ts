@@ -8,6 +8,9 @@ export interface UserAttributes {
   username: string;
   password: string;
 
+  firstName: string;
+  lastName: string;
+
   createdAt?: string;
   updatedAt?: string;
 }

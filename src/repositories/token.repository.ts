@@ -16,6 +16,7 @@ class TokenRepository {
 
   async update(tokenModel: TokenModel, newRefreshToken: string) {
     tokenModel.refreshToken = newRefreshToken;
+    tokenModel.expiresIn = new Date(Date.now() + EXPIRATION_TIME);
 
     await tokenModel.save();
     return tokenModel;

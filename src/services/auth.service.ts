@@ -58,7 +58,7 @@ class AuthService {
     const match = await bcrypt.compare(loginData.password, owner.password);
 
     if (!match) {
-      throw ApiError.NotFound("Invalid username or password.");
+      throw ApiError.NotFound("Incorrect username or password.");
     }
 
     const userDto = new UserTokenDto(owner);
@@ -91,28 +91,31 @@ class AuthService {
     await tokenRepository.delete({ where: { refreshToken } });
   }
 
-  async refresh(refreshToken: string) {
+  async refresh(refreshToken: string): Promise<AuthResponse> {
     if (!refreshToken) {
-      throw ApiError.Unauthorized("Unauthorized. 1");
+      throw ApiError.Unauthorized('Unauthorized.');
+    }
+
+    const userData = jwtService.validateToken(refreshToken);
+    if (!userData) {
+      throw ApiError.Unauthorized('Unauthorized.');
     }
 
     const oldRefreshToken = await tokenRepository.getOneByToken(refreshToken);
 
-    if (!oldRefreshToken) {
-      throw ApiError.Unauthorized("Unauthorized.");
+    if (
+        !oldRefreshToken ||
+        userData.id !== oldRefreshToken.userId ||
+        oldRefreshToken.expiresIn < new Date()
+    ) {
+      throw ApiError.Unauthorized('Unauthorized.');
     }
 
-    const userData = jwtService.validateToken(refreshToken);
-
-    if (!userData) {
-      throw ApiError.Unauthorized("Unauthorized.");
+    const existingUser = await userRepository.getOneById(userData.id);
+    if (!existingUser) {
+      throw ApiError.Unauthorized('Unauthorized.');
     }
 
-    if (userData.id !== oldRefreshToken.userId) {
-      throw ApiError.Unauthorized("Unauthorized.");
-    }
-
-    const existingUser = (await userRepository.getOneById(userData.id))!;
     const userDto = new UserTokenDto(existingUser);
     const info = new UserInfoDto(existingUser);
 
@@ -120,7 +123,7 @@ class AuthService {
     await tokenRepository.update(oldRefreshToken, tokens.refreshToken);
 
     return {
-      tokens: tokens,
+      tokens,
       user: info,
     } as AuthResponse;
   }

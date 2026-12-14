@@ -7,19 +7,13 @@
     <list default="true" id="016c57c6-0010-43f9-8d42-39ca5418cdfe" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/models/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/models/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/post.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/post.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/user.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/user.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/consts.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/consts.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/middlewares/validation/user/username.validation.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/validation/user/username.validation.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/repositories/user.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/user.repository.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/user.router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/user.router.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261209133011-initial-schema.cjs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/auth.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/auth.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/user.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/user.model.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/repositories/token.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/token.repository.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/services/auth.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/auth.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/services/post.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/post.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/services/user.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/user.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shemas/user/password.editing.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/user/password.editing.shema.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/shemas/user/username.editing.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/user/username.editing.shema.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shared/middlewares/checkAuth.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/middlewares/checkAuth.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,32 +56,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;HTTP Request. | #1.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.All in .executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\user\\Desktop\\Blog-Server\\node_modules\\@typescript\\typescript-win32-x64\\lib&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "HTTP Request. | #1.executor": "Run",
+    "HTTP Request.All in .executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.db:migrate.executor": "Run",
+    "npm.db:status.executor": "Run",
+    "ts.external.directory.path": "C:\\Users\\user\\Desktop\\Blog-Server\\node_modules\\@typescript\\typescript-win32-x64\\lib"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;postgresql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\HP\Desktop\server\src" />
@@ -122,15 +118,37 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="HTTP Request. | #1">
+  <component name="RunManager" selected="npm.db:status">
     <configuration name=" | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/.http" executionIdentifier="#1" runType="Run single request">
       <method v="2" />
     </configuration>
     <configuration name="All in " type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$PROJECT_DIR$/.http">
       <method v="2" />
     </configuration>
+    <configuration name="db:migrate" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="db:migrate" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="db:status" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="db:status" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="npm.db:status" />
+        <item itemvalue="npm.db:migrate" />
         <item itemvalue="HTTP Request. | #1" />
         <item itemvalue="HTTP Request.All in " />
       </list>
@@ -169,7 +187,8 @@
       <workItem from="1796797274319" duration="18227000" />
       <workItem from="1796898839246" duration="12366000" />
       <workItem from="1796914536443" duration="3331000" />
-      <workItem from="1796979748843" duration="15907000" />
+      <workItem from="1796979748843" duration="18023000" />
+      <workItem from="1797248820856" duration="14895000" />
     </task>
     <servers />
   </component>
