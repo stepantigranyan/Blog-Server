@@ -30,6 +30,9 @@ export class UserModel
   declare username: string;
   declare password: string;
 
+  declare firstName: string;
+  declare lastName: string;
+
   declare readonly createdAt: string;
   declare readonly updatedAt: string;
 }
@@ -49,7 +52,16 @@ UserModel.init(
     username: {
       type: DataTypes.STRING,
       allowNull: false,
+        unique: true,
     },
+      firstName: {
+        type: DataTypes.STRING,
+          allowNull: false,
+      },
+      lastName: {
+        type: DataTypes.STRING,
+          allowNull: false,
+      },
     password: {
       type: DataTypes.STRING,
       allowNull: false,

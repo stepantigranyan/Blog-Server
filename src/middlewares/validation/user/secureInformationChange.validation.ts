@@ -2,11 +2,11 @@ import { NextFunction, Request, Response } from "express";
 import { formatFieldErrors } from "@lib/utils.js";
 import ApiError from "@shared/errors/ApiError.js";
 import {
-  PasswordEditingShema,
-  PasswordInputErrors,
-} from "@shemas/user/password.editing.shema.js";
+  SecureInformationEditingShema,
+  SecureInformationInputErrors,
+} from "@shemas/user/publicInformation.editing.shema.js";
 
-export const passwordValidator = (
+export const secureInformationChangingValidator = (
   req: Request,
   res: Response,
   next: NextFunction,
@@ -14,14 +14,14 @@ export const passwordValidator = (
   try {
     const data = req.body;
 
-    const parsedData = PasswordEditingShema.safeParse(data);
+    const parsedData = SecureInformationEditingShema.safeParse(data);
 
     if (!parsedData.success) {
       const fieldError = formatFieldErrors(
         parsedData.error,
-      ) as PasswordInputErrors;
+      ) as SecureInformationInputErrors;
       return next(
-        ApiError.BadRequest<PasswordInputErrors>(
+        ApiError.BadRequest<SecureInformationInputErrors>(
           "Failed editing password.",
           fieldError,
         ),

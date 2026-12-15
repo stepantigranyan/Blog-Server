@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const PasswordEditingShema = z
+export const SecureInformationEditingShema = z
   .object({
     currentPassword: z
         .string()
@@ -23,7 +23,7 @@ export const PasswordEditingShema = z
     path: ["confirmPassword"],
   });
 
-export type PasswordInput = z.infer<typeof PasswordEditingShema>;
-export type PasswordInputErrors = Partial<
-  Record<keyof PasswordInput, string[] | undefined>
+export type SecureInformationInput = z.infer<typeof SecureInformationEditingShema>;
+export type SecureInformationInputErrors = Partial<
+  Record<keyof SecureInformationInput, string[] | undefined>
 >;

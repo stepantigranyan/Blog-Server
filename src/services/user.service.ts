@@ -5,6 +5,7 @@ import ApiError from "@shared/errors/ApiError.js";
 import { UserInfoDto, UserTokenDto } from "@/dtos/user.dto.js";
 import jwtService, { Tokens } from "@shared/jwt/index.js";
 import tokenRepository from "@repositories/token.repository.js";
+import {PostModel} from "@/models/index.js";
 
 export interface UserResponse {
   tokens: Tokens;
@@ -22,14 +23,17 @@ class UserService {
     });
   }
 
-  async getOne(id: string) {
-    return await userRepository.getOneById(id, {
-      attributes: ["id", "email", "username"],
-      rejectOnEmpty: ApiError.NotFound(`User with id '${id}' not found`),
+  async getOne(username: string) {
+    return await userRepository.getOne({
+      where: { username },
+      include: [
+        { model: PostModel, as: "posts", attributes: ['id', 'title', 'description', 'slug', 'createdAt', 'updatedAt'] },
+      ],
+      rejectOnEmpty: ApiError.NotFound(`User with username '${username}' not found`),
     });
   }
 
-  async editPassword(id: string, oldPassword: string, newPassword: string) {
+  async editSecureInfo(id: string, oldPassword: string, newPassword: string) {
     const user = await userRepository.getOneById(id, {
       rejectOnEmpty: ApiError.NotFound(`User with id '${id}' not found`),
     });
@@ -46,7 +50,7 @@ class UserService {
     return user!;
   }
 
-  async editUsername(id: string, username: string, refreshToken: string) {
+  async editPublicInfo(id: string, username: string, firstName: string, lastName: string, refreshToken: string) {
     const oldToken = await tokenRepository.getOneByToken(refreshToken);
 
     if (!oldToken) {
@@ -68,6 +72,8 @@ class UserService {
     }
 
     user!.username = username;
+    user!.firstName = firstName;
+    user!.lastName = lastName;
 
     await user!.save();
 

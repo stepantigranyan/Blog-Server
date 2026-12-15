@@ -2,11 +2,11 @@ import { NextFunction, Request, Response } from "express";
 import { formatFieldErrors } from "@lib/utils.js";
 import ApiError from "@shared/errors/ApiError.js";
 import {
-  UsernameEditingShema,
-  UsernameInputErrors,
-} from "@shemas/user/username.editing.shema.js";
+  PublicInformationEditingShema,
+  PublicInformationInputErrors,
+} from "@shemas/user/secureInformation.editing.shema.js";
 
-export const usernameValidator = (
+export const publicInformationChangingValidator = (
   req: Request,
   res: Response,
   next: NextFunction,
@@ -14,14 +14,14 @@ export const usernameValidator = (
   try {
     const data = req.body;
 
-    const parsedData = UsernameEditingShema.safeParse(data);
+    const parsedData = PublicInformationEditingShema.safeParse(data);
 
     if (!parsedData.success) {
       const fieldError = formatFieldErrors(
         parsedData.error,
-      ) as UsernameInputErrors;
+      ) as PublicInformationInputErrors;
       return next(
-        ApiError.BadRequest<UsernameInputErrors>(
+        ApiError.BadRequest<PublicInformationInputErrors>(
           "Failed editing username.",
           fieldError,
         ),

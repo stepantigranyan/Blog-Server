@@ -800,7 +800,7 @@ false Zulu
 14650||10|C|G
 14650||-9223372036854775808|U|G
 14650||10|U|G</Grants>
-      <IntrospectionStateNumber>3333</IntrospectionStateNumber>
+      <IntrospectionStateNumber>4089</IntrospectionStateNumber>
       <ObjectId>16389</ObjectId>
       <OwnerName>postgres</OwnerName>
     </database>
@@ -4295,16 +4295,15 @@ false Zulu
     </table>
     <table id="269" parent="266" name="tokens">
       <DetailsLevel>2</DetailsLevel>
-      <ObjectId>18053</ObjectId>
-      <StateNumber>2625</StateNumber>
+      <ObjectId>25831</ObjectId>
+      <StateNumber>3708</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
     <table id="270" parent="266" name="users">
       <DetailsLevel>2</DetailsLevel>
-      <ObjectId>18032</ObjectId>
-      <Outdated>1</Outdated>
-      <StateNumber>2624</StateNumber>
+      <ObjectId>25810</ObjectId>
+      <StateNumber>3709</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
@@ -4419,145 +4418,159 @@ false Zulu
     <column id="285" parent="269" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <StoredType>uuid|0s</StoredType>
       <TypeId>2950</TypeId>
     </column>
     <column id="286" parent="269" name="refreshToken">
       <NotNull>1</NotNull>
       <Position>2</Position>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <StoredType>text|0s</StoredType>
       <TypeId>25</TypeId>
     </column>
     <column id="287" parent="269" name="userId">
       <NotNull>1</NotNull>
       <Position>3</Position>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <StoredType>uuid|0s</StoredType>
       <TypeId>2950</TypeId>
     </column>
     <column id="288" parent="269" name="expiresIn">
       <NotNull>1</NotNull>
       <Position>4</Position>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <StoredType>timestamp with time zone|0s</StoredType>
       <TypeId>1184</TypeId>
     </column>
     <column id="289" parent="269" name="createdAt">
       <NotNull>1</NotNull>
       <Position>5</Position>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <StoredType>timestamp with time zone|0s</StoredType>
       <TypeId>1184</TypeId>
     </column>
     <column id="290" parent="269" name="updatedAt">
       <NotNull>1</NotNull>
       <Position>6</Position>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <StoredType>timestamp with time zone|0s</StoredType>
       <TypeId>1184</TypeId>
     </column>
     <foreign-key id="291" parent="269" name="tokens_userId_fkey">
       <ColNames>userId</ColNames>
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18060</ObjectId>
+      <ObjectId>25838</ObjectId>
       <OnDelete>cascade</OnDelete>
       <OnUpdate>cascade</OnUpdate>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <RefKeyColPositions>1</RefKeyColPositions>
-      <RefTableId>18032</RefTableId>
+      <RefTableId>25810</RefTableId>
     </foreign-key>
     <index id="292" parent="269" name="tokens_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18058</ObjectId>
+      <ObjectId>25836</ObjectId>
       <Primary>1</Primary>
-      <StateNumber>2625</StateNumber>
+      <StateNumber>3708</StateNumber>
       <Unique>1</Unique>
       <AccessMethodId>403</AccessMethodId>
     </index>
     <key id="293" parent="269" name="tokens_pkey">
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18059</ObjectId>
+      <ObjectId>25837</ObjectId>
       <Primary>1</Primary>
-      <StateNumber>2625</StateNumber>
-      <UnderlyingIndexId>18058</UnderlyingIndexId>
+      <StateNumber>3708</StateNumber>
+      <UnderlyingIndexId>25836</UnderlyingIndexId>
     </key>
     <column id="294" parent="270" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <StoredType>uuid|0s</StoredType>
       <TypeId>2950</TypeId>
     </column>
     <column id="295" parent="270" name="email">
       <NotNull>1</NotNull>
       <Position>2</Position>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
     <column id="296" parent="270" name="username">
       <NotNull>1</NotNull>
       <Position>3</Position>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
     <column id="297" parent="270" name="password">
       <NotNull>1</NotNull>
       <Position>4</Position>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
     <column id="298" parent="270" name="createdAt">
       <NotNull>1</NotNull>
       <Position>5</Position>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <StoredType>timestamp with time zone|0s</StoredType>
       <TypeId>1184</TypeId>
     </column>
     <column id="299" parent="270" name="updatedAt">
       <NotNull>1</NotNull>
       <Position>6</Position>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <StoredType>timestamp with time zone|0s</StoredType>
       <TypeId>1184</TypeId>
     </column>
-    <index id="300" parent="270" name="users_pkey">
+    <column id="300" parent="270" name="firstName">
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StateNumber>3709</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="301" parent="270" name="lastName">
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StateNumber>3709</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <index id="302" parent="270" name="users_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18037</ObjectId>
+      <ObjectId>25815</ObjectId>
       <Primary>1</Primary>
-      <StateNumber>2623</StateNumber>
+      <StateNumber>3706</StateNumber>
       <Unique>1</Unique>
       <AccessMethodId>403</AccessMethodId>
     </index>
-    <index id="301" parent="270" name="users_email_key">
+    <index id="303" parent="270" name="users_email_key">
       <ColNames>email</ColNames>
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18039</ObjectId>
-      <StateNumber>2623</StateNumber>
+      <ObjectId>25817</ObjectId>
+      <StateNumber>3706</StateNumber>
       <Unique>1</Unique>
       <AccessMethodId>403</AccessMethodId>
       <CollationNames>default</CollationNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="302" parent="270" name="users_pkey">
+    <key id="304" parent="270" name="users_pkey">
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18038</ObjectId>
+      <ObjectId>25816</ObjectId>
       <Primary>1</Primary>
-      <StateNumber>2623</StateNumber>
-      <UnderlyingIndexId>18037</UnderlyingIndexId>
+      <StateNumber>3706</StateNumber>
+      <UnderlyingIndexId>25815</UnderlyingIndexId>
     </key>
-    <key id="303" parent="270" name="users_email_key">
+    <key id="305" parent="270" name="users_email_key">
       <NameSurrogate>1</NameSurrogate>
-      <ObjectId>18040</ObjectId>
-      <StateNumber>2623</StateNumber>
-      <UnderlyingIndexId>18039</UnderlyingIndexId>
+      <ObjectId>25818</ObjectId>
+      <StateNumber>3706</StateNumber>
+      <UnderlyingIndexId>25817</UnderlyingIndexId>
     </key>
   </database-model>
 </dataSource>

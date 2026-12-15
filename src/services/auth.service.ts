@@ -13,18 +13,19 @@ import ApiError from "@shared/errors/ApiError.js";
 
 export interface RegistrationAttributes extends UserCreationAttributes {}
 export interface LoginAttributes extends Omit<
-  UserCreationAttributes,
-  "username"
-> {}
+  UserCreationAttributes, 'firstName' | 'lastName' | 'email' | 'username'
+> {
+  emailOrUsername: string;
+}
 export interface AuthResponse {
   tokens: Tokens;
   user: UserInfoDto;
 }
 
 class AuthService {
-  async registration(registrationData: RegistrationAttributes) {
+  async registration(email: string, username: string, password: string, firstName: string, lastName: string) {
     const candidate = await userRepository.getOne({
-      where: { email: registrationData.email },
+      where: { email, username },
       rejectOnEmpty: false,
     });
 
@@ -32,10 +33,13 @@ class AuthService {
       throw ApiError.Conflict("A user with the provided email already exists.");
     }
 
-    const hashedPassword = await bcrypt.hash(registrationData.password, 5);
+    const hashedPassword = await bcrypt.hash(password, 5);
 
     const newUser = await userRepository.create({
-      ...registrationData,
+      email,
+      username,
+      firstName,
+      lastName,
       password: hashedPassword,
     });
     const userDto = new UserTokenDto(newUser);
@@ -50,12 +54,17 @@ class AuthService {
     } as AuthResponse;
   }
 
-  async login(loginData: LoginAttributes) {
+  async login(emailOrUsername: string, password: string) {
     const owner = await userRepository.getOne({
-      where: { email: loginData.email },
+      where: {
+        [Op.or]: [
+          { email: emailOrUsername },
+          { username: emailOrUsername },
+        ],
+      },
       rejectOnEmpty: ApiError.NotFound("Incorrect username or password."),
     });
-    const match = await bcrypt.compare(loginData.password, owner.password);
+    const match = await bcrypt.compare(password, owner.password);
 
     if (!match) {
       throw ApiError.NotFound("Incorrect username or password.");

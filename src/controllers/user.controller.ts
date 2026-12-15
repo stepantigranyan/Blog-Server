@@ -2,17 +2,21 @@ import { Request, Response, NextFunction } from "express";
 import userService, { UserResponse } from "@services/user.service.js";
 
 import ApiSuccess from "@shared/success/ApiSuccess.js";
+import {getRawAsset} from "node:sea";
+import {UserAttributes} from "@models/user.model.js";
 
 class UserController {
-  async editUsername(req: Request, res: Response, next: NextFunction) {
+  async editPublicInfo(req: Request, res: Response, next: NextFunction) {
     try {
-      const { username } = req.body;
+      const { username, firstName, lastName } = req.body;
       const id = req.user.id as string;
       const refreshToken = req.cookies.refreshToken;
 
-      const editedUser = await userService.editUsername(
+      const editedUser = await userService.editPublicInfo(
         id,
         username,
+        firstName,
+        lastName,
         refreshToken,
       );
 
@@ -34,15 +38,26 @@ class UserController {
     }
   }
 
-  async editPassword(req: Request, res: Response, next: NextFunction) {
+  async editSecureInfo(req: Request, res: Response, next: NextFunction) {
     try {
       const id = req.user.id as string;
       const { password, newPassword } = req.body;
 
-      await userService.editPassword(id, password, newPassword);
+      await userService.editSecureInfo(id, password, newPassword);
 
       res.status(204).json(ApiSuccess.NoContent('Password changed successfully.'));
     } catch (error) {
+      next(error);
+    }
+  }
+
+  async getPublicProfile(req: Request, res: Response, next: NextFunction) {
+    try {
+       const username = req.params.username! as string;
+       const user = await userService.getOne(username);
+
+       res.status(200).json(ApiSuccess.OK<UserAttributes>('User info', user));
+    } catch(error) {
       next(error);
     }
   }
