@@ -57,11 +57,12 @@ class PostController {
   async getAll(req: Request, res: Response, next: NextFunction) {
     try {
       const { offset, limit, content, sort } = req.query;
+
       const posts = await postService.getAll(
         Number(limit),
         Number(offset),
         String(content),
-        String(sort),
+        String(sort)
       );
 
       return res
@@ -74,6 +75,32 @@ class PostController {
         );
     } catch (error) {
       next(error);
+    }
+  }
+
+  async getFollowersAll(req: Request, res: Response, next: NextFunction) {
+    try {
+      const { offset, limit, content, sort } = req.query;
+      const userId = req.user.id as string;
+
+      const posts = await postService.getAll(
+          Number(limit) || 8,
+          Number(offset) || 0,
+          String(content) || '',
+          String(sort) || 'DESC',
+          userId
+      );
+
+      return res
+          .status(200)
+          .json(
+              ApiSuccess.OK<{ count: number; rows: PostAttributes[] }>(
+                  `All Posts`,
+                  posts,
+              ),
+          );
+    } catch(error) {
+      next(error)
     }
   }
 

@@ -9,6 +9,7 @@ postRouter.post("/", checkAuth, postValidator, postController.create);
 
 postRouter.get("/", postController.getAll);
 postRouter.get("/my", checkAuth, postController.getMy);
+postRouter.get("/followers", checkAuth, postController.getFollowersAll);
 postRouter.get("/:slug", postController.getOne);
 
 postRouter.put("/:slug", checkAuth, postValidator, postController.edit);

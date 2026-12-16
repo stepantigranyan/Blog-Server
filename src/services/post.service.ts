@@ -33,35 +33,53 @@ class PostService {
   }
 
   async getAll(
-    limit: number,
-    offset: number,
-    content?: string,
-    sort?: SORT_TYPES | string,
+      limit: number,
+      offset: number,
+      content?: string,
+      sort?: SORT_TYPES | string,
+      userId?: string,
   ) {
+    const validSort =
+        sort && SORT_VARIANTS.includes(sort as SORT_TYPES) ? sort : "DESC";
+
     return await postRepository.getAllAndCount({
       limit,
       offset,
+      subQuery: false,
+      distinct: true,
 
       where:
-        content && content.trim().length > 0
-          ? {
-              [Op.or]: [
-                { title: { [Op.iLike]: `%${content}%` } },
-                { "$author.username$": { [Op.iLike]: `%${content}%` } },
-              ],
-            }
-          : {},
+          content && content.trim().length > 0 && content !== "undefined"
+              ? {
+                [Op.or]: [
+                  { title: { [Op.iLike]: `%${content.trim()}%` } },
+                  { "$author.username$": { [Op.iLike]: `%${content.trim()}%` } },
+                ],
+              }
+              : {},
 
-      order:
-        sort && !SORT_VARIANTS.includes(sort as SORT_TYPES)
-          ? ["createdAt", "DESC"]
-          : [["createdAt", sort]],
+      order: [["createdAt", validSort]],
 
       include: [
         {
           model: UserModel,
           as: "author",
           attributes: ["id", "username"],
+          required: Boolean(userId),
+          include: userId
+              ? [
+                {
+                  model: UserModel,
+                  as: "followers",
+                  attributes: [],
+                  through: {
+                    attributes: [],
+                  },
+                  where: { id: userId },
+                  required: true,
+                },
+              ]
+              : [],
         },
       ],
     });

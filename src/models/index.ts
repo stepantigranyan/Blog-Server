@@ -2,6 +2,7 @@ import sequelize from "@config/db/index.js";
 import { UserModel } from "@/models/user.model.js";
 import { PostModel } from "@/models/post.model.js";
 import { TokenModel } from "@/models/token.model.js";
+import { FollowModel } from "@models/follow.model.js";
 
 UserModel.hasMany(PostModel, {
   foreignKey: "userId",
@@ -17,4 +18,18 @@ UserModel.hasMany(TokenModel, {
 });
 TokenModel.belongsTo(UserModel, { foreignKey: "userId" });
 
-export { sequelize, UserModel, PostModel, TokenModel };
+UserModel.belongsToMany(UserModel, {
+  through: FollowModel,
+  as: "followers",
+  foreignKey: "followingId",
+  otherKey: "followerId",
+});
+
+UserModel.belongsToMany(UserModel, {
+  through: FollowModel,
+  as: "followings",
+  foreignKey: "followerId",
+  otherKey: "followingId",
+});
+
+export { sequelize, UserModel, PostModel, TokenModel, FollowModel };

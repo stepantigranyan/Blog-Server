@@ -5,7 +5,7 @@ import ApiError from "@shared/errors/ApiError.js";
 import { UserInfoDto, UserTokenDto } from "@/dtos/user.dto.js";
 import jwtService, { Tokens } from "@shared/jwt/index.js";
 import tokenRepository from "@repositories/token.repository.js";
-import {PostModel} from "@/models/index.js";
+import { UserModel, PostModel } from "@/models/index.js";
 
 export interface UserResponse {
   tokens: Tokens;
@@ -26,8 +26,31 @@ class UserService {
   async getOne(username: string) {
     return await userRepository.getOne({
       where: { username },
+      attributes: {
+        exclude: ["password"],
+      },
       include: [
         { model: PostModel, as: "posts", attributes: ['id', 'title', 'description', 'slug', 'createdAt', 'updatedAt'] },
+        {
+          model: UserModel,
+          as: "followers",
+          attributes: {
+            exclude: ["password"],
+          },
+          through: {
+            attributes: []
+          }
+        },
+        {
+          model: UserModel,
+          as: "followings",
+          attributes: {
+            exclude: ["password"],
+          },
+          through: {
+            attributes: []
+          }
+        }
       ],
       rejectOnEmpty: ApiError.NotFound(`User with username '${username}' not found`),
     });
