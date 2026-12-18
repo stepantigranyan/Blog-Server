@@ -1,3 +1,5 @@
+import { Op } from "sequelize";
+
 import bcrypt from "bcryptjs";
 
 import userRepository from "@repositories/user.repository.js";
@@ -21,6 +23,40 @@ class UserService {
       where: username ? { username } : {},
       order: [["username", "ASC"]],
     });
+  }
+
+  async getFollowedPeople(userId: string, username?: string) {
+    return await userRepository.getAll({
+      where: username ? { username: { [Op.iLike]: `%${username}%` } } : {},
+      attributes: {
+        exclude: ['password'],
+      },
+      include: [
+        {
+          model: UserModel,
+          as: 'followers',
+          where: { id: userId },
+          attributes: []
+        },
+      ]
+    })
+  }
+
+  async getFollowingPeople(userId: string, username?: string) {
+    return await userRepository.getAll({
+      where: username ? { username: { [Op.iLike]: `%${username}%` } } : {},
+      attributes: {
+        exclude: ['password'],
+      },
+      include: [
+        {
+          model: UserModel,
+          as: 'followings',
+          where: { id: userId },
+          attributes: [],
+        },
+      ]
+    })
   }
 
   async getOne(username: string) {

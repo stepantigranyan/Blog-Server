@@ -6,6 +6,32 @@ import {getRawAsset} from "node:sea";
 import {UserAttributes} from "@models/user.model.js";
 
 class UserController {
+  async getFollowedPeople(req: Request, res: Response, next: NextFunction) {
+    try {
+      const userId = req.params.id as string;
+      const username = req.query.username as string;
+
+      const subscribers = await userService.getFollowedPeople(userId, username);
+
+      return res.status(200).json(ApiSuccess.OK<UserAttributes[]>("Followers", subscribers));
+    } catch(error) {
+      next(error)
+    }
+  }
+
+  async getFollowingPeople(req: Request, res: Response, next: NextFunction) {
+    try {
+      const userId = req.params.id as string;
+      const username = req.query.username as string;
+
+      const subscribers = await userService.getFollowingPeople(userId, username);
+
+      return res.status(200).json(ApiSuccess.OK<UserAttributes[]>("Followers", subscribers));
+    } catch(error) {
+      next(error)
+    }
+  }
+
   async editPublicInfo(req: Request, res: Response, next: NextFunction) {
     try {
       const { username, firstName, lastName } = req.body;

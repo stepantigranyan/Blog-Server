@@ -10,6 +10,7 @@ import { createSlug } from "@shared/utils/index.js";
 import ApiError from "@shared/errors/ApiError.js";
 import { UserModel } from "@/models/index.js";
 import { SORT_TYPES, SORT_VARIANTS } from "@lib/consts.js";
+import {PostLikeModel} from "@models/postLike.models.js";
 
 class PostService {
   async create(
@@ -23,7 +24,17 @@ class PostService {
   async getOne(slug: string) {
     return await postRepository.getOne({
       where: { slug },
-      include: [{ model: UserModel, as: "author", attributes: ["username"] }],
+      include: [
+          {
+            model: UserModel,
+            as: "author",
+            attributes: ["username", 'id']
+          },
+        {
+          model: PostLikeModel,
+          as: 'likes',
+        }
+      ],
       rejectOnEmpty: ApiError.NotFound(`Post with id '${slug}' not found`),
     });
   }
@@ -72,15 +83,16 @@ class PostService {
                   model: UserModel,
                   as: "followers",
                   attributes: [],
-                  through: {
-                    attributes: [],
-                  },
                   where: { id: userId },
                   required: true,
                 },
               ]
               : [],
         },
+        {
+          model: PostLikeModel,
+          as: "likes",
+        }
       ],
     });
   }

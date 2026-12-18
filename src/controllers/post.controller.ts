@@ -80,13 +80,13 @@ class PostController {
 
   async getFollowersAll(req: Request, res: Response, next: NextFunction) {
     try {
-      const { offset, limit, content, sort } = req.query;
+      const { offset, limit, sort } = req.query;
       const userId = req.user.id as string;
 
       const posts = await postService.getAll(
-          Number(limit) || 8,
+          Number(limit) || 4,
           Number(offset) || 0,
-          String(content) || '',
+          undefined,
           String(sort) || 'DESC',
           userId
       );
