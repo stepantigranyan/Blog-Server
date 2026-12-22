@@ -11,6 +11,7 @@ import ApiError from "@shared/errors/ApiError.js";
 import { UserModel } from "@/models/index.js";
 import { SORT_TYPES, SORT_VARIANTS } from "@lib/consts.js";
 import {PostLikeModel} from "@models/postLike.models.js";
+import {CommentModel} from "@models/comment.model.js";
 
 class PostService {
   async create(
@@ -33,6 +34,10 @@ class PostService {
         {
           model: PostLikeModel,
           as: 'likes',
+        },
+        {
+          model: CommentModel,
+          as: "comments",
         }
       ],
       rejectOnEmpty: ApiError.NotFound(`Post with id '${slug}' not found`),
@@ -83,6 +88,7 @@ class PostService {
                   model: UserModel,
                   as: "followers",
                   attributes: [],
+                  through: { attributes: [] },
                   where: { id: userId },
                   required: true,
                 },
@@ -92,6 +98,12 @@ class PostService {
         {
           model: PostLikeModel,
           as: "likes",
+          separate: true,
+        },
+        {
+          model: CommentModel,
+          as: 'comments',
+          separate: true,
         }
       ],
     });

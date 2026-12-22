@@ -1,4 +1,5 @@
 import postLikeRepository from "@repositories/postLike.repository.js";
+import PostLikeRepository from "@repositories/postLike.repository.js";
 import userRepository from "@repositories/user.repository.js";
 import postRepository from "@repositories/post.repository.js";
 import ApiError from "@shared/errors/ApiError.js";
@@ -24,6 +25,14 @@ class PostLikeService {
         await postRepository.getOne({ where: {id: postId}, rejectOnEmpty: ApiError.BadRequest('Post doesn\'t exist') });
 
         return await postLikeRepository.removeLike(userId, postId);
+    }
+
+    async getLikedPosts(userId: string | undefined, offset: number) {
+        if (!userId) {
+            throw ApiError.BadRequest("UserId is required");
+        }
+
+        return await PostLikeRepository.getLikedPosts(userId, offset);
     }
 }
 

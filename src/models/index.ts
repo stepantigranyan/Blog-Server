@@ -4,6 +4,7 @@ import { PostModel } from "@/models/post.model.js";
 import { PostLikeModel } from "@models/postLike.models.js";
 import { TokenModel } from "@/models/token.model.js";
 import { FollowModel } from "@models/follow.model.js";
+import { CommentModel } from "@/models/comment.model.js";
 
 UserModel.hasMany(PostModel, {
   foreignKey: "userId",
@@ -38,5 +39,14 @@ UserModel.belongsToMany(UserModel, {
   foreignKey: "followerId",
   otherKey: "followingId",
 });
+
+UserModel.hasMany(CommentModel, { foreignKey: "userId", as: "comments", onDelete: "CASCADE" });
+CommentModel.belongsTo(UserModel, { foreignKey: "userId", as: "author" });
+
+PostModel.hasMany(CommentModel, { foreignKey: "postId", as: "comments", onDelete: "CASCADE" });
+CommentModel.belongsTo(PostModel, { foreignKey: "postId", as: "post" });
+
+CommentModel.hasMany(CommentModel, { foreignKey: "parentId", as: "replies", onDelete: "CASCADE" });
+CommentModel.belongsTo(CommentModel, { foreignKey: "parentId", as: "parent" });
 
 export { sequelize, UserModel, PostModel, TokenModel, FollowModel };
