@@ -11,8 +11,8 @@ export interface UserAttributes {
   firstName: string;
   lastName: string;
 
-  createdAt?: string;
-  updatedAt?: string;
+  createdAt?: Date;
+  updatedAt?: Date;
 }
 
 export interface UserCreationAttributes extends Optional<
@@ -24,7 +24,7 @@ export class UserModel
   extends Model<UserAttributes, UserCreationAttributes>
   implements UserAttributes
 {
-  declare readonly id: string;
+  declare id: string;
 
   declare email: string;
   declare username: string;
@@ -33,8 +33,8 @@ export class UserModel
   declare firstName: string;
   declare lastName: string;
 
-  declare readonly createdAt: string;
-  declare readonly updatedAt: string;
+  declare readonly createdAt: Date;
+  declare readonly updatedAt: Date;
 }
 
 UserModel.init(
@@ -52,16 +52,16 @@ UserModel.init(
     username: {
       type: DataTypes.STRING,
       allowNull: false,
-        unique: true,
+      unique: true,
     },
-      firstName: {
-        type: DataTypes.STRING,
-          allowNull: false,
-      },
-      lastName: {
-        type: DataTypes.STRING,
-          allowNull: false,
-      },
+    firstName: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+    lastName: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
     password: {
       type: DataTypes.STRING,
       allowNull: false,

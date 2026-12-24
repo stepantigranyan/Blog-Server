@@ -1,8 +1,8 @@
-'use strict';
+"use strict";
 
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
-  async up (queryInterface, Sequelize) {
+  async up(queryInterface, Sequelize) {
     await queryInterface.createTable("follows", {
       followerId: {
         type: Sequelize.UUID,
@@ -50,7 +50,7 @@ module.exports = {
     await queryInterface.addIndex("follows", ["followingId"]);
   },
 
-  async down (queryInterface, Sequelize) {
+  async down(queryInterface, Sequelize) {
     await queryInterface.dropTable("follows");
-  }
+  },
 };

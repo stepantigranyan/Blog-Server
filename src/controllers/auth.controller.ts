@@ -11,8 +11,20 @@ const REFRESH_TOKEN = "refreshToken";
 class AuthController {
   async registration(req: Request, res: Response, next: NextFunction) {
     try {
-      const { email, username, password, firstName, lastName }: RegistrationAttributes = req.body;
-      const newUser = await userService.registration(email, username, password, firstName, lastName);
+      const {
+        email,
+        username,
+        password,
+        firstName,
+        lastName,
+      }: RegistrationAttributes = req.body;
+      const newUser = await userService.registration(
+        email,
+        username,
+        password,
+        firstName,
+        lastName,
+      );
 
       res.cookie("refreshToken", newUser.tokens.refreshToken, {
         httpOnly: true,

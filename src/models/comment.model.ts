@@ -2,66 +2,66 @@ import { DataTypes, Model, Optional } from "sequelize";
 import sequelize from "@config/db/index.js";
 
 export interface CommentAttributes {
-    id: string;
+  id: string;
 
-    userId: string;
-    postId: string;
-    parentId: string;
+  userId: string;
+  postId: string;
+  parentId: string | null;
 
-    content: string;
+  content: string;
 
-    createdAt?: string;
-    updatedAt?: string;
+  createdAt?: string;
+  updatedAt?: string;
 }
 
 export interface CommentCreationAttributes extends Optional<
-    CommentAttributes,
-    "id" | "parentId"
+  CommentAttributes,
+  "id" | "parentId"
 > {}
 
 export class CommentModel
-    extends Model<CommentAttributes, CommentCreationAttributes>
-    implements CommentAttributes
+  extends Model<CommentAttributes, CommentCreationAttributes>
+  implements CommentAttributes
 {
-    declare readonly id: string;
+  declare readonly id: string;
 
-    declare readonly userId: string;
-    declare readonly postId: string;
-    declare readonly parentId: string;
+  declare readonly userId: string;
+  declare readonly postId: string;
+  declare readonly parentId: string | null;
 
-    declare content: string;
+  declare content: string;
 
-    declare readonly createdAt: string;
-    declare readonly updatedAt: string;
+  declare readonly createdAt: string;
+  declare readonly updatedAt: string;
 }
 
 CommentModel.init(
-    {
-        id: {
-            type: DataTypes.UUID,
-            defaultValue: DataTypes.UUIDV4,
-            primaryKey: true,
-        },
-        userId: {
-            type: DataTypes.UUID,
-            allowNull: false,
-        },
-        postId: {
-            type: DataTypes.UUID,
-            allowNull: false,
-        },
-        parentId: {
-            type: DataTypes.UUID,
-            allowNull: true,
-        },
-        content: {
-            type: DataTypes.TEXT,
-            allowNull: false,
-        },
+  {
+    id: {
+      type: DataTypes.UUID,
+      defaultValue: DataTypes.UUIDV4,
+      primaryKey: true,
     },
-    {
-        sequelize,
-        tableName: "comments",
-        timestamps: true,
+    userId: {
+      type: DataTypes.UUID,
+      allowNull: false,
     },
+    postId: {
+      type: DataTypes.UUID,
+      allowNull: false,
+    },
+    parentId: {
+      type: DataTypes.UUID,
+      allowNull: true,
+    },
+    content: {
+      type: DataTypes.TEXT,
+      allowNull: false,
+    },
+  },
+  {
+    sequelize,
+    tableName: "comments",
+    timestamps: true,
+  },
 );

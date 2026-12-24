@@ -62,7 +62,7 @@ class PostController {
         Number(limit),
         Number(offset),
         String(content),
-        String(sort)
+        String(sort),
       );
 
       return res
@@ -84,23 +84,23 @@ class PostController {
       const userId = req.user.id as string;
 
       const posts = await postService.getAll(
-          Number(limit) || 4,
-          Number(offset) || 0,
-          undefined,
-          String(sort) || 'DESC',
-          userId
+        Number(limit) || 4,
+        Number(offset) || 0,
+        undefined,
+        String(sort) || "DESC",
+        userId,
       );
 
       return res
-          .status(200)
-          .json(
-              ApiSuccess.OK<{ count: number; rows: PostAttributes[] }>(
-                  `All Posts`,
-                  posts,
-              ),
-          );
-    } catch(error) {
-      next(error)
+        .status(200)
+        .json(
+          ApiSuccess.OK<{ count: number; rows: PostAttributes[] }>(
+            `All Posts`,
+            posts,
+          ),
+        );
+    } catch (error) {
+      next(error);
     }
   }
 

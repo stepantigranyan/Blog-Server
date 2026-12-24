@@ -1,4 +1,4 @@
-import { Op } from "sequelize";
+import {Op, Sequelize} from "sequelize";
 
 import bcrypt from "bcryptjs";
 
@@ -7,7 +7,7 @@ import ApiError from "@shared/errors/ApiError.js";
 import { UserInfoDto, UserTokenDto } from "@/dtos/user.dto.js";
 import jwtService, { Tokens } from "@shared/jwt/index.js";
 import tokenRepository from "@repositories/token.repository.js";
-import { UserModel, PostModel } from "@/models/index.js";
+import {UserModel, PostModel, FollowModel} from "@/models/index.js";
 
 export interface UserResponse {
   tokens: Tokens;
@@ -29,34 +29,34 @@ class UserService {
     return await userRepository.getAll({
       where: username ? { username: { [Op.iLike]: `%${username}%` } } : {},
       attributes: {
-        exclude: ['password'],
+        exclude: ["password"],
       },
       include: [
         {
           model: UserModel,
-          as: 'followers',
+          as: "followers",
           where: { id: userId },
-          attributes: []
+          attributes: [],
         },
-      ]
-    })
+      ],
+    });
   }
 
   async getFollowingPeople(userId: string, username?: string) {
     return await userRepository.getAll({
       where: username ? { username: { [Op.iLike]: `%${username}%` } } : {},
       attributes: {
-        exclude: ['password'],
+        exclude: ["password"],
       },
       include: [
         {
           model: UserModel,
-          as: 'followings',
+          as: "followings",
           where: { id: userId },
           attributes: [],
         },
-      ]
-    })
+      ],
+    });
   }
 
   async getOne(username: string) {
@@ -64,31 +64,42 @@ class UserService {
       where: { username },
       attributes: {
         exclude: ["password"],
+        include: [
+          [
+            Sequelize.literal(`(
+          SELECT COUNT(*)::int
+          FROM "${FollowModel.getTableName()}"
+          WHERE "follows"."followingId" = "UserModel"."id"
+        )`),
+            "followersCount",
+          ],
+          [
+            Sequelize.literal(`(
+          SELECT COUNT(*)::int
+          FROM "${FollowModel.getTableName()}"
+          WHERE "follows"."followerId" = "UserModel"."id"
+        )`),
+            "followingsCount",
+          ],
+        ]
       },
       include: [
-        { model: PostModel, as: "posts", attributes: ['id', 'title', 'description', 'slug', 'createdAt', 'updatedAt'] },
         {
-          model: UserModel,
-          as: "followers",
-          attributes: {
-            exclude: ["password"],
-          },
-          through: {
-            attributes: []
-          }
+          model: PostModel,
+          as: "posts",
+          attributes: [
+            "id",
+            "title",
+            "description",
+            "slug",
+            "createdAt",
+            "updatedAt",
+          ],
         },
-        {
-          model: UserModel,
-          as: "followings",
-          attributes: {
-            exclude: ["password"],
-          },
-          through: {
-            attributes: []
-          }
-        }
       ],
-      rejectOnEmpty: ApiError.NotFound(`User with username '${username}' not found`),
+      rejectOnEmpty: ApiError.NotFound(
+        `User with username '${username}' not found`,
+      ),
     });
   }
 
@@ -109,7 +120,13 @@ class UserService {
     return user!;
   }
 
-  async editPublicInfo(id: string, username: string, firstName: string, lastName: string, refreshToken: string) {
+  async editPublicInfo(
+    id: string,
+    username: string,
+    firstName: string,
+    lastName: string,
+    refreshToken: string,
+  ) {
     const oldToken = await tokenRepository.getOneByToken(refreshToken);
 
     if (!oldToken) {

@@ -5,15 +5,45 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="016c57c6-0010-43f9-8d42-39ca5418cdfe" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/models/postLike.model.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2/storage_v2/_src_/database/blog_server.gII_jw/schema/public.abK9xQ.meta" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2/storage_v2/_src_/database/blog_server.gII_jw/schema/public.abK9xQ.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261214162034-create-users.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261214162034-create-users.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261214162059-create-tokens.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261214162059-create-tokens.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261214162114-create-posts.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261214162114-create-posts.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261214162852-add-first-and-last-name-to-users.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261214162852-add-first-and-last-name-to-users.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261215165504-create-follows.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261215165504-create-follows.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261218135921-create-posts-likes.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261218135921-create-posts-likes.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/migrations/20261221142007-create-post-comments.cjs" beforeDir="false" afterPath="$PROJECT_DIR$/migrations/20261221142007-create-post-comments.cjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/auth.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/auth.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/comment.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/comment.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/follow.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/follow.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/post.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/post.controller.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/controllers/postLike.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/postLike.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/user.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/user.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/comment.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/comment.model.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/follow.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/follow.model.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/models/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/postLike.models.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/user.model.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/user.model.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/repositories/comment.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/comment.repository.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/repositories/follow.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/follow.repository.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/repositories/postLike.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/postLike.repository.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/comment.router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/comment.router.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/follow.routes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/follow.routes.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/routes/postLike.routes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/postLike.routes.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/user.router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/user.router.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/auth.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/auth.service.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/comment.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/comment.service.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/follow.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/follow.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/services/post.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/post.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/services/postLike.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/postLike.service.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/user.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/user.service.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shemas/auth.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/auth.shema.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shemas/user/publicInformation.editing.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/user/publicInformation.editing.shema.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/shemas/user/secureInformation.editing.shema.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shemas/user/secureInformation.editing.shema.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -197,7 +227,9 @@
       <workItem from="1797495931617" duration="11187000" />
       <workItem from="1797583794783" duration="11738000" />
       <workItem from="1797852065344" duration="15741000" />
-      <workItem from="1797931825721" duration="7805000" />
+      <workItem from="1797931825721" duration="15215000" />
+      <workItem from="1797998289099" duration="3542000" />
+      <workItem from="1798085402981" duration="13546000" />
     </task>
     <servers />
   </component>

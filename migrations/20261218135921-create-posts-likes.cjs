@@ -1,9 +1,9 @@
-'use strict';
+"use strict";
 
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
-  async up (queryInterface, Sequelize) {
-    await queryInterface.createTable('postLikes', {
+  async up(queryInterface, Sequelize) {
+    await queryInterface.createTable("postLikes", {
       id: {
         type: Sequelize.UUID,
         defaultValue: Sequelize.UUIDV4,
@@ -14,17 +14,17 @@ module.exports = {
         type: Sequelize.UUID,
         allowNull: false,
         references: {
-          model: 'users',
-          key: 'id',
-        }
+          model: "users",
+          key: "id",
+        },
       },
       postId: {
         type: Sequelize.UUID,
         allowNull: false,
         references: {
-          model: 'posts',
-          key: 'id',
-        }
+          model: "posts",
+          key: "id",
+        },
       },
       createdAt: {
         type: Sequelize.DATE,
@@ -36,10 +36,10 @@ module.exports = {
         allowNull: false,
         defaultValue: Sequelize.fn("NOW"),
       },
-    })
+    });
   },
 
-  async down (queryInterface, Sequelize) {
+  async down(queryInterface, Sequelize) {
     await queryInterface.dropTable("postLikes");
-  }
+  },
 };

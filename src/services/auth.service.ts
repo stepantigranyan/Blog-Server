@@ -13,7 +13,8 @@ import ApiError from "@shared/errors/ApiError.js";
 
 export interface RegistrationAttributes extends UserCreationAttributes {}
 export interface LoginAttributes extends Omit<
-  UserCreationAttributes, 'firstName' | 'lastName' | 'email' | 'username'
+  UserCreationAttributes,
+  "firstName" | "lastName" | "email" | "username"
 > {
   emailOrUsername: string;
 }
@@ -23,7 +24,13 @@ export interface AuthResponse {
 }
 
 class AuthService {
-  async registration(email: string, username: string, password: string, firstName: string, lastName: string) {
+  async registration(
+    email: string,
+    username: string,
+    password: string,
+    firstName: string,
+    lastName: string,
+  ) {
     const candidate = await userRepository.getOne({
       where: { email, username },
       rejectOnEmpty: false,
@@ -57,10 +64,7 @@ class AuthService {
   async login(emailOrUsername: string, password: string) {
     const owner = await userRepository.getOne({
       where: {
-        [Op.or]: [
-          { email: emailOrUsername },
-          { username: emailOrUsername },
-        ],
+        [Op.or]: [{ email: emailOrUsername }, { username: emailOrUsername }],
       },
       rejectOnEmpty: ApiError.NotFound("Incorrect username or password."),
     });
@@ -102,27 +106,27 @@ class AuthService {
 
   async refresh(refreshToken: string): Promise<AuthResponse> {
     if (!refreshToken) {
-      throw ApiError.Unauthorized('Unauthorized.');
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     const userData = jwtService.validateToken(refreshToken);
     if (!userData) {
-      throw ApiError.Unauthorized('Unauthorized.');
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     const oldRefreshToken = await tokenRepository.getOneByToken(refreshToken);
 
     if (
-        !oldRefreshToken ||
-        userData.id !== oldRefreshToken.userId ||
-        oldRefreshToken.expiresIn < new Date()
+      !oldRefreshToken ||
+      userData.id !== oldRefreshToken.userId ||
+      oldRefreshToken.expiresIn < new Date()
     ) {
-      throw ApiError.Unauthorized('Unauthorized.');
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     const existingUser = await userRepository.getOneById(userData.id);
     if (!existingUser) {
-      throw ApiError.Unauthorized('Unauthorized.');
+      throw ApiError.Unauthorized("Unauthorized.");
     }
 
     const userDto = new UserTokenDto(existingUser);

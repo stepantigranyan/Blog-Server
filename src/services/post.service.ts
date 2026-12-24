@@ -1,4 +1,4 @@
-import { Op } from "sequelize";
+import {Op, Sequelize} from "sequelize";
 
 import postRepository from "@repositories/post.repository.js";
 
@@ -10,8 +10,8 @@ import { createSlug } from "@shared/utils/index.js";
 import ApiError from "@shared/errors/ApiError.js";
 import { UserModel } from "@/models/index.js";
 import { SORT_TYPES, SORT_VARIANTS } from "@lib/consts.js";
-import {PostLikeModel} from "@models/postLike.models.js";
-import {CommentModel} from "@models/comment.model.js";
+import { PostLikeModel } from "@models/postLike.model.js";
+import { CommentModel } from "@models/comment.model.js";
 
 class PostService {
   async create(
@@ -25,20 +25,32 @@ class PostService {
   async getOne(slug: string) {
     return await postRepository.getOne({
       where: { slug },
+      attributes: {
+        include: [
+          [
+            Sequelize.literal(`(
+          SELECT COUNT(*)::int
+          FROM "${PostLikeModel.getTableName()}" AS "likes"
+          WHERE "likes"."postId" = "PostModel"."id"
+        )`),
+            "likesCount",
+          ],
+          [
+            Sequelize.literal(`(
+          SELECT COUNT(*)::int
+          FROM "${CommentModel.getTableName()}" AS "comments"
+          WHERE "comments"."postId" = "PostModel"."id"
+        )`),
+            "commentsCount",
+          ],
+        ],
+      },
       include: [
-          {
-            model: UserModel,
-            as: "author",
-            attributes: ["username", 'id']
-          },
         {
-          model: PostLikeModel,
-          as: 'likes',
+          model: UserModel,
+          as: "author",
+          attributes: ["username", "id", "firstName", "lastName"],
         },
-        {
-          model: CommentModel,
-          as: "comments",
-        }
       ],
       rejectOnEmpty: ApiError.NotFound(`Post with id '${slug}' not found`),
     });
@@ -49,20 +61,41 @@ class PostService {
   }
 
   async getAll(
-      limit: number,
-      offset: number,
-      content?: string,
-      sort?: SORT_TYPES | string,
-      userId?: string,
+    limit: number,
+    offset: number,
+    content?: string,
+    sort?: SORT_TYPES | string,
+    userId?: string,
   ) {
     const validSort =
-        sort && SORT_VARIANTS.includes(sort as SORT_TYPES) ? sort : "DESC";
+      sort && SORT_VARIANTS.includes(sort as SORT_TYPES) ? sort : "DESC";
 
     return await postRepository.getAllAndCount({
       limit,
       offset,
       subQuery: false,
       distinct: true,
+
+      attributes: {
+        include: [
+          [
+            Sequelize.literal(`(
+          SELECT COUNT(*)::int
+          FROM "${PostLikeModel.getTableName()}" AS "likes"
+          WHERE "likes"."postId" = "PostModel"."id"
+        )`),
+            "likesCount",
+          ],
+          [
+            Sequelize.literal(`(
+          SELECT COUNT(*)::int
+          FROM "${CommentModel.getTableName()}" AS "comments"
+          WHERE "comments"."postId" = "PostModel"."id"
+        )`),
+            "commentsCount",
+          ],
+        ],
+      },
 
       where:
           content && content.trim().length > 0 && content !== "undefined"
@@ -80,7 +113,7 @@ class PostService {
         {
           model: UserModel,
           as: "author",
-          attributes: ["id", "username"],
+          attributes: ["username", "id", "firstName", "lastName"],
           required: Boolean(userId),
           include: userId
               ? [
@@ -95,16 +128,6 @@ class PostService {
               ]
               : [],
         },
-        {
-          model: PostLikeModel,
-          as: "likes",
-          separate: true,
-        },
-        {
-          model: CommentModel,
-          as: 'comments',
-          separate: true,
-        }
       ],
     });
   }

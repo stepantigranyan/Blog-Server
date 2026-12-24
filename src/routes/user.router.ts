@@ -8,10 +8,20 @@ import { secureInformationChangingValidator } from "@middlwares/validation/user/
 
 const userRouter = Router();
 
-userRouter.get('/followers/:id', userController.getFollowedPeople);
-userRouter.get('/followings/:id', userController.getFollowingPeople);
-userRouter.put("/publicInfo", checkAuth, publicInformationChangingValidator, userController.editPublicInfo);
-userRouter.put('/secureInfo', checkAuth,  secureInformationChangingValidator, userController.editSecureInfo);
-userRouter.get('/:username', userController.getPublicProfile);
+userRouter.get("/followings/:id", userController.getFollowedPeople);
+userRouter.get("/followers/:id", userController.getFollowingPeople);
+userRouter.put(
+  "/publicInfo",
+  checkAuth,
+  publicInformationChangingValidator,
+  userController.editPublicInfo,
+);
+userRouter.put(
+  "/secureInfo",
+  checkAuth,
+  secureInformationChangingValidator,
+  userController.editSecureInfo,
+);
+userRouter.get("/:username", userController.getPublicProfile);
 
 export default userRouter;

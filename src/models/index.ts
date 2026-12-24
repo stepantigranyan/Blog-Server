@@ -1,10 +1,13 @@
 import sequelize from "@config/db/index.js";
 import { UserModel } from "@/models/user.model.js";
 import { PostModel } from "@/models/post.model.js";
-import { PostLikeModel } from "@models/postLike.models.js";
+import { PostLikeModel } from "@models/postLike.model.js";
 import { TokenModel } from "@/models/token.model.js";
 import { FollowModel } from "@models/follow.model.js";
 import { CommentModel } from "@/models/comment.model.js";
+import { ConversationModel } from "@models/coversation.model.js";
+import { ConversationParticipantsModel} from "@models/conversationParticipants.model.js";
+import { MessageModel } from "@models/message.model.js";
 
 UserModel.hasMany(PostModel, {
   foreignKey: "userId",
@@ -13,10 +16,18 @@ UserModel.hasMany(PostModel, {
 });
 PostModel.belongsTo(UserModel, { foreignKey: "userId", as: "author" });
 
-UserModel.hasMany(PostLikeModel, { foreignKey: "userId", as: "liked", onDelete: "CASCADE" });
+UserModel.hasMany(PostLikeModel, {
+  foreignKey: "userId",
+  as: "liked",
+  onDelete: "CASCADE",
+});
 PostLikeModel.belongsTo(UserModel, { foreignKey: "userId", as: "user" });
 
-PostModel.hasMany(PostLikeModel, { foreignKey: "postId", as: "likes", onDelete: "CASCADE" });
+PostModel.hasMany(PostLikeModel, {
+  foreignKey: "postId",
+  as: "likes",
+  onDelete: "CASCADE",
+});
 PostLikeModel.belongsTo(PostModel, { foreignKey: "postId", as: "post" });
 
 UserModel.hasMany(TokenModel, {
@@ -40,13 +51,25 @@ UserModel.belongsToMany(UserModel, {
   otherKey: "followingId",
 });
 
-UserModel.hasMany(CommentModel, { foreignKey: "userId", as: "comments", onDelete: "CASCADE" });
+UserModel.hasMany(CommentModel, {
+  foreignKey: "userId",
+  as: "comments",
+  onDelete: "CASCADE",
+});
 CommentModel.belongsTo(UserModel, { foreignKey: "userId", as: "author" });
 
-PostModel.hasMany(CommentModel, { foreignKey: "postId", as: "comments", onDelete: "CASCADE" });
+PostModel.hasMany(CommentModel, {
+  foreignKey: "postId",
+  as: "comments",
+  onDelete: "CASCADE",
+});
 CommentModel.belongsTo(PostModel, { foreignKey: "postId", as: "post" });
 
-CommentModel.hasMany(CommentModel, { foreignKey: "parentId", as: "replies", onDelete: "CASCADE" });
+CommentModel.hasMany(CommentModel, {
+  foreignKey: "parentId",
+  as: "replies",
+  onDelete: "CASCADE",
+});
 CommentModel.belongsTo(CommentModel, { foreignKey: "parentId", as: "parent" });
 
-export { sequelize, UserModel, PostModel, TokenModel, FollowModel };
+export { sequelize, UserModel, PostModel, TokenModel, FollowModel, ConversationModel, MessageModel };

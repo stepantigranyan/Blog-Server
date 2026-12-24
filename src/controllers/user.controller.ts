@@ -2,20 +2,21 @@ import { Request, Response, NextFunction } from "express";
 import userService, { UserResponse } from "@services/user.service.js";
 
 import ApiSuccess from "@shared/success/ApiSuccess.js";
-import {getRawAsset} from "node:sea";
-import {UserAttributes} from "@models/user.model.js";
+import { getRawAsset } from "node:sea";
+import { UserAttributes } from "@models/user.model.js";
 
 class UserController {
   async getFollowedPeople(req: Request, res: Response, next: NextFunction) {
     try {
       const userId = req.params.id as string;
       const username = req.query.username as string;
-
       const subscribers = await userService.getFollowedPeople(userId, username);
 
-      return res.status(200).json(ApiSuccess.OK<UserAttributes[]>("Followers", subscribers));
-    } catch(error) {
-      next(error)
+      return res
+        .status(200)
+        .json(ApiSuccess.OK<UserAttributes[]>("Followers", subscribers));
+    } catch (error) {
+      next(error);
     }
   }
 
@@ -24,11 +25,15 @@ class UserController {
       const userId = req.params.id as string;
       const username = req.query.username as string;
 
-      const subscribers = await userService.getFollowingPeople(userId, username);
+      const subscribers = await userService.getFollowingPeople(
+        userId, username
+      );
 
-      return res.status(200).json(ApiSuccess.OK<UserAttributes[]>("Followers", subscribers));
-    } catch(error) {
-      next(error)
+      return res
+        .status(200)
+        .json(ApiSuccess.OK<UserAttributes[]>("Followers", subscribers));
+    } catch (error) {
+      next(error);
     }
   }
 
@@ -71,7 +76,9 @@ class UserController {
 
       await userService.editSecureInfo(id, password, newPassword);
 
-      res.status(204).json(ApiSuccess.NoContent('Password changed successfully.'));
+      res
+        .status(204)
+        .json(ApiSuccess.NoContent("Password changed successfully."));
     } catch (error) {
       next(error);
     }
@@ -79,11 +86,11 @@ class UserController {
 
   async getPublicProfile(req: Request, res: Response, next: NextFunction) {
     try {
-       const username = req.params.username! as string;
-       const user = await userService.getOne(username);
+      const username = req.params.username! as string;
+      const user = await userService.getOne(username);
 
-       res.status(200).json(ApiSuccess.OK<UserAttributes>('User info', user));
-    } catch(error) {
+      res.status(200).json(ApiSuccess.OK<UserAttributes>("User info", user));
+    } catch (error) {
       next(error);
     }
   }

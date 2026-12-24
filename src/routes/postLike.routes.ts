@@ -7,5 +7,6 @@ const postLikeRouter = Router();
 postLikeRouter.post("/like", checkAuth, postLikeController.like);
 postLikeRouter.post("/removeLike", checkAuth, postLikeController.removeLike);
 postLikeRouter.get("/liked", checkAuth, postLikeController.getLikedPosts);
+postLikeRouter.get('/checkLike/:postId', checkAuth, postLikeController.checkLike);
 
 export default postLikeRouter;
