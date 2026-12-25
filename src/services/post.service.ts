@@ -8,7 +8,7 @@ import { v4 } from "uuid";
 import { createSlug } from "@shared/utils/index.js";
 
 import ApiError from "@shared/errors/ApiError.js";
-import { UserModel } from "@/models/index.js";
+import {sequelize, UserModel} from "@/models/index.js";
 import { SORT_TYPES, SORT_VARIANTS } from "@lib/consts.js";
 import { PostLikeModel } from "@models/postLike.model.js";
 import { CommentModel } from "@models/comment.model.js";
@@ -22,7 +22,7 @@ class PostService {
     return await postRepository.create(userId, { slug, ...postCreationData });
   }
 
-  async getOne(slug: string) {
+  async getOne(slug: string, userId?: string) {
     return await postRepository.getOne({
       where: { slug },
       attributes: {
@@ -43,6 +43,17 @@ class PostService {
         )`),
             "commentsCount",
           ],
+          userId
+              ? [
+                Sequelize.literal(`EXISTS (
+        SELECT 1
+        FROM "${PostLikeModel.getTableName()}" AS "likes"
+        WHERE "likes"."postId" = "PostModel"."id"
+          AND "likes"."userId" = ${sequelize.escape(userId)}
+      )`),
+                "isLiked",
+              ]
+              : [Sequelize.literal("false"), "isLiked"]
         ],
       },
       include: [
@@ -94,6 +105,17 @@ class PostService {
         )`),
             "commentsCount",
           ],
+          userId
+              ? [
+                Sequelize.literal(`EXISTS (
+        SELECT 1
+        FROM "${PostLikeModel.getTableName()}" AS "likes"
+        WHERE "likes"."postId" = "PostModel"."id"
+          AND "likes"."userId" = ${sequelize.escape(userId)}
+      )`),
+                "isLiked",
+              ]
+              : [Sequelize.literal("false"), "isLiked"]
         ],
       },
 

@@ -26,6 +26,11 @@ class AuthController {
         lastName,
       );
 
+      res.cookie("accessToken", newUser.tokens.accessToken, {
+        httpOnly: true,
+        maxAge: 1000 * 60 * 10,
+      });
+
       res.cookie("refreshToken", newUser.tokens.refreshToken, {
         httpOnly: true,
         maxAge: 1000 * 60 * 60 * 24 * 30,
@@ -50,10 +55,17 @@ class AuthController {
 
       const user = await userService.login(emailOrUsername, password);
 
+      res.cookie("accessToken", user.tokens.accessToken, {
+        httpOnly: true,
+        maxAge: 1000 * 60 * 10,
+      });
+
       res.cookie("refreshToken", user.tokens.refreshToken, {
         httpOnly: true,
         maxAge: 1000 * 60 * 60 * 24 * 30,
       });
+
+      console.log(user);
 
       return res
         .status(200)
@@ -67,7 +79,11 @@ class AuthController {
     try {
       const refreshToken = req.cookies.refreshToken;
       await userService.logout(refreshToken);
+
+
+      res.clearCookie("accessToken");
       res.clearCookie("refreshToken");
+
       return res.status(204).json(ApiSuccess.NoContent("You're signed out."));
     } catch (error) {
       return next(error);
@@ -79,6 +95,11 @@ class AuthController {
       const refreshToken = req.cookies.refreshToken;
 
       const user = await userService.refresh(refreshToken);
+
+      res.cookie("accessToken", user.tokens.accessToken, {
+        httpOnly: true,
+        maxAge: 1000 * 60 * 10,
+      });
 
       res.cookie(REFRESH_TOKEN, user.tokens.refreshToken, {
         httpOnly: true,

@@ -3,7 +3,7 @@ import PostLikeRepository from "@repositories/postLike.repository.js";
 import userRepository from "@repositories/user.repository.js";
 import postRepository from "@repositories/post.repository.js";
 import ApiError from "@shared/errors/ApiError.js";
-import {PostModel, UserModel} from "@/models/index.js";
+import {PostModel, sequelize, UserModel} from "@/models/index.js";
 import {PostLikeModel} from "@models/postLike.model.js";
 import {CommentModel} from "@models/comment.model.js";
 import {Sequelize} from "sequelize";
@@ -52,7 +52,7 @@ class PostLikeService {
       offset,
       limit: 4,
       where: { userId },
-      attributes: [],
+      attributes: ["id"], // <-- важно оставить id для корректной сборки include
       distinct: true,
       include: [
         {
@@ -76,6 +76,15 @@ class PostLikeService {
             )`),
                 "commentsCount",
               ],
+              [
+                Sequelize.literal(`EXISTS (
+              SELECT 1
+              FROM "${PostLikeModel.getTableName()}" AS "likes"
+              WHERE "likes"."postId" = "post"."id"
+                AND "likes"."userId" = ${sequelize.escape(userId)}
+            )`),
+                "isLiked",
+              ],
             ],
           },
           include: [
@@ -89,7 +98,7 @@ class PostLikeService {
       ],
     });
 
-    const posts = result.rows.map((row: any) => row.post);
+    const posts = result.rows.map((row: any) => row.post.get({ plain: true }));
     return { count: result.count, rows: posts };
   }
 

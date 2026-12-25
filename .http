@@ -1,9 +1,4 @@
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
 Content-Type: application/json
-
-//{
-//  "emailOrUsername": "koryun__",
-//  "password": "Asdasd12"
-//}
 

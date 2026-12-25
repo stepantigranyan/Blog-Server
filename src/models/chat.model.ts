@@ -6,17 +6,19 @@ import {
     CreationOptional,
 } from "sequelize";
 
-import {sequelize} from "@models/index.js";
+import sequelize from "@config/db/index.js";
 
-export class ConversationModel extends Model<InferAttributes<ConversationModel>, InferCreationAttributes<ConversationModel>> {
-    declare readonly id: CreationOptional<string>;
+export class ChatModel extends Model<
+    InferAttributes<ChatModel>,
+    InferCreationAttributes<ChatModel>
+> {
+    declare id: CreationOptional<string>;
     declare isGroup: CreationOptional<boolean>;
-    declare title: CreationOptional<string>;
-
+    declare title: CreationOptional<string | null>;
     declare createdAt: CreationOptional<Date>;
 }
 
-ConversationModel.init(
+ChatModel.init(
     {
         id: {
             type: DataTypes.UUID,
@@ -26,7 +28,7 @@ ConversationModel.init(
         },
         isGroup: {
             type: DataTypes.BOOLEAN,
-            defaultValue: true,
+            defaultValue: false,
             allowNull: false,
         },
         title: {
@@ -37,12 +39,12 @@ ConversationModel.init(
             type: DataTypes.DATE,
             defaultValue: DataTypes.NOW,
             allowNull: false,
-        }
+        },
     },
     {
         sequelize,
-        tableName: "conversations",
+        tableName: "chats",
         timestamps: true,
-        updatedAt: false
+        updatedAt: false,
     }
-)
+);

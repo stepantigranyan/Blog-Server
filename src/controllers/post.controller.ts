@@ -7,6 +7,7 @@ import type {
 } from "@models/post.model.js";
 
 import ApiSuccess from "@shared/success/ApiSuccess.js";
+import postLikeService from "@services/postLike.service.js";
 
 class PostController {
   async create(req: Request, res: Response, next: NextFunction) {
@@ -31,11 +32,16 @@ class PostController {
   async getOne(req: Request, res: Response, next: NextFunction) {
     try {
       const slug = req.params.slug! as string;
-      const post = await postService.getOne(slug);
+      const userId = req.user?.id as string;
+
+      console.log(slug)
+
+      console.log(req.user);
+      const post = await postService.getOne(slug, userId);
 
       return res
         .status(200)
-        .json(ApiSuccess.OK<PostAttributes>(`Post Found. Slug: ${slug}`, post));
+        .json(ApiSuccess.OK(`Post Found. Slug: ${slug}`, post));
     } catch (error) {
       next(error);
     }
@@ -57,12 +63,14 @@ class PostController {
   async getAll(req: Request, res: Response, next: NextFunction) {
     try {
       const { offset, limit, content, sort } = req.query;
+      const userId = req.user.id as string;
 
       const posts = await postService.getAll(
         Number(limit),
         Number(offset),
         String(content),
         String(sort),
+        userId
       );
 
       return res

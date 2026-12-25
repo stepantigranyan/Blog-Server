@@ -1,3 +1,236 @@
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T175108.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T175103.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T175037.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T175033.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T175006.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T174945.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T174849.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T174846.500.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNjQ3NSwiZXhwIjoxNzk4MjA3MDc1fQ.kMduIuu1bRvgvxawqhNZhoeFahKim9P9Vr4KoMNLPkI
+Content-Type: application/json
+
+<> 2026-12-25T174831.500.json
+
+###
+POST http://localhost:5000/api/auth/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTgxMiwiZXhwIjoxNzk4MjA2NDEyfQ.s6Y37o_gfxjk30ssPxVIarWN0xr4f6gs4Ed3vHEZkIQ
+Content-Type: application/json
+
+<> 2026-12-25T174755.200.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTgxMiwiZXhwIjoxNzk4MjA2NDEyfQ.s6Y37o_gfxjk30ssPxVIarWN0xr4f6gs4Ed3vHEZkIQ
+Content-Type: application/json
+
+<> 2026-12-25T174737.401.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTgxMiwiZXhwIjoxNzk4MjA2NDEyfQ.s6Y37o_gfxjk30ssPxVIarWN0xr4f6gs4Ed3vHEZkIQ
+Content-Type: application/json
+
+<> 2026-12-25T174733.401.json
+
+###
+GET http://localhost:5000/api/chat?offset=0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTgxMiwiZXhwIjoxNzk4MjA2NDEyfQ.s6Y37o_gfxjk30ssPxVIarWN0xr4f6gs4Ed3vHEZkIQ
+Content-Type: application/json
+
+<> 2026-12-25T174610.200.json
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTgxMiwiZXhwIjoxNzk4MjA2NDEyfQ.s6Y37o_gfxjk30ssPxVIarWN0xr4f6gs4Ed3vHEZkIQ
+Content-Type: application/json
+
+{
+  "id": "0536c8d6-c82e-4953-8fb1-b71721ddc1fe"
+}
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTgxMiwiZXhwIjoxNzk4MjA2NDEyfQ.s6Y37o_gfxjk30ssPxVIarWN0xr4f6gs4Ed3vHEZkIQ
+Content-Type: application/json
+
+{
+  "id": "cc41a45b-0ed2-4fe1-b381-47f6514b9f70"
+}
+
+###
+POST http://localhost:5000/api/auth/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTQ1OCwiZXhwIjoxNzk4MjA2MDU4fQ.z4i8X9w9s6vghAmeTjiALx2EFWe7M_qpKwMQ4S4b1jQ
+Content-Type: application/json
+
+{
+  "id": "d51fa8b7-63b2-434e-b0a4-e449525906e1"
+}
+
+<> 2026-12-25T173652.200.json
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTQ1OCwiZXhwIjoxNzk4MjA2MDU4fQ.z4i8X9w9s6vghAmeTjiALx2EFWe7M_qpKwMQ4S4b1jQ
+Content-Type: application/json
+
+{
+  "id": "d51fa8b7-63b2-434e-b0a4-e449525906e1"
+}
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTQ1OCwiZXhwIjoxNzk4MjA2MDU4fQ.z4i8X9w9s6vghAmeTjiALx2EFWe7M_qpKwMQ4S4b1jQ
+Content-Type: application/json
+
+{
+  "id": "d51fa8b7-63b2-434e-b0a4-e449525906e1"
+}
+
+<> 2026-12-25T173330.500.json
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTQ1OCwiZXhwIjoxNzk4MjA2MDU4fQ.z4i8X9w9s6vghAmeTjiALx2EFWe7M_qpKwMQ4S4b1jQ
+Content-Type: application/json
+
+{
+  "id": "d51fa8b7-63b2-434e-b0a4-e449525906e1"
+}
+
+<> 2026-12-25T173323.500.json
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTQ1OCwiZXhwIjoxNzk4MjA2MDU4fQ.z4i8X9w9s6vghAmeTjiALx2EFWe7M_qpKwMQ4S4b1jQ
+Content-Type: application/json
+
+{
+  "id": "d51fa8b7-63b2-434e-b0a4-e449525906e1"
+}
+
+<> 2026-12-25T173221.500.json
+
+###
+POST http://localhost:5000/api/chat/private
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJhZDgyMjU0LTZiMTYtNGY3ZC1hMmEwLWFmNjI3OWM2MTNjZiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5ODIwNTQ1OCwiZXhwIjoxNzk4MjA2MDU4fQ.z4i8X9w9s6vghAmeTjiALx2EFWe7M_qpKwMQ4S4b1jQ
+Content-Type: application/json
+
+{
+  "id": "d51fa8b7-63b2-434e-b0a4-e449525906e1"
+}
+
+<> 2026-12-25T173205.500.json
+
+###
+POST http://localhost:5000/api/auth/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
+Content-Type: application/json
+
+{
+  "emailOrUsername": "stepan_tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-25T173058.200.json
+
+###
+POST http://localhost:5000/api/auth/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
+Content-Type: application/json
+
+{
+  "usernameOrEmail": "stepan_tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-25T172954.500.json
+
+###
+POST http://localhost:5000/api/auth/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
+Content-Type: application/json
+
+{
+  "usernameOrEmail": "stepan_tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-25T172952.500.json
+
+###
+POST http://localhost:5000/api/auth/login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
+Content-Type: application/json
+
+{
+  "usernameOrPassword": "stepan_tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-25T172934.500.json
+
+###
+POST http://localhost:5000/api/auth/login/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
+Content-Type: application/json
+
+{
+  "usernameOrPassword": "stepan_tigranyan",
+  "password": "Mahacac20000"
+}
+
+<> 2026-12-25T172924.500.json
+
+###
 GET http://localhost:5000/api/post/followers
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDIwNjgxLCJleHAiOjE3OTc0MjEyODF9._-sA5hQ4GTX6EXVg-K0YsXaGT07rnVzpTyxHExv6ZeY
 Content-Type: application/json
@@ -167,300 +400,5 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyL
 Content-Type: application/json
 
 <> 2026-12-16T151639.200.json
-
-###
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDE5MTQ1LCJleHAiOjE3OTc0MTk3NDV9.ujc7sehTn0QrB-IgduZcfirC7C_pL_Ta-uQ_7KbMpGs
-Content-Type: application/json
-
-<> 2026-12-16T151609.401.json
-
-###
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDE5MTQ1LCJleHAiOjE3OTc0MTk3NDV9.ujc7sehTn0QrB-IgduZcfirC7C_pL_Ta-uQ_7KbMpGs
-Content-Type: application/json
-
-<> 2026-12-16T151336.500.json
-
-###
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDE5MTQ1LCJleHAiOjE3OTc0MTk3NDV9.ujc7sehTn0QrB-IgduZcfirC7C_pL_Ta-uQ_7KbMpGs
-Content-Type: application/json
-
-<> 2026-12-16T150956.500.json
-
-###
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDE5MTQ1LCJleHAiOjE3OTc0MTk3NDV9.ujc7sehTn0QrB-IgduZcfirC7C_pL_Ta-uQ_7KbMpGs
-Content-Type: application/json
-
-<> 2026-12-16T150756.500.json
-
-###
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDE5MTQ1LCJleHAiOjE3OTc0MTk3NDV9.ujc7sehTn0QrB-IgduZcfirC7C_pL_Ta-uQ_7KbMpGs
-Content-Type: application/json
-
-<> 2026-12-16T150653.500.json
-
-###
-GET http://localhost:5000/api/post/followers
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImMyNDVlMjYyLTYzYmQtNGE4My05Mzc1LTFjOWIyMTBkMDNlNiIsInVzZXJuYW1lIjoia29yeXVuX18iLCJlbWFpbCI6Imtvcnl1bm1lbGlreWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJLb3J5dW4iLCJsYXN0TmFtZSI6Ik1lbGlreWFuIiwiaWF0IjoxNzk3NDE5MTQ1LCJleHAiOjE3OTc0MTk3NDV9.ujc7sehTn0QrB-IgduZcfirC7C_pL_Ta-uQ_7KbMpGs
-Content-Type: application/json
-
-<> 2026-12-16T150614.404.json
-
-###
-POST http://localhost:5000/api/auth/login
-Authorization: Bearer
-Content-Type: application/json
-
-{
-  "emailOrUsername": "koryun__",
-  "password": "Asdasd12"
-}
-
-<> 2026-12-16T150545.200.json
-
-###
-POST http://localhost:5000/api/user/login
-Authorization: Bearer
-Content-Type: application/json
-
-{
-  "emailOrUsername": "koryun__",
-  "password": "Asdasd12"
-}
-
-<> 2026-12-16T150530.404.html
-
-###
-GET http://localhost:5000/api/follow/c245e262-63bd-4a83-9375-1c9b210d03e6
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "followingId": "29ecb268-0514-4cd6-8788-f8f70bb91d22",
-  "followerId": "c245e262-63bd-4a83-9375-1c9b210d03e6"
-}
-
-<> 2026-12-16T121640.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "followingId": "29ecb268-0514-4cd6-8788-f8f70bb91d22",
-  "followerId": "c245e262-63bd-4a83-9375-1c9b210d03e6"
-}
-
-<> 2026-12-16T121630.200.json
-
-###
-POST http://localhost:5000/api/follow/subscribe
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "followingId": "29ecb268-0514-4cd6-8788-f8f70bb91d22",
-  "followerId": "c245e262-63bd-4a83-9375-1c9b210d03e6"
-}
-
-<> 2026-12-16T121608.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121405.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121316.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121308.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121247.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121227.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121218.200.json
-
-###
-GET http://localhost:5000/api/follow/29ecb268-0514-4cd6-8788-f8f70bb91d22
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI5ZWNiMjY4LTA1MTQtNGNkNi04Nzg4LWY4ZjcwYmI5MWQyMiIsInVzZXJuYW1lIjoic3RlcGFuX3RpZ3JhbnlhbiIsImVtYWlsIjoic3RlcGFudGlncmFueWFuOUBnbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJTdGVwYW4iLCJsYXN0TmFtZSI6IlRpZ3JhbnlhbiIsImlhdCI6MTc5NzQwODYwOSwiZXhwIjoxNzk3NDA5MjA5fQ.xaO9ZUPwRWBxlngkVs7Yl3zXwXp4EzK84OyNogoMCTY
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121141.200.json
-
-###
-POST http://localhost:5000/api/auth/login
-Content-Type: application/json
-
-{
-  "emailOrUsername": "stepantigranyan9@gmail.com",
-  "password": "Amaranoc2000"
-}
-
-<> 2026-12-16T121009.200.json
-
-###
-PUT http://localhost:5000/api/user/username
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
-Content-Type: application/json
-
-{
-  "username": "Styop Tigranyan"
-}
-
-<> 2026-12-10T193406.200.json
-
-###
-PUT http://localhost:5000/api/user/username
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
-Content-Type: application/json
-
-{
-  "username": "Styop Tigranyan"
-}
-
-<> 2026-12-10T193339.200.json
-
-###
-PUT http://localhost:5000/api/user/username
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
-Content-Type: application/json
-
-{
-  "username": "Styop Tigranyan"
-}
-//POST http://localhost:5000/api/auth/login
-//Content-Type: application/json
-
-{
-    "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-10T193319.500.json
-
-###
-PUT http://localhost:5000/api/user/username
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
-Content-Type: application/json
-
-{
-  "username": "Styop Tigranyan"
-}
-//POST http://localhost:5000/api/auth/login
-//Content-Type: application/json
-
-{
-    "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-10T193314.500.json
-
-###
-PUT http://localhost:5000/api/user/username
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3R5b3AgVGlncmFueWFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNjc1OSwiZXhwIjoxNzk2OTE3MzU5fQ.gY2jLLk82KI4GnZ6ChcsAydqIAbxz93-6nyj0txhv4U
-Content-Type: application/json
-
-{
-  "username": "Styop Tigranyan"
-}
-//POST http://localhost:5000/api/auth/login
-//Content-Type: application/json
-
-{
-    "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-10T193310.500.json
-
-###
-POST http://localhost:5000/api/auth/login
-Content-Type: application/json
-
-{
-    "email": "stepantigranyan9@gmail.com",
-  "password": "Mahacac20000"
-}
-
-<> 2026-12-10T193240.200.json
-
-###
-PUT http://localhost:5000/api/user/username
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhNzIyNzc5LTY0OGEtNDM3My04M2I2LWJmOGY3MjNjYzRiOCIsInVzZXJuYW1lIjoiU3RlcGFuIiwiZW1haWwiOiJzdGVwYW50aWdyYW55YW45QGdtYWlsLmNvbSIsImlhdCI6MTc5NjkxNTkxOCwiZXhwIjoxNzk2OTE2NTE4fQ.FY7CqU6fboK9X49YuhUngANvAbdCe8UxdmB33zxe8yg
-Content-Type: application/json
-
-{
-  "username": "Styop Tigranyan"
-}
-
-<> 2026-12-10T192959.401.json
 
 ###
