@@ -16,10 +16,8 @@ export class MessageModel extends Model<
     InferCreationAttributes<MessageModel>
 > {
     declare id: CreationOptional<string>;
-
-    declare senderId: ForeignKey<UserModel["id"]>;
     declare chatId: ForeignKey<ChatModel["id"]>;
-
+    declare senderId: ForeignKey<UserModel["id"]> | null;
     declare content: string;
 
     declare createdAt: CreationOptional<Date>;
@@ -31,17 +29,8 @@ MessageModel.init(
         id: {
             type: DataTypes.UUID,
             defaultValue: DataTypes.UUIDV4,
-            allowNull: false,
             primaryKey: true,
-        },
-        senderId: {
-            type: DataTypes.UUID,
             allowNull: false,
-            references: {
-                model: "users",
-                key: "id",
-            },
-            onDelete: "CASCADE",
         },
         chatId: {
             type: DataTypes.UUID,
@@ -52,18 +41,25 @@ MessageModel.init(
             },
             onDelete: "CASCADE",
         },
+        senderId: {
+            type: DataTypes.UUID,
+            allowNull: true,
+            references: {
+                model: "users",
+                key: "id",
+            },
+            onDelete: "SET NULL",
+        },
         content: {
             type: DataTypes.TEXT,
             allowNull: false,
         },
         createdAt: {
             type: DataTypes.DATE,
-            defaultValue: DataTypes.NOW,
             allowNull: false,
         },
         updatedAt: {
             type: DataTypes.DATE,
-            defaultValue: DataTypes.NOW,
             allowNull: false,
         },
     },
@@ -76,5 +72,5 @@ MessageModel.init(
                 fields: ["chatId", "createdAt"],
             },
         ],
-    }
+    },
 );

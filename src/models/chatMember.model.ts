@@ -6,28 +6,27 @@ import {
     CreationOptional,
     ForeignKey,
 } from "sequelize";
-
 import sequelize from "@config/db/index.js";
 import { UserModel } from "@models/user.model.js";
 import { ChatModel } from "@models/chat.model.js";
 
-export class ChatMembersModel extends Model<
-    InferAttributes<ChatMembersModel>,
-    InferCreationAttributes<ChatMembersModel>
+export class ChatMemberModel extends Model<
+    InferAttributes<ChatMemberModel>,
+    InferCreationAttributes<ChatMemberModel>
 > {
     declare id: CreationOptional<string>;
-
     declare userId: ForeignKey<UserModel["id"]>;
     declare chatId: ForeignKey<ChatModel["id"]>;
+    declare lastReadMessageId: CreationOptional<ForeignKey<string> | null>;
 }
 
-ChatMembersModel.init(
+ChatMemberModel.init(
     {
         id: {
             type: DataTypes.UUID,
             defaultValue: DataTypes.UUIDV4,
-            allowNull: false,
             primaryKey: true,
+            allowNull: false,
         },
         userId: {
             type: DataTypes.UUID,
@@ -47,6 +46,15 @@ ChatMembersModel.init(
             },
             onDelete: "CASCADE",
         },
+        lastReadMessageId: {
+            type: DataTypes.UUID,
+            allowNull: true,
+            references: {
+                model: "messages",
+                key: "id",
+            },
+            onDelete: "SET NULL",
+        },
     },
     {
         sequelize,
@@ -57,6 +65,9 @@ ChatMembersModel.init(
                 unique: true,
                 fields: ["chatId", "userId"],
             },
+            {
+                fields: ["userId"],
+            },
         ],
-    }
+    },
 );

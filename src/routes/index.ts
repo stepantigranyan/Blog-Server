@@ -6,7 +6,8 @@ import userRouter from "@routes/user.router.js";
 import followRouter from "@routes/follow.routes.js";
 import postLikeRouter from "@routes/postLike.routes.js";
 import commentRouter from "@routes/comment.router.js";
-import chatRouter from "@routes/chat.router.js";
+import messageRouter from "@routes/message.router.js";
+import chatRouter from "@routes/chat.routes.js";
 
 const mainRouter = Router();
 
@@ -16,6 +17,7 @@ mainRouter.use("/post", postRouter);
 mainRouter.use("/user", userRouter);
 mainRouter.use("/follow", followRouter);
 mainRouter.use("/comment", commentRouter);
-mainRouter.use("/chat", chatRouter);
+mainRouter.use("/message", messageRouter);
+mainRouter.use("/chats", chatRouter);
 
 export default mainRouter;

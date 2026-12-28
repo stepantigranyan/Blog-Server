@@ -8,6 +8,7 @@ import type {
 
 import ApiSuccess from "@shared/success/ApiSuccess.js";
 import postLikeService from "@services/postLike.service.js";
+import {SORT_TYPES} from "@lib/consts.js";
 
 class PostController {
   async create(req: Request, res: Response, next: NextFunction) {
@@ -34,9 +35,6 @@ class PostController {
       const slug = req.params.slug! as string;
       const userId = req.user?.id as string;
 
-      console.log(slug)
-
-      console.log(req.user);
       const post = await postService.getOne(slug, userId);
 
       return res
@@ -63,14 +61,14 @@ class PostController {
   async getAll(req: Request, res: Response, next: NextFunction) {
     try {
       const { offset, limit, content, sort } = req.query;
-      const userId = req.user.id as string;
+      const userId = req.user?.id as string;
 
       const posts = await postService.getAll(
         Number(limit),
         Number(offset),
+        String(sort) as SORT_TYPES,
+        userId,
         String(content),
-        String(sort),
-        userId
       );
 
       return res
@@ -94,9 +92,10 @@ class PostController {
       const posts = await postService.getAll(
         Number(limit) || 4,
         Number(offset) || 0,
-        undefined,
-        String(sort) || "DESC",
+        String(sort) as SORT_TYPES,
         userId,
+        undefined,
+        true
       );
 
       return res

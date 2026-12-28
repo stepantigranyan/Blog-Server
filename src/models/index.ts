@@ -5,9 +5,10 @@ import { PostLikeModel } from "@models/postLike.model.js";
 import { TokenModel } from "@/models/token.model.js";
 import { FollowModel } from "@models/follow.model.js";
 import { CommentModel } from "@/models/comment.model.js";
+
+import { MessageModel } from "@/models/message.model.js";
 import { ChatModel } from "@models/chat.model.js";
-import { ChatMembersModel} from "@models/chatMembers.model.js";
-import { MessageModel } from "@models/message.model.js";
+import { ChatMemberModel } from "@models/chatMember.model.js";
 
 UserModel.hasMany(PostModel, {
   foreignKey: "userId",
@@ -73,43 +74,67 @@ CommentModel.hasMany(CommentModel, {
 CommentModel.belongsTo(CommentModel, { foreignKey: "parentId", as: "parent" });
 
 UserModel.belongsToMany(ChatModel, {
-  through: ChatMembersModel,
+  through: ChatMemberModel,
+  as: "chats",
   foreignKey: "userId",
   otherKey: "chatId",
-  as: "chats",
 });
 
 ChatModel.belongsToMany(UserModel, {
-  through: ChatMembersModel,
+  through: ChatMemberModel,
+  as: "users",
   foreignKey: "chatId",
   otherKey: "userId",
-  as: "members",
 });
 
-ChatModel.hasMany(ChatMembersModel, { foreignKey: "chatId", as: "chatMembers" });
-ChatMembersModel.belongsTo(ChatModel, { foreignKey: "chatId", as: "chat" });
+ChatModel.hasMany(ChatMemberModel, {
+  as: "members",
+  foreignKey: "chatId",
+});
 
-UserModel.hasMany(ChatMembersModel, { foreignKey: "userId", as: "chatMemberships" });
-ChatMembersModel.belongsTo(UserModel, { foreignKey: "userId", as: "user" });
+ChatMemberModel.belongsTo(ChatModel, {
+  as: "chat",
+  foreignKey: "chatId",
+});
+
+UserModel.hasMany(ChatMemberModel, {
+  as: "chatMemberships",
+  foreignKey: "userId",
+});
+
+ChatMemberModel.belongsTo(UserModel, {
+  as: "user",
+  foreignKey: "userId",
+});
 
 ChatModel.hasMany(MessageModel, {
-  foreignKey: "chatId",
   as: "messages",
+  foreignKey: "chatId",
 });
 
 MessageModel.belongsTo(ChatModel, {
-  foreignKey: "chatId",
   as: "chat",
+  foreignKey: "chatId",
 });
 
 UserModel.hasMany(MessageModel, {
-  foreignKey: "senderId",
   as: "sentMessages",
+  foreignKey: "senderId",
 });
 
 MessageModel.belongsTo(UserModel, {
-  foreignKey: "senderId",
   as: "sender",
+  foreignKey: "senderId",
 });
 
-export { sequelize, UserModel, PostModel, TokenModel, FollowModel, ChatModel, MessageModel, ChatMembersModel };
+ChatModel.belongsTo(MessageModel, {
+  as: "lastMessage",
+  foreignKey: "lastMessageId",
+});
+
+ChatMemberModel.belongsTo(MessageModel, {
+  as: "lastReadMessage",
+  foreignKey: "lastReadMessageId",
+});
+
+export { sequelize, UserModel, PostModel, TokenModel, FollowModel, MessageModel, ChatModel, ChatMemberModel };

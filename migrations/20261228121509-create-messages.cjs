@@ -1,24 +1,14 @@
-"use strict";
+'use strict';
 
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
-  async up(queryInterface, Sequelize) {
+  async up (queryInterface, Sequelize) {
     await queryInterface.createTable("messages", {
       id: {
         type: Sequelize.UUID,
         defaultValue: Sequelize.UUIDV4,
-        allowNull: false,
         primaryKey: true,
-      },
-      senderId: {
-        type: Sequelize.UUID,
         allowNull: false,
-        references: {
-          model: "users",
-          key: "id",
-        },
-        onUpdate: "CASCADE",
-        onDelete: "CASCADE",
       },
       chatId: {
         type: Sequelize.UUID,
@@ -27,8 +17,16 @@ module.exports = {
           model: "chats",
           key: "id",
         },
-        onUpdate: "CASCADE",
         onDelete: "CASCADE",
+      },
+      senderId: {
+        type: Sequelize.UUID,
+        allowNull: true,
+        references: {
+          model: "users",
+          key: "id",
+        },
+        onDelete: "SET NULL",
       },
       content: {
         type: Sequelize.TEXT,
@@ -36,22 +34,20 @@ module.exports = {
       },
       createdAt: {
         type: Sequelize.DATE,
-        defaultValue: Sequelize.fn("NOW"),
         allowNull: false,
       },
       updatedAt: {
         type: Sequelize.DATE,
-        defaultValue: Sequelize.fn("NOW"),
         allowNull: false,
       },
     });
 
     await queryInterface.addIndex("messages", ["chatId", "createdAt"], {
-      name: "messages_chat_id_created_at_idx",
+      name: "idx_messages_chat_created_at",
     });
   },
 
-  async down(queryInterface) {
+  async down (queryInterface, Sequelize) {
     await queryInterface.dropTable("messages");
-  },
+  }
 };

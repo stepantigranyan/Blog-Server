@@ -1,30 +1,79 @@
-import { Request, Response, NextFunction} from "express";
-import chatService from "@services/chat.service.js";
-import ApiSuccess from "@shared/success/ApiSuccess.js";
+import { Request, Response, NextFunction } from "express";
+import chatService from "@/services/chat.service.js";
 
 class ChatController {
-    async createChat(req: Request, res: Response, next: NextFunction) {
+    async getOrCreateDirectChat(req: Request, res: Response, next: NextFunction) {
         try {
-            const user1Id = req.user.id as string;
-            const user2Id = req.body.id as string;
+            const currentUserId = req.user.id as string;
+            const targetUserId = req.body.targetUserId as string;
 
-            await chatService.createChat(user1Id, user2Id);
+            const chat = await chatService.getOrCreateDirectChat(
+                currentUserId,
+                targetUserId,
+            );
 
-            return res.sendStatus(204);
-        } catch(error) {
+            return res.status(200).json(chat);
+        } catch (error) {
             next(error);
         }
     }
 
-    async getChats(req: Request, res: Response, next: NextFunction) {
+    async createGroupChat(req: Request, res: Response, next: NextFunction) {
         try {
-            const id = req.user.id as string;
-            const offset = req.query.offset as string;
+            const creatorId = req.user.id as string;
+            const title = req.body.title as string;
+            const memberIds = req.body.members as string[];
 
-            const chats = await chatService.getChats(id, Number(offset));
+            const chat = await chatService.createGroupChat(
+                creatorId,
+                title,
+                memberIds,
+            );
 
-            return res.status(200).json(ApiSuccess.OK('Chats', chats));
-        } catch(error) {
+            return res.status(201).json(chat);
+        } catch (error) {
+            next(error);
+        }
+    }
+
+
+    async getUserChats(req: Request, res: Response, next: NextFunction) {
+        try {
+            const userId = req.user!.id;
+            const page = Number(req.query.page) || 1;
+            const limit = Number(req.query.limit) || 20;
+
+            const result = await chatService.getUserChats(userId, page, limit);
+
+            return res.status(200).json(result);
+        } catch (error) {
+            next(error);
+        }
+    }
+
+
+    async getChatDetails(req: Request, res: Response, next: NextFunction) {
+        try {
+            const userId = req.user.id as string;
+            const chatId = req.params.chatId as string;
+
+            const chat = await chatService.getChatDetails(chatId, userId);
+
+            return res.status(200).json(chat);
+        } catch (error) {
+            next(error);
+        }
+    }
+
+    async deleteChat(req: Request, res: Response, next: NextFunction) {
+        try {
+            const userId = req.user!.id;
+            const chatId = req.params.chatId as string;
+
+            const result = await chatService.deleteChat(chatId, userId);
+
+            return res.status(200).json(result);
+        } catch (error) {
             next(error);
         }
     }

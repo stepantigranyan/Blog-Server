@@ -1,14 +1,14 @@
-"use strict";
+'use strict';
 
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
-  async up(queryInterface, Sequelize) {
+  async up (queryInterface, Sequelize) {
     await queryInterface.createTable("chatMembers", {
       id: {
         type: Sequelize.UUID,
         defaultValue: Sequelize.UUIDV4,
-        allowNull: false,
         primaryKey: true,
+        allowNull: false,
       },
       userId: {
         type: Sequelize.UUID,
@@ -17,7 +17,6 @@ module.exports = {
           model: "users",
           key: "id",
         },
-        onUpdate: "CASCADE",
         onDelete: "CASCADE",
       },
       chatId: {
@@ -27,18 +26,30 @@ module.exports = {
           model: "chats",
           key: "id",
         },
-        onUpdate: "CASCADE",
         onDelete: "CASCADE",
+      },
+      lastReadMessageId: {
+        type: Sequelize.UUID,
+        allowNull: true,
+        references: {
+          model: "messages",
+          key: "id",
+        },
+        onDelete: "SET NULL",
       },
     });
 
     await queryInterface.addIndex("chatMembers", ["chatId", "userId"], {
       unique: true,
-      name: "chat_members_chat_id_user_id_unique",
+      name: "idx_chat_members_chat_user_unique",
+    });
+
+    await queryInterface.addIndex("chatMembers", ["userId"], {
+      name: "idx_chat_members_user_id",
     });
   },
 
-  async down(queryInterface) {
-    await queryInterface.dropTable("chatMembers");
-  },
+  async down (queryInterface, Sequelize) {
+    await queryInterface.dropTable("chatMembers")
+  }
 };

@@ -2,6 +2,8 @@ import "dotenv/config";
 
 import express, { type Express } from "express";
 import cookieParser from "cookie-parser";
+import { createServer } from "http";
+import { initSocket } from "@/socket/index.js";
 import cors from "cors";
 
 import mainRouter from "@routes/index.js";
@@ -9,6 +11,7 @@ import mainRouter from "@routes/index.js";
 import { errorMiddleware } from "@shared/middlewares/error.middleware.js";
 
 const app: Express = express();
+const httpServer = createServer(app);
 
 app.use(express.json());
 app.use(cookieParser());
@@ -22,4 +25,6 @@ app.use(
 app.use(`/api`, mainRouter);
 app.use(errorMiddleware);
 
-export default app;
+initSocket(httpServer);
+
+export default httpServer;

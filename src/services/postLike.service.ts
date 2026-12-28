@@ -52,7 +52,7 @@ class PostLikeService {
       offset,
       limit: 4,
       where: { userId },
-      attributes: ["id"], // <-- важно оставить id для корректной сборки include
+      attributes: ["id"],
       distinct: true,
       include: [
         {

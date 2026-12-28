@@ -1,51 +1,149 @@
-import {ChatModel, ChatMembersModel, sequelize} from "@/models/index.js";
-import {Op, literal, FindAndCountOptions} from "sequelize";
+import {ChatMemberModel, ChatModel, MessageModel, UserModel,} from "@/models/index.js";
+import {FindAndCountOptions, literal, Op, Transaction} from "sequelize";
 
 class ChatRepository {
-    async createPrivateChat(user1Id: string, user2Id: string) {
-        return await sequelize.transaction(async (t) => {
-            const chat = await ChatModel.create(
-                { isGroup: false },
-                { transaction: t }
-            );
-
-            await ChatMembersModel.bulkCreate(
-                [
-                    { chatId: chat.id, userId: user1Id },
-                    { chatId: chat.id, userId: user2Id },
-                ],
-                { transaction: t }
-            );
-
-            return chat;
-        });
-
-
+    async createChat(
+        type: "DIRECT" | "GROUP" = "DIRECT",
+        title?: string,
+        transaction?: Transaction,
+    ) {
+        return await ChatModel.create(
+            {
+                type,
+                title: title ?? null,
+            },
+            { transaction },
+        );
     }
 
-    async findChat(user1Id: string, user2Id: string) {
-        return await ChatModel.findOne({
-            where: { isGroup: false },
+    async addMembers(
+        chatId: string,
+        userIds: string[],
+        transaction?: Transaction,
+    ) {
+        const records = userIds.map((userId) => ({
+            chatId,
+            userId,
+        }));
+
+        return await ChatMemberModel.bulkCreate(records, {
+            ignoreDuplicates: true,
+            transaction,
+        });
+    }
+
+    async findDirectChatBetweenUsers(userAId: string, userBId: string) {
+        const memberships = await ChatMemberModel.findAll({
+            attributes: ["chatId"],
+            where: {
+                userId: { [Op.in]: [userAId, userBId] },
+            },
             include: [
                 {
-                    model: ChatMembersModel,
-                    as: "chatMembers",
-                    where: {
-                        userId: { [Op.in]: [user1Id, user2Id] },
-                    },
+                    model: ChatModel,
+                    as: "chat",
                     attributes: [],
+                    where: { type: "direct" },
                 },
             ],
-            group: ["ChatModel.id"],
-            having: literal(`COUNT(DISTINCT "chatMembers"."userId") = 2`),
-            subQuery: false,
+            group: ["chatId"],
+            having: literal("COUNT(DISTINCT \"ChatMemberModel\".\"userId\") = 2"),
+        });
+
+        if (!memberships.length) {
+            return null;
+        }
+
+        return await this.getChatById(memberships[0].chatId);
+    }
+
+    async getUserChats(
+        userId: string,
+        findAndCountOptions?: FindAndCountOptions,
+    ) {
+        return await ChatModel.findAndCountAll({
+            ...findAndCountOptions,
+            distinct: true,
+            include: [
+                {
+                    model: ChatMemberModel,
+                    as: "members",
+                    where: { userId },
+                    attributes: ["id", "userId", "lastReadMessageId"],
+                },
+                {
+                    model: ChatMemberModel,
+                    as: "members",
+                    required: false,
+                    include: [
+                        {
+                            model: UserModel,
+                            as: "user",
+                            attributes: ["id", "username"],
+                        },
+                    ],
+                },
+                {
+                    model: MessageModel,
+                    as: "lastMessage",
+                    include: [
+                        {
+                            model: UserModel,
+                            as: "sender",
+                            attributes: ["id", "username"],
+                        },
+                    ],
+                },
+                ...(Array.isArray(findAndCountOptions?.include)
+                    ? findAndCountOptions.include
+                    : []),
+            ],
+            order: [["updatedAt", "DESC"]],
         });
     }
 
-    async getChats(findAndCountOptions: FindAndCountOptions) {
-        return await ChatMembersModel.findAndCountAll(findAndCountOptions);
+    async getChatById(id: string) {
+        return await ChatModel.findByPk(id, {
+            include: [
+                {
+                    model: ChatMemberModel,
+                    as: "members",
+                    include: [
+                        {
+                            model: UserModel,
+                            as: "user",
+                            attributes: ["id", "username"],
+                        },
+                    ],
+                },
+                {
+                    model: MessageModel,
+                    as: "lastMessage",
+                    include: [
+                        {
+                            model: UserModel,
+                            as: "sender",
+                            attributes: ["id", "username"],
+                        },
+                    ],
+                },
+            ],
+        });
     }
 
+    async isUserMember(chatId: string, userId: string) {
+        return await ChatMemberModel.findOne({
+            where: {chatId, userId},
+            attributes: ["id", "lastReadMessageId"],
+        });
+    }
+
+    async deleteChat(id: string, transaction?: Transaction) {
+        return await ChatModel.destroy({
+            where: { id },
+            transaction,
+        });
+    }
 }
 
 export default new ChatRepository();

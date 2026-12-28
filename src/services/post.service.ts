@@ -74,19 +74,30 @@ class PostService {
   async getAll(
     limit: number,
     offset: number,
+    sort: SORT_TYPES,
+    userId: string,
     content?: string,
-    sort?: SORT_TYPES | string,
-    userId?: string,
+    withFollowers?: boolean,
   ) {
     const validSort =
       sort && SORT_VARIANTS.includes(sort as SORT_TYPES) ? sort : "DESC";
 
+    const cleanUserId =
+        userId && userId !== "undefined" && userId !== "null" ? userId : undefined;
+
+    const cleanContent =
+        content &&
+        content !== "undefined" &&
+        content !== "null" &&
+        content.trim().length > 0
+            ? content.trim()
+            : undefined;
+
     return await postRepository.getAllAndCount({
+      logging: console.log,
       limit,
       offset,
-      subQuery: false,
-      distinct: true,
-
+      ...(cleanUserId ? { subQuery: false } : {}),
       attributes: {
         include: [
           [
@@ -105,13 +116,13 @@ class PostService {
         )`),
             "commentsCount",
           ],
-          userId
+          cleanUserId
               ? [
                 Sequelize.literal(`EXISTS (
         SELECT 1
         FROM "${PostLikeModel.getTableName()}" AS "likes"
         WHERE "likes"."postId" = "PostModel"."id"
-          AND "likes"."userId" = ${sequelize.escape(userId)}
+          AND "likes"."userId" = ${sequelize.escape(cleanUserId)}
       )`),
                 "isLiked",
               ]
@@ -120,11 +131,11 @@ class PostService {
       },
 
       where:
-          content && content.trim().length > 0 && content !== "undefined"
+          cleanContent
               ? {
                 [Op.or]: [
-                  { title: { [Op.iLike]: `%${content.trim()}%` } },
-                  { "$author.username$": { [Op.iLike]: `%${content.trim()}%` } },
+                  { title: { [Op.iLike]: `%${cleanContent}%` } },
+                  { "$author.username$": { [Op.iLike]: `%${cleanContent}%` } },
                 ],
               }
               : {},
@@ -136,19 +147,17 @@ class PostService {
           model: UserModel,
           as: "author",
           attributes: ["username", "id", "firstName", "lastName"],
-          required: Boolean(userId),
-          include: userId
-              ? [
-                {
-                  model: UserModel,
-                  as: "followers",
-                  attributes: [],
-                  through: { attributes: [] },
-                  where: { id: userId },
-                  required: true,
-                },
-              ]
-              : [],
+          required: Boolean(cleanUserId),
+          include: withFollowers ? [
+            {
+              model: UserModel,
+              as: "followers",
+              attributes: [],
+              through: { attributes: [] },
+              where: { id: cleanUserId },
+              required: true,
+            },
+          ] : []
         },
       ],
     });

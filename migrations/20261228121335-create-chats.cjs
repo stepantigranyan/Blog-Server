@@ -1,33 +1,38 @@
-"use strict";
+'use strict';
 
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
-  async up(queryInterface, Sequelize) {
+  async up (queryInterface, Sequelize) {
     await queryInterface.createTable("chats", {
       id: {
         type: Sequelize.UUID,
         defaultValue: Sequelize.UUIDV4,
-        allowNull: false,
         primaryKey: true,
-      },
-      isGroup: {
-        type: Sequelize.BOOLEAN,
-        defaultValue: false,
         allowNull: false,
       },
       title: {
         type: Sequelize.STRING,
         allowNull: true,
       },
-      createdAt: {
+      type: {
+        type: Sequelize.ENUM("DIRECT", "GROUP"),
+        allowNull: false,
+        defaultValue: "DIRECT",
+      },
+      directKey: {
+        type: Sequelize.STRING,
+        allowNull: true,
+        unique: true,
+      },
+      updatedAt: {
         type: Sequelize.DATE,
-        defaultValue: Sequelize.fn("NOW"),
         allowNull: false,
       },
     });
   },
 
-  async down(queryInterface) {
+  async down (queryInterface, Sequelize) {
     await queryInterface.dropTable("chats");
-  },
+    await queryInterface.sequelize.query('DROP TYPE IF EXISTS "enum_chats_type";');
+  }
 };
