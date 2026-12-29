@@ -32,6 +32,31 @@ class ChatRepository {
         });
     }
 
+    async updateLastReadMessage(
+        chatId: string,
+        oldLastReadMessageId: string,
+        newLastReadMessageId: string | null
+    ) {
+        await ChatModel.update({
+            lastMessageId: newLastReadMessageId,
+        }, {
+            where: {
+                id: chatId,
+                lastMessageId: oldLastReadMessageId
+            }
+        })
+
+        await ChatMemberModel.update(
+            { lastReadMessageId: newLastReadMessageId },
+            {
+                where: {
+                    chatId,
+                    lastReadMessageId: oldLastReadMessageId,
+                },
+            }
+        );
+    }
+
     async findDirectChatBetweenUsers(userAId: string, userBId: string) {
         const memberships = await ChatMemberModel.findAll({
             attributes: ["chatId"],
@@ -43,7 +68,7 @@ class ChatRepository {
                     model: ChatModel,
                     as: "chat",
                     attributes: [],
-                    where: { type: "direct" },
+                    where: { type: "DIRECT" },
                 },
             ],
             group: ["chatId"],
@@ -61,44 +86,67 @@ class ChatRepository {
         userId: string,
         findAndCountOptions?: FindAndCountOptions,
     ) {
-        return await ChatModel.findAndCountAll({
+        return await ChatMemberModel.findAndCountAll({
             ...findAndCountOptions,
+            where: { userId },
             distinct: true,
+            subQuery: false,
+            attributes: [
+                "id",
+                "userId",
+                "chatId",
+                "lastReadMessageId",
+                [
+                    literal(`(
+                    SELECT COUNT(*)::int
+                    FROM "messages" AS m
+                    WHERE m."chatId" = "ChatMemberModel"."chatId"
+                    AND m."senderId" != :userId
+                    AND (
+                        "ChatMemberModel"."lastReadMessageId" IS NULL
+                        OR m."createdAt" > (
+                            SELECT lm."createdAt"
+                            FROM "messages" AS lm
+                            WHERE lm."id" = "ChatMemberModel"."lastReadMessageId"
+                        )
+                    )
+                )`),
+                    "unreadCount",
+                ],
+            ],
             include: [
                 {
-                    model: ChatMemberModel,
-                    as: "members",
-                    where: { userId },
-                    attributes: ["id", "userId", "lastReadMessageId"],
-                },
-                {
-                    model: ChatMemberModel,
-                    as: "members",
-                    required: false,
+                    model: ChatModel,
+                    as: "chat",
+                    required: true,
                     include: [
                         {
-                            model: UserModel,
-                            as: "user",
-                            attributes: ["id", "username"],
+                            model: ChatMemberModel,
+                            as: "members",
+                            attributes: ["id", "userId"],
+                            include: [
+                                {
+                                    model: UserModel,
+                                    as: "user",
+                                    attributes: ["id", "username"],
+                                },
+                            ],
+                        },
+                        {
+                            model: MessageModel,
+                            as: "lastMessage",
+                            include: [
+                                {
+                                    model: UserModel,
+                                    as: "sender",
+                                    attributes: ["id", "username"],
+                                },
+                            ],
                         },
                     ],
                 },
-                {
-                    model: MessageModel,
-                    as: "lastMessage",
-                    include: [
-                        {
-                            model: UserModel,
-                            as: "sender",
-                            attributes: ["id", "username"],
-                        },
-                    ],
-                },
-                ...(Array.isArray(findAndCountOptions?.include)
-                    ? findAndCountOptions.include
-                    : []),
             ],
-            order: [["updatedAt", "DESC"]],
+            order: [[{ model: ChatModel, as: 'chat' }, 'updatedAt', 'DESC']],            replacements: { userId },
         });
     }
 

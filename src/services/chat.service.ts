@@ -2,17 +2,21 @@ import { sequelize } from "@/models/index.js";
 import chatRepository from "@/repositories/chat.repository.js";
 import messageRepository from "@/repositories/message.repository.js";
 import ApiError from "@shared/errors/ApiError.js";
+import userRepository from "@repositories/user.repository.js";
 
 class ChatService {
-    async getOrCreateDirectChat(currentUserId: string, targetUserId: string) {
-        if (currentUserId === targetUserId) {
+    async getOrCreateDirectChat(currentUserId: string, targetUsername: string) {
+        const otherUser = (await userRepository.getOne({ where: { username: targetUsername }, rejectOnEmpty: ApiError.NotFound('User not found')}))!
+
+        if (currentUserId === otherUser.id) {
             throw ApiError.BadRequest("You cannot create a chat with yourself.");
         }
 
         const existingChat = await chatRepository.findDirectChatBetweenUsers(
             currentUserId,
-            targetUserId,
+            otherUser.id,
         );
+
 
         if (existingChat) {
             return existingChat;
@@ -29,7 +33,7 @@ class ChatService {
 
             await chatRepository.addMembers(
                 newChat.id,
-                [currentUserId, targetUserId],
+                [currentUserId, otherUser.id],
                 transaction,
             );
 
@@ -86,6 +90,7 @@ class ChatService {
             userId,
             { limit, offset }
         );
+
 
         const formattedChats = await Promise.all(
             memberships.map(async (membership: any) => {

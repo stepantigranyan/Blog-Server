@@ -94,7 +94,6 @@ class PostService {
             : undefined;
 
     return await postRepository.getAllAndCount({
-      logging: console.log,
       limit,
       offset,
       ...(cleanUserId ? { subQuery: false } : {}),

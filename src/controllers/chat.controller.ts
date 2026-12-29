@@ -5,11 +5,11 @@ class ChatController {
     async getOrCreateDirectChat(req: Request, res: Response, next: NextFunction) {
         try {
             const currentUserId = req.user.id as string;
-            const targetUserId = req.body.targetUserId as string;
+            const targetUsername = req.body.targetUsername as string;
 
             const chat = await chatService.getOrCreateDirectChat(
                 currentUserId,
-                targetUserId,
+                targetUsername,
             );
 
             return res.status(200).json(chat);
@@ -39,7 +39,7 @@ class ChatController {
 
     async getUserChats(req: Request, res: Response, next: NextFunction) {
         try {
-            const userId = req.user!.id;
+            const userId = req.user!.id as string;
             const page = Number(req.query.page) || 1;
             const limit = Number(req.query.limit) || 20;
 

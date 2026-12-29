@@ -52,10 +52,7 @@ class FollowController {
   async getFollowers(req: Request, res: Response, next: NextFunction) {
     try {
       const userId = req.params.userId as string;
-      console.log(userId)
       const result = await followService.getFollowers(userId);
-
-      console.log(result);
 
       return res
           .status(200)

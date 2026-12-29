@@ -65,8 +65,6 @@ class AuthController {
         maxAge: 1000 * 60 * 60 * 24 * 30,
       });
 
-      console.log(user);
-
       return res
         .status(200)
         .json(ApiSuccess.OK<AuthResponse>("You're signed in.", user));

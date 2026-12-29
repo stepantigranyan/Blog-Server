@@ -19,14 +19,14 @@ export class MessageService {
             throw ApiError.Forbidden('You are not a member of this chat.');
         }
 
-        const transaction = await sequelize.transaction();
-
-        return await messageRepository.createMessage(
-            chatId,
-            senderId,
-            content.trim(),
-            transaction
-        );
+        return await sequelize.transaction(async (transaction) => {
+            return await messageRepository.createMessage(
+                chatId,
+                senderId,
+                content.trim(),
+                transaction
+            );
+        });
     }
 
     async getChatMessages(chatId: string, userId: string, limit: number = 30, offset: number = 0 ) {
@@ -70,8 +70,29 @@ export class MessageService {
             throw ApiError.Forbidden('You do not have permission to delete this message.');
         }
 
+        const previousMessage = await messageRepository.getPreviousMessage(
+            message.chatId,
+            message.createdAt,
+            message.id
+        );
+
+
+
+
+        await chatRepository.updateLastReadMessage(
+            message.chatId,
+            messageId,
+            previousMessage ? previousMessage.id : null
+        );
+
         await messageRepository.deleteMessage(messageId);
-        return { success: true, messageId };
+
+        return {
+            success: true,
+            messageId,
+            chatId: message.chatId,
+            newLastMessage: previousMessage || null
+        };
     }
 
     async markMessagesAsRead(chatId: string, userId: string, lastMessageId: string) {

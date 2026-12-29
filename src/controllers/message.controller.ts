@@ -6,7 +6,7 @@ class MessageController {
     async sendMessage(req: Request, res: Response, next: NextFunction) {
         try {
             const chatId = req.params.chatId as string;
-            const content = req.body as string;
+            const content = req.body.content as string;
             const senderId = req.user.id as string;
 
             const message = await messageService.sendMessage(
@@ -69,6 +69,8 @@ class MessageController {
         try {
             const messageId = req.params.messageId as string;
             const userId = req.user.id as string;
+
+            console.log(messageId);
 
             const result = await messageService.deleteMessage(messageId, userId);
 

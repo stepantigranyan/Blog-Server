@@ -35,6 +35,7 @@ class MessageRepository {
     ) {
         return await MessageModel.findAndCountAll({
             ...findAndCountOptions,
+            order: [['createdAt', 'DESC']],
             include: [
                 {
                     model: UserModel,
@@ -73,6 +74,20 @@ class MessageRepository {
         return await MessageModel.destroy({
             where: { id },
             transaction,
+        });
+    }
+
+    async getPreviousMessage(chatId: string, createdAt: Date, excludeMessageId: string) {
+        return await MessageModel.findOne({
+            where: {
+                chatId,
+                id: { [Op.ne]: excludeMessageId },
+                createdAt: { [Op.lte]: createdAt },
+            },
+            order: [
+                ['createdAt', 'DESC'],
+                ['id', 'DESC'],
+            ],
         });
     }
 

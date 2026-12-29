@@ -17,7 +17,7 @@ mainRouter.use("/post", postRouter);
 mainRouter.use("/user", userRouter);
 mainRouter.use("/follow", followRouter);
 mainRouter.use("/comment", commentRouter);
-mainRouter.use("/message", messageRouter);
+mainRouter.use("/messages", messageRouter);
 mainRouter.use("/chats", chatRouter);
 
 export default mainRouter;

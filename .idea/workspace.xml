@@ -5,29 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="016c57c6-0010-43f9-8d42-39ca5418cdfe" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2/storage_v2/_src_/database/blog_server.gII_jw/schema/public.abK9xQ.meta" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/fa81f3f6-4a75-4d5c-b4b9-9d8607ee76e2/storage_v2/_src_/database/blog_server.gII_jw/schema/public.abK9xQ.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/migrations/20261225130344-create-chats.cjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/migrations/20261225130417-create-chat-members.cjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/migrations/20261225130450-create-messages.cjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/auth.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/auth.controller.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/controllers/chat.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/chat.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/post.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/post.controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/chat.model.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/chatMembers.model.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models/message.model.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/repositories/chat.repository.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/chat.router.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/follow.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/follow.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/message.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/message.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/repositories/chat.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/chat.repository.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/repositories/message.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/repositories/message.repository.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/routes/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/services/chat.service.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/chat.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/chat.service.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/message.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/message.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/services/post.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/post.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/services/postLike.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/postLike.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/shared/middlewares/error.middleware.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/socket/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/socket/index.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,7 +129,23 @@
     <configuration name=" | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/.http" executionIdentifier="#1" runType="Run single request">
       <method v="2" />
     </configuration>
+    <configuration name=" | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
     <configuration name="All in " type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$PROJECT_DIR$/.http">
+      <method v="2" />
+    </configuration>
+    <configuration name="All in " type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$PROJECT_DIR$/.http">
+      <method v="2" />
+    </configuration>
+    <configuration name="db:migrate" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="db:migrate" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
       <method v="2" />
     </configuration>
     <configuration name="db:migrate" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
@@ -215,7 +221,9 @@
       <workItem from="1797998289099" duration="3542000" />
       <workItem from="1798085402981" duration="13752000" />
       <workItem from="1798175342235" duration="23197000" />
-      <workItem from="1798440855266" duration="22695000" />
+      <workItem from="1798440855266" duration="23092000" />
+      <workItem from="1798522676304" duration="5380000" />
+      <workItem from="1798530684507" duration="15134000" />
     </task>
     <servers />
   </component>
