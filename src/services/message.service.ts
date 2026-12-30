@@ -1,7 +1,7 @@
 import chatRepository from "@repositories/chat.repository.js";
 import messageRepository from "@repositories/message.repository.js";
 import ApiError from "@shared/errors/ApiError.js";
-import {sequelize} from "@models/index.js";
+import {MessageModel, sequelize} from "@models/index.js";
 
 export class MessageService {
     async sendMessage(chatId: string, senderId: string, content: string,) {
@@ -70,29 +70,36 @@ export class MessageService {
             throw ApiError.Forbidden('You do not have permission to delete this message.');
         }
 
-        const previousMessage = await messageRepository.getPreviousMessage(
-            message.chatId,
-            message.createdAt,
-            message.id
-        );
+        return await sequelize.transaction(async (transaction) => {
+            const previousMessage = await messageRepository.getPreviousMessage(
+                message.chatId,
+                message.createdAt,
+                message.id,
+                transaction
+            );
 
+            const prevMessageId = previousMessage ? previousMessage.id : null;
 
+            await chatRepository.updateLastReadMessage(
+                message.chatId,
+                messageId,
+                prevMessageId,
+                transaction
+            );
 
+            const chatData: any = await chatRepository.getChatLastMessage(message.chatId, transaction);
+            const currentLastMessage = chatData?.lastMessage ?? null;
+            const isLast = currentLastMessage?.id === messageId;
 
-        await chatRepository.updateLastReadMessage(
-            message.chatId,
-            messageId,
-            previousMessage ? previousMessage.id : null
-        );
+            await messageRepository.deleteMessage(messageId, transaction);
 
-        await messageRepository.deleteMessage(messageId);
-
-        return {
-            success: true,
-            messageId,
-            chatId: message.chatId,
-            newLastMessage: previousMessage || null
-        };
+            return {
+                success: true,
+                messageId,
+                chatId: message.chatId,
+                newLastMessage: isLast ? previousMessage : currentLastMessage
+            };
+        });
     }
 
     async markMessagesAsRead(chatId: string, userId: string, lastMessageId: string) {

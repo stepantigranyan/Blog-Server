@@ -4,9 +4,10 @@ import cookieParser from "cookie-parser";
 import jwt from "jsonwebtoken";
 import chatService from "@services/chat.service.js";
 import messageService from "@services/message.service.js";
-import userService from "@services/user.service.js";
-import ApiError from "@shared/errors/ApiError.js";
 import messageRepository from "@repositories/message.repository.js";
+import ApiError from "@shared/errors/ApiError.js";
+import { UserModel } from "@/models/index.js";
+import * as timers from "node:timers";
 
 const onlineUsers = new Map<string, Set<string>>();
 const parseCookies = cookieParser();
@@ -33,6 +34,7 @@ export function initSocket(httpServer: HttpServer) {
                 const decoded = jwt.verify(token, process.env.JWT_SECRET!) as {
                     id: string;
                 };
+
                 socket.data.userId = decoded.id;
                 next();
             } catch {
@@ -44,12 +46,13 @@ export function initSocket(httpServer: HttpServer) {
     const emitChatUpdatedToMembers = async (
         chatId: string,
         actorUserId: string,
-        lastMessage: any
+        lastMessage: any = null
     ) => {
         const rawChatDetails = await chatService.getChatDetails(
             chatId,
             actorUserId
         );
+
         const chatDetails =
             typeof rawChatDetails?.toJSON === "function"
                 ? rawChatDetails.toJSON()
@@ -61,11 +64,13 @@ export function initSocket(httpServer: HttpServer) {
                     (m: any) => m.userId !== member.userId
                 );
 
-                const unreadCount = await messageRepository.getUnreadCount(
-                    chatId,
-                    member.userId,
-                    lastMessage.id
-                );
+                const unreadCount = lastMessage?.id
+                    ? await messageRepository.getUnreadCount(
+                        chatId,
+                        member.userId,
+                        member.lastReadMessageId
+                    )
+                    : 0;
 
                 io.to(`user:${member.userId}`).emit("chat:updated", {
                     chatId,
@@ -95,6 +100,7 @@ export function initSocket(httpServer: HttpServer) {
             onlineUsers.set(userId, new Set());
             socket.broadcast.emit("user_status", { userId, isOnline: true });
         }
+
         onlineUsers.get(userId)!.add(socket.id);
 
         socket.on(
@@ -128,6 +134,27 @@ export function initSocket(httpServer: HttpServer) {
             socket.leave(`chat:${chatId}`);
         });
 
+        socket.on('groupChat:create', async (payload: { title: string, members: string[] }, callback?: (res: any) => void) => {
+            try {
+                const trimmed = payload.title.trim();
+
+                if (!trimmed) {
+                    return callback?.({ ok: false });
+                }
+
+                const chat = await chatService.createGroupChat(userId, payload.title, payload.members);
+
+                if (!chat) {
+                    return callback?.({ ok: false });
+                }
+                socket.join(`groupChat:${chat.id}`);
+                io.to(`groupChat:${chat.id}`).emit("groupChat:create", chat);
+
+            } catch(error: any) {
+                callback?.({ ok: false, message: error.message });
+            }
+        });
+
         socket.on(
             "message:send",
             async (
@@ -150,15 +177,21 @@ export function initSocket(httpServer: HttpServer) {
                     let targetChatId = payload.chatId as string;
 
                     if (!targetChatId && payload.recipientUsername) {
-                        const recipient = await userService.getOne(
-                            payload.recipientUsername
-                        );
+                        const recipient = await UserModel.findOne({ where: { username: payload.recipientUsername }});
+
+                        if (!recipient) {
+                            return callback?.({
+                                ok: false,
+                                message: "User is not found",
+                            });
+                        }
+
                         const chat = await chatService.getOrCreateDirectChat(
                             userId,
                             recipient.id
                         );
-                        targetChatId = chat!.id;
 
+                        targetChatId = chat!.id;
                         socket.join(`chat:${targetChatId}`);
                     }
 
@@ -250,7 +283,7 @@ export function initSocket(httpServer: HttpServer) {
                         userId
                     );
 
-                    io.to(`chat:${result.chatId}`).emit("message:deleted", {
+                    io.to(`chat:${result.chatId}`).emit("message:delete", {
                         messageId: result.messageId,
                         chatId: result.chatId,
                         newLastMessage: result.newLastMessage,
@@ -266,6 +299,63 @@ export function initSocket(httpServer: HttpServer) {
                 } catch (error: any) {
                     console.error("message:delete error:", error);
                     callback?.({ ok: false, message: error.message });
+                }
+            }
+        );
+
+        socket.on(
+            'message:update',
+            async (
+                payload: { messageId: string; content: string },
+                callback?: (res: { ok: boolean; error?: string }) => void
+            ) => {
+                try {
+                    const userId = socket.data.userId;
+                    if (!userId) {
+                        return callback?.({ ok: false, error: 'Unauthorized' });
+                    }
+
+                    const { messageId, content } = payload || {};
+                    if (!messageId || !content?.trim()) {
+                        return callback?.({
+                            ok: false,
+                            error: 'Message ID and content are required',
+                        });
+                    }
+
+                    const updatedMessage = await messageService.editMessage(
+                        messageId,
+                        userId,
+                        content.trim()
+                    );
+
+                    if (updatedMessage?.chatId) {
+                        io.to(`chat:${updatedMessage.chatId}`).emit('message:update', {
+                            messageId: updatedMessage.id,
+                            content: updatedMessage.content,
+                            updatedAt: updatedMessage.updatedAt,
+                        });
+
+                        const chat = await chatService.getChatDetails(
+                            updatedMessage.chatId,
+                            userId
+                        );
+
+                        if (chat?.lastMessageId === updatedMessage.id) {
+                            await emitChatUpdatedToMembers(
+                                updatedMessage.chatId,
+                                userId,
+                                updatedMessage
+                            );
+                        }
+                    }
+
+                    callback?.({ ok: true });
+                } catch (error: any) {
+                    callback?.({
+                        ok: false,
+                        error: error?.message || 'Failed to update message',
+                    });
                 }
             }
         );

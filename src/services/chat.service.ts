@@ -5,8 +5,8 @@ import ApiError from "@shared/errors/ApiError.js";
 import userRepository from "@repositories/user.repository.js";
 
 class ChatService {
-    async getOrCreateDirectChat(currentUserId: string, targetUsername: string) {
-        const otherUser = (await userRepository.getOne({ where: { username: targetUsername }, rejectOnEmpty: ApiError.NotFound('User not found')}))!
+    async getOrCreateDirectChat(currentUserId: string, targetUserId: string) {
+        const otherUser = (await userRepository.getOneById(targetUserId, { rejectOnEmpty: ApiError.NotFound('User not found')}))!
 
         if (currentUserId === otherUser.id) {
             throw ApiError.BadRequest("You cannot create a chat with yourself.");
@@ -16,7 +16,6 @@ class ChatService {
             currentUserId,
             otherUser.id,
         );
-
 
         if (existingChat) {
             return existingChat;
@@ -131,17 +130,16 @@ class ChatService {
         };
     }
 
-    async getChatDetails(chatId: string, userId: string) {
-        const member = await chatRepository.isUserMember(chatId, userId);
-
-        if (!member) {
-            throw ApiError.Forbidden("You are not a member of this chat.");
-        }
-
-        const chat = await chatRepository.getChatById(chatId);
+    async getChatDetails(chatId: string, requesterUserId: string) {
+        const chat: any = await chatRepository.findByIdWithMembers(chatId);
 
         if (!chat) {
-            throw ApiError.NotFound("Chat not found.");
+            throw ApiError.NotFound("Chat not found");
+        }
+
+        const isMember = chat.members.some((m: any) => m.userId === requesterUserId);
+        if (!isMember) {
+            throw ApiError.Forbidden("Access denied");
         }
 
         return chat;

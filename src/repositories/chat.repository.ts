@@ -35,7 +35,8 @@ class ChatRepository {
     async updateLastReadMessage(
         chatId: string,
         oldLastReadMessageId: string,
-        newLastReadMessageId: string | null
+        newLastReadMessageId: string | null,
+        transaction?: Transaction,
     ) {
         await ChatModel.update({
             lastMessageId: newLastReadMessageId,
@@ -43,7 +44,8 @@ class ChatRepository {
             where: {
                 id: chatId,
                 lastMessageId: oldLastReadMessageId
-            }
+            },
+            transaction
         })
 
         await ChatMemberModel.update(
@@ -55,6 +57,29 @@ class ChatRepository {
                 },
             }
         );
+    }
+
+    async findByIdWithMembers(chatId: string) {
+        return ChatModel.findByPk(chatId, {
+            include: [
+                {
+                    model: ChatMemberModel,
+                    as: "members",
+                    include: [
+                        {
+                            model: UserModel,
+                            as: "user",
+                            attributes: ["id", "username",],
+                        },
+                    ],
+                },
+                {
+                    model: MessageModel,
+                    as: "lastMessage",
+                    required: false,
+                },
+            ],
+        });
     }
 
     async findDirectChatBetweenUsers(userAId: string, userBId: string) {
@@ -147,6 +172,18 @@ class ChatRepository {
                 },
             ],
             order: [[{ model: ChatModel, as: 'chat' }, 'updatedAt', 'DESC']],            replacements: { userId },
+        });
+    }
+
+    async getChatLastMessage(chatId: string, transaction?: Transaction) {
+        return await ChatModel.findByPk(chatId, {
+            include: [
+                {
+                    model: MessageModel,
+                    as: "lastMessage",
+                }
+            ],
+            transaction,
         });
     }
 

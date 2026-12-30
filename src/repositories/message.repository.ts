@@ -77,7 +77,7 @@ class MessageRepository {
         });
     }
 
-    async getPreviousMessage(chatId: string, createdAt: Date, excludeMessageId: string) {
+    async getPreviousMessage(chatId: string, createdAt: Date, excludeMessageId: string, transaction?: Transaction) {
         return await MessageModel.findOne({
             where: {
                 chatId,
@@ -88,6 +88,7 @@ class MessageRepository {
                 ['createdAt', 'DESC'],
                 ['id', 'DESC'],
             ],
+            transaction
         });
     }
 

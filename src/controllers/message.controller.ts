@@ -70,7 +70,7 @@ class MessageController {
             const messageId = req.params.messageId as string;
             const userId = req.user.id as string;
 
-            console.log(messageId);
+            console.log(messageId, 'delete');
 
             const result = await messageService.deleteMessage(messageId, userId);
 
